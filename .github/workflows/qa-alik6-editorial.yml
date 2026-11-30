@@ -22,8 +22,8 @@ jobs:
             with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 Digitory QA"}),timeout=20) as r:return r.status,r.read().decode("utf8","replace")
           for i in range(50):
             try:
-              status,body=get(xs[0]["url"]+"?design=editorial-v2")
-              if status==200 and 'data-design="editorial-v2"' in body:break
+              status,body=get(xs[0]["url"]+"?design=editorial-v3")
+              if status==200 and 'data-design="editorial-v3"' in body:break
             except Exception:pass
             time.sleep(6)
           else:raise SystemExit("New design not yet published")
@@ -32,7 +32,7 @@ jobs:
             try:
               status,t=get(url)
               assert status==200 and p["name"] in html.unescape(t)
-              assert 'data-design="editorial-v2"' in t and 'data-page-kind="'+(s or "home")+'"' in t
+              assert 'data-design="editorial-v3"' in t and 'data-page-kind="'+(s or "home")+'"' in t
               assert "tel:" in t and "mailto:" in t
               if not s:assert 'class="cover-photo"' in t
               for target in p["pages"]:assert 'href="'+"/"+"/".join(p["url"].split("/")[3:]).rstrip("/")+"/"+(target+"/" if target else "")+'"' in t
@@ -77,12 +77,20 @@ jobs:
               const tasks=jobs.filter(z=>z.width===width);let index=0;
               const workers=Array.from({length:8},async()=>{
                 const page=await context.newPage();
+                // Simulate browser with missing or stale shared batch stylesheet; inline rules must still render.
+                await page.route('**/assets/alik-elite-1125.css*',route=>route.abort());
                 while(index<tasks.length){
                   const {x,s}=tasks[index++];const url=x.url+(s?s+'/':'');
                   try{
                     const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
                     if(r.status()!==200)throw Error('HTTP '+r.status());
+                    await page.evaluate(()=>document.fonts.ready);
                     const d=await page.evaluate(()=>({
+                      layoutStyle:!!document.querySelector('#editorial-inline-v3'),
+                      layoutPadding:parseFloat(getComputedStyle(document.querySelector('.ed-section')).paddingTop),
+                      contactColumns:document.querySelector('.ed-contact-layout')?getComputedStyle(document.querySelector('.ed-contact-layout')).gridTemplateColumns.split(' ').length:0,
+                      contactDisplay:document.querySelector('.ed-contact-layout')?getComputedStyle(document.querySelector('.ed-contact-layout')).display:'',
+                      intro:document.querySelector('.ed-simple,.ed-mast')?parseFloat(getComputedStyle(document.querySelector('.ed-simple,.ed-mast')).paddingTop):0,
                       design:document.body.dataset.design,kind:document.body.dataset.pageKind,
                       overflow:document.documentElement.scrollWidth-innerWidth,
                       h1:document.querySelectorAll('main h1').length,
@@ -90,7 +98,8 @@ jobs:
                       nav:document.querySelectorAll('#mainmenu a').length,
                       css:getComputedStyle(document.querySelector('main')).display
                     }));
-                    if(d.design!=='editorial-v2'||d.kind!==(s||'home')||d.overflow>5||d.h1!==1||d.sections<2||d.nav!==x.pages.length)throw Error(JSON.stringify(d));
+                    if(!d.layoutStyle||d.layoutPadding<50||(s&&d.intro<45)||(s==='kontakt'&&(d.contactDisplay!=='grid'||d.contactColumns!==(width===1440?2:1))))throw Error('CSS layout not rendered '+JSON.stringify(d));
+                    if(d.design!=='editorial-v3'||d.kind!==(s||'home')||d.overflow>5||d.h1!==1||d.sections<2||d.nav!==x.pages.length)throw Error(JSON.stringify(d));
                     if(['akce','objednavky','rozvoz','rezervace','poukazy','pobyty','kontakt'].includes(s)&&!(await page.locator('form[data-email]').count()))throw Error('Missing inquiry');
                     if(!s){
                       await page.locator('.cover-photo').evaluate(img=>new Promise(ok=>{if(img.complete)return ok();img.addEventListener('load',ok,{once:true});img.addEventListener('error',ok,{once:true});setTimeout(ok,6000)}));
