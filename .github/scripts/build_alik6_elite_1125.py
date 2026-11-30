@@ -14,18 +14,48 @@ features={"akce":"Akce a oslavy","objednavky":"Objednávky","rozvoz":"Rozvoz","r
 editorial_css=(root/".github/scripts/alik6_editorial.css").read_text(encoding="utf8")
 # Inline the complete new layout stylesheet so an old cached asset cannot remove layout rules.
 inline_css=editorial_css+"""
-body[data-design="editorial-v3"] .ed-contact-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,6vw,85px);align-items:start}
-body[data-design="editorial-v3"] .ed-contact-layout .ed-heading{margin-bottom:26px}
-body[data-design="editorial-v3"] .ed-contact-layout .ed-heading h2{font-size:clamp(32px,3.8vw,56px);line-height:1.13}
-body[data-design="editorial-v3"] .ed-contact-layout .form-panel{border:1px solid var(--line);border-radius:8px;padding:clamp(25px,4vw,48px);background:var(--bg);min-width:0}
-body[data-design="editorial-v3"] .ed-contact-layout .form-panel h2{font-size:clamp(30px,3.7vw,52px);margin-bottom:18px}
-body[data-design="editorial-v3"] .ed-contact-layout .form-panel input,body[data-design="editorial-v3"] .ed-contact-layout .form-panel textarea{background:var(--paper);border-radius:5px}
-body[data-design="editorial-v3"] .ed-direct a{border-radius:6px;transition:background .2s,transform .2s}
-body[data-design="editorial-v3"] .ed-direct a:hover{background:var(--bg);transform:translateY(-2px)}
-body[data-design="editorial-v3"] .ed-contact-layout .ed-location-mini{padding:24px;border:1px solid var(--line);border-radius:6px}
-body[data-design="editorial-v3"] .ed-simple{padding:clamp(52px,7vw,100px) 0}
-body[data-design="editorial-v3"] .ed-simple h1{font-size:clamp(48px,6.8vw,94px)}
-@media(max-width:760px){body[data-design="editorial-v3"] .ed-contact-layout{grid-template-columns:1fr;gap:32px}body[data-design="editorial-v3"] .ed-simple h1{font-size:clamp(44px,11vw,70px)}}
+body[data-design="editorial-v4"] .ed-contact-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,6vw,85px);align-items:start}
+body[data-design="editorial-v4"] .ed-contact-layout .ed-heading{margin-bottom:26px}
+body[data-design="editorial-v4"] .ed-contact-layout .ed-heading h2{font-size:clamp(32px,3.8vw,56px);line-height:1.13}
+body[data-design="editorial-v4"] .ed-contact-layout .form-panel{border:1px solid var(--line);border-radius:8px;padding:clamp(25px,4vw,48px);background:var(--bg);min-width:0}
+body[data-design="editorial-v4"] .ed-contact-layout .form-panel h2{font-size:clamp(30px,3.7vw,52px);margin-bottom:18px}
+body[data-design="editorial-v4"] .ed-contact-layout .form-panel input,body[data-design="editorial-v4"] .ed-contact-layout .form-panel textarea{background:var(--paper);border-radius:5px}
+body[data-design="editorial-v4"] .ed-direct a{border-radius:6px;transition:background .2s,transform .2s}
+body[data-design="editorial-v4"] .ed-direct a:hover{background:var(--bg);transform:translateY(-2px)}
+body[data-design="editorial-v4"] .ed-contact-layout .ed-location-mini{padding:24px;border:1px solid var(--line);border-radius:6px}
+body[data-design="editorial-v4"] .ed-simple{padding:clamp(52px,7vw,100px) 0}
+body[data-design="editorial-v4"] .ed-simple h1{font-size:clamp(48px,6.8vw,94px)}
+@media(max-width:760px){body[data-design="editorial-v4"] .ed-contact-layout{grid-template-columns:1fr;gap:32px}body[data-design="editorial-v4"] .ed-simple h1{font-size:clamp(44px,11vw,70px)}}
+
+/* Keep intrinsic grid and form control widths within the mobile viewport. */
+body[data-design="editorial-v4"] .ed-section .shell,
+body[data-design="editorial-v4"] .ed-mast-grid,
+body[data-design="editorial-v4"] .ed-form-wide,
+body[data-design="editorial-v4"] .form-panel,
+body[data-design="editorial-v4"] .form-panel form,
+body[data-design="editorial-v4"] .ed-event-grid article,
+body[data-design="editorial-v4"] .ed-event-grid article > div{min-width:0;max-width:100%}
+body[data-design="editorial-v4"] .form-panel input,
+body[data-design="editorial-v4"] .form-panel select,
+body[data-design="editorial-v4"] .form-panel textarea{box-sizing:border-box;min-width:0;width:100%;max-width:100%}
+body[data-design="editorial-v4"] .form-panel label,
+body[data-design="editorial-v4"] .ed-highlight,
+body[data-design="editorial-v4"] .ed-event-grid h3{overflow-wrap:anywhere}
+@media(max-width:760px){
+body[data-design="editorial-v4"] .ed-mast-grid,
+body[data-design="editorial-v4"] .ed-contact-layout,
+body[data-design="editorial-v4"] .ed-event-grid,
+body[data-design="editorial-v4"] .ed-menu-grid,
+body[data-design="editorial-v4"] .ed-catalog,
+body[data-design="editorial-v4"] .ed-story-grid,
+body[data-design="editorial-v4"] .ed-about-grid{grid-template-columns:minmax(0,1fr)}
+body[data-design="editorial-v4"] .form-panel{padding:clamp(18px,5vw,28px)}
+body[data-design="editorial-v4"] .form-panel h2{font-size:clamp(30px,8vw,42px);overflow-wrap:anywhere}
+body[data-design="editorial-v4"] .form-panel select{display:block;padding:12px 10px;text-overflow:ellipsis}
+body[data-design="editorial-v4"] .ed-event-grid article>div{padding:22px}
+body[data-design="editorial-v4"] .ed-steps li>div{min-width:0;overflow-wrap:anywhere}
+body[data-design="editorial-v4"] .ed-form-wide .button{white-space:normal;max-width:100%}
+}
 """
 manifest=[]
 for id,name,city,email,phone,sector in rows:
@@ -75,7 +105,7 @@ for id,name,city,email,phone,sector in rows:
     hero=f'<section class="hero full"><div class="shell hero-grid"><div class="hero-copy"><div class="hero-index"><span class="dot"></span>{E(city)}</div><p class="hero-pre">{E(name)}</p><h1>{E(title)}</h1><p class="hero-description">{E(sector)} — {E(city)}.</p><div class="hero-actions">{btn(fs[0],features[fs[0]])}<a class="subtle-link" href="{link("nabidka")}">Prohlédnout nabídku ↘</a></div></div><div class="hero-visual">{pic(0,"cover-photo",1600)}<div class="hero-caption"><strong>{E(city)}</strong><span>Ilustrační fotografie</span></div></div></div><div class="hero-edge"><span>{E(name)}</span><span>DESIGN STUDY / DIGITORY</span></div></section>'
     for s,l in pages:
         body=render((id,name,city,email,phone,sector,services,fs,group,base,pic,btn,form),s,hero)
-        doc=f'<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{E(l+" | "+name)}</title><link rel="stylesheet" href="/assets/alik-v4.css"><link rel="stylesheet" href="/assets/alik-elite-1125.css?v=editorial-v3"><style>:root{{--bg:{bg};--paper:{paper};--text:{ink};--muted:#776b63;--line:#ccc3b8;--accent:{accent};--ink:{ink};--accentText:white}}</style><style id="editorial-inline-v3">{inline_css}</style><script defer src="/assets/alik-v4.js"></script><script defer src="/assets/alik-elite-1125.js"></script></head><body data-genre="cafe" data-page-kind="{s or 'home'}" data-design="editorial-v3"><div class="mockline"><span>Digitory / webový koncept</span><span>Neoficiální návrh · 2026</span></div><header class="header"><div class="shell nav-wrap"><a class="identity" href="{base}"><span class="identity-mark">{E(name[0])}</span><span class="identity-name">{E(name)}<small>{E(city)}</small></span></a><button class="menu-toggle" aria-label="Otevřít navigaci" aria-controls="mainmenu" aria-expanded="false">☰</button><nav class="mainmenu" id="mainmenu">{nav(s)}</nav></div></header><main id="main">{body}</main><footer class="footer"><div class="shell footer-top"><div><div class="footer-super">{E(name)}</div><p>{E(sector)} · {E(city)}</p></div><div><strong>Prozkoumat</strong>{nav(s)}</div><div><strong>Kontakt</strong><a href="tel:{E(phone)}">{E(phone)}</a><a href="mailto:{E(email)}">{E(email)}</a></div></div><div class="shell footer-fine"><span>Neoficiální koncept Digitory, nikoli oficiální web firmy.</span><span>Fotografie jsou ilustrační. Formuláře pouze připravují e-mail.</span></div></footer></body></html>'
+        doc=f'<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{E(l+" | "+name)}</title><link rel="stylesheet" href="/assets/alik-v4.css"><link rel="stylesheet" href="/assets/alik-elite-1125.css?v=editorial-v4"><style>:root{{--bg:{bg};--paper:{paper};--text:{ink};--muted:#776b63;--line:#ccc3b8;--accent:{accent};--ink:{ink};--accentText:white}}</style><style id="editorial-inline-v4">{inline_css}</style><script defer src="/assets/alik-v4.js"></script><script defer src="/assets/alik-elite-1125.js"></script></head><body data-genre="cafe" data-page-kind="{s or 'home'}" data-design="editorial-v4"><div class="mockline"><span>Digitory / webový koncept</span><span>Neoficiální návrh · 2026</span></div><header class="header"><div class="shell nav-wrap"><a class="identity" href="{base}"><span class="identity-mark">{E(name[0])}</span><span class="identity-name">{E(name)}<small>{E(city)}</small></span></a><button class="menu-toggle" aria-label="Otevřít navigaci" aria-controls="mainmenu" aria-expanded="false">☰</button><nav class="mainmenu" id="mainmenu">{nav(s)}</nav></div></header><main id="main">{body}</main><footer class="footer"><div class="shell footer-top"><div><div class="footer-super">{E(name)}</div><p>{E(sector)} · {E(city)}</p></div><div><strong>Prozkoumat</strong>{nav(s)}</div><div><strong>Kontakt</strong><a href="tel:{E(phone)}">{E(phone)}</a><a href="mailto:{E(email)}">{E(email)}</a></div></div><div class="shell footer-fine"><span>Neoficiální koncept Digitory, nikoli oficiální web firmy.</span><span>Fotografie jsou ilustrační. Formuláře pouze připravují e-mail.</span></div></footer></body></html>'
         path=root/batch/folder/s/"index.html";path.parent.mkdir(parents=True,exist_ok=True);path.write_text(doc,encoding="utf8")
     manifest.append(dict(name=name,id=id,slug=folder,pages=[s for s,l in pages],url="https://navrhy.digitory.cz"+base))
 (root/"assets/alik-elite-1125.css").write_text(".hero.full .hero-copy{max-width:850px}.hero.full .hero-visual img{filter:brightness(.44)}.hero.full h1{font-size:clamp(65px,8vw,116px);overflow-wrap:break-word}.mainmenu{gap:16px}.mainmenu a{white-space:normal}.identity-name{max-width:245px}.form-panel select{width:100%;padding:16px;background:var(--bg);color:var(--text);border:1px solid var(--line)}.contact-point a{overflow-wrap:anywhere}@media(max-width:760px){.hero.full h1{font-size:clamp(50px,12vw,82px)}.hero.full .hero-copy{padding:95px 0 160px}.mainmenu{gap:0}}",encoding="utf8")

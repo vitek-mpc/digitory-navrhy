@@ -30,9 +30,9 @@ jobs:
               for s in p["pages"]:
                   path=pathlib.Path("2026-11-25-elite")/p["slug"]/s/"index.html"
                   t=path.read_text(encoding="utf8")
-                  assert 'data-design="editorial-v3"' in t and ('data-page-kind="'+(s or "home")+'"') in t, path
+                  assert 'data-design="editorial-v4"' in t and ('data-page-kind="'+(s or "home")+'"') in t, path
                   body=t.split('<main id="main">',1)[1].split('</main>',1)[0]
-                  assert 'id="editorial-inline-v3"' in t and ".ed-contact-layout{display:grid" in t, path
+                  assert 'id="editorial-inline-v4"' in t and ".ed-contact-layout{display:grid" in t, path
                   assert len(body)>1400,(path,len(body))
                   signature=tuple(re.findall(r'<(?:section|div|article) class="(ed-[\w-]+|hero full)',body))
                   assert signature not in signatures,(path,"duplicate layout")
