@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - '.github/workflows/build-alik6-elite-1125.yml'
+      - '.github/scripts/build_alik6_elite_1125.py'
+      - '.github/scripts/alik6_editorial.py'
+      - '.github/scripts/alik6_editorial.css'
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,6 +20,25 @@ jobs:
           python3 -m py_compile .github/scripts/build_alik6_elite_1125.py
           python3 .github/scripts/build_alik6_elite_1125.py
           git diff --check
+          python3 - <<'PY'
+          import json, pathlib, re
+          xs=json.load(open(".github/alik6-elite-1125-result.json"))
+          assert len(xs)==65
+          n=0
+          for p in xs:
+              signatures=set()
+              for s in p["pages"]:
+                  path=pathlib.Path("2026-11-25-elite")/p["slug"]/s/"index.html"
+                  t=path.read_text(encoding="utf8")
+                  assert 'data-design="editorial-v2"' in t and ('data-page-kind="'+(s or "home")+'"') in t, path
+                  body=t.split('<main id="main">',1)[1].split('</main>',1)[0]
+                  assert len(body)>1400,(path,len(body))
+                  signature=tuple(re.findall(r'<(?:section|div|article) class="(ed-[\w-]+|hero full)',body))
+                  assert signature not in signatures,(path,"duplicate layout")
+                  signatures.add(signature)
+                  n+=1
+          print("EDITORIAL_QA",len(xs),n,"distinct layouts verified per website")
+          PY
       - name: Publish generated sites
         run: |
           git config user.name "Digitory automation"
