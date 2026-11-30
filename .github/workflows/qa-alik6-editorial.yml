@@ -1,0 +1,119 @@
+name: Check editorial redesign on all pages
+on:
+  push:
+    paths:
+      - '.github/workflows/qa-alik6-editorial.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirm publication and every page's distinct content
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request,concurrent.futures,time,re,html
+          xs=json.load(open(".github/alik6-elite-1125-result.json"))
+          assert len(xs)==65
+          def get(u):
+            with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 Digitory QA"}),timeout=20) as r:return r.status,r.read().decode("utf8","replace")
+          for i in range(50):
+            try:
+              status,body=get(xs[0]["url"]+"?design=editorial-v2")
+              if status==200 and 'data-design="editorial-v2"' in body:break
+            except Exception:pass
+            time.sleep(6)
+          else:raise SystemExit("New design not yet published")
+          def test(x):
+            p,s=x;url=p["url"]+(s+"/" if s else "")
+            try:
+              status,t=get(url)
+              assert status==200 and p["name"] in html.unescape(t)
+              assert 'data-design="editorial-v2"' in t and 'data-page-kind="'+(s or "home")+'"' in t
+              assert "tel:" in t and "mailto:" in t
+              if not s:assert 'class="cover-photo"' in t
+              for target in p["pages"]:assert 'href="'+"/"+"/".join(p["url"].split("/")[3:]).rstrip("/")+"/"+(target+"/" if target else "")+'"' in t
+              body=t.split('<main id="main">',1)[1].split('</main>',1)[0]
+              sig=tuple(re.findall(r'<(?:section|div|article) class="(ed-[\w-]+|hero full)',body))
+              return p["id"],s,None,sig,t
+            except Exception as e:return p["id"],s,repr(e),(),""
+          tasks=[(p,s) for p in xs for s in p["pages"]]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=20) as ex:results=list(ex.map(test,tasks))
+          failures=[(p,s,e) for p,s,e,_,_ in results if e]
+          seen={}
+          for p,s,e,sig,t in results:
+            if not e:
+              assert sig not in seen.setdefault(p,set()),(p,s,"duplicate layout")
+              seen[p].add(sig)
+          print("HTTP_SUMMARY",len(tasks),len(tasks)-len(failures),len(failures),flush=True)
+          print("UNIQUE_LAYOUTS_PER_SITE",len(seen),sum(len(s) for s in seen.values()),flush=True)
+          for f in failures[:20]:print("FAIL",f,flush=True)
+          photos={i for _,_,_,_,t in results for i in re.findall(r"images\.unsplash\.com/(photo-[\w-]+)",t)}
+          def photo(i):
+            try:
+              with urllib.request.urlopen("https://images.unsplash.com/"+i+"?w=200&auto=format",timeout=12) as r:return i,r.status
+            except Exception as e:return i,str(e)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:pics=list(ex.map(photo,photos))
+          print("PHOTO_SUMMARY",len(pics),[p for p in pics if p[1]!=200],flush=True)
+          if failures or any(p[1]!=200 for p in pics):raise SystemExit(1)
+          PY
+      - name: Check every tab in Chrome at desktop and mobile widths
+        run: |
+          npm install --prefix /tmp/alikqa --no-save --no-audit --no-fund playwright-core@1.57.0 >/dev/null
+          mkdir -p /tmp/editorial-shots
+          cat >/tmp/alikqa/check.cjs <<'JS'
+          const fs=require('fs'),{chromium}=require('playwright-core');
+          const xs=JSON.parse(fs.readFileSync('.github/alik6-elite-1125-result.json'));
+          const executablePath=['/usr/bin/google-chrome','/usr/bin/google-chrome-stable','/usr/bin/chromium'].find(fs.existsSync);
+          (async()=>{
+            const browser=await chromium.launch({headless:true,executablePath,args:['--no-sandbox','--disable-dev-shm-usage']});
+            const bad=[],seen=new Set();let tested=0;
+            const jobs=xs.flatMap(x=>x.pages.flatMap(s=>[1440,390].map(width=>({x,s,width}))));
+            for(const width of [1440,390]){
+              const context=await browser.newContext({viewport:{width,height:900}});
+              const tasks=jobs.filter(z=>z.width===width);let index=0;
+              const workers=Array.from({length:8},async()=>{
+                const page=await context.newPage();
+                while(index<tasks.length){
+                  const {x,s}=tasks[index++];const url=x.url+(s?s+'/':'');
+                  try{
+                    const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
+                    if(r.status()!==200)throw Error('HTTP '+r.status());
+                    const d=await page.evaluate(()=>({
+                      design:document.body.dataset.design,kind:document.body.dataset.pageKind,
+                      overflow:document.documentElement.scrollWidth-innerWidth,
+                      h1:document.querySelectorAll('main h1').length,
+                      sections:document.querySelectorAll('main section').length,
+                      nav:document.querySelectorAll('#mainmenu a').length,
+                      css:getComputedStyle(document.querySelector('main')).display
+                    }));
+                    if(d.design!=='editorial-v2'||d.kind!==(s||'home')||d.overflow>5||d.h1!==1||d.sections<2||d.nav!==x.pages.length)throw Error(JSON.stringify(d));
+                    if(['akce','objednavky','rozvoz','rezervace','poukazy','pobyty','kontakt'].includes(s)&&!(await page.locator('form[data-email]').count()))throw Error('Missing inquiry');
+                    if(!s){
+                      await page.locator('.cover-photo').evaluate(img=>new Promise(ok=>{if(img.complete)return ok();img.addEventListener('load',ok,{once:true});img.addEventListener('error',ok,{once:true});setTimeout(ok,6000)}));
+                      if(!(await page.locator('.cover-photo').evaluate(img=>img.naturalWidth)))throw Error('Missing hero photo');
+                      if(width===390){await page.locator('.menu-toggle').click();if(!(await page.locator('#mainmenu').evaluate(n=>n.classList.contains('open'))))throw Error('Mobile menu');}
+                    }
+                    const key=(s||'home')+'-'+width;
+                    if(!seen.has(key)){seen.add(key);await page.screenshot({path:'/tmp/editorial-shots/'+key+'.png',timeout:20000});}
+                  }catch(e){bad.push({name:x.name,s,width,error:String(e).slice(0,200)});console.log('FAIL',x.slug,s,width,String(e).slice(0,200))}
+                  tested++;
+                }
+                await page.close();
+              });
+              await Promise.all(workers);await context.close();
+            }
+            await browser.close();console.log('BROWSER_SUMMARY',JSON.stringify({views:tested,failed:bad.length,issues:bad}));if(bad.length)process.exit(1)
+          })().catch(e=>{console.error(e);process.exit(1)})
+          JS
+          node /tmp/alikqa/check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alik6-editorial-screenshots
+          path: /tmp/editorial-shots/
+          retention-days: 7
+          if-no-files-found: ignore
