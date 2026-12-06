@@ -11,7 +11,28 @@
       1200,
       675
     ],
-    "sha256": "23c91c592515013f8913c4cf6f9627bdc679a3b0d7383ad536b7d332a3c85a53"
+    "sha256": "23c91c592515013f8913c4cf6f9627bdc679a3b0d7383ad536b7d332a3c85a53",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/basta-cisaru-030/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13120011-basta-cisaru-jirikovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/basta-cisaru-030/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13120011-basta-cisaru-jirikovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oW_A/kObgaqJNMnujDqtbCVrrge/a429.jpeg",
+        "sha256": "43df868f39e3a9feafc6c0dcdc97660d39e520ed8940914d9ae0487e119b3f1a"
+      },
+      {
+        "src": "/2026-11-25-elite/basta-cisaru-030/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13120011-basta-cisaru-jirikovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_B/nO1SBfAluiDshGGU2CK5S9V/5b41.jpeg",
+        "sha256": "cd574682af92dfc389e7657540ece3f72781d023fee0d6c1cdb55c173ff2550b"
+      }
+    ]
   },
   {
     "id": "066",
@@ -25,7 +46,28 @@
       900,
       900
     ],
-    "sha256": "bbc551b49934be091200176581025d000f88d9a5aa04efcc43313698e5190f71"
+    "sha256": "bbc551b49934be091200176581025d000f88d9a5aa04efcc43313698e5190f71",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/bezlepkove-bistro-u-vrzky-066/media/hero.jpg",
+        "source": "https://www.foodora.cz/restaurant/vxk1/bezlepkove-bistro-u-vrzky",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/bezlepkove-bistro-u-vrzky-066/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13538608-bezlepkove-bistro-u-vrzky-jindrichuv-hradec-i.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oe_A/nO1Ur3YPjBNlDMBLtEmTEal/045e.jpeg?fl=res,600,,1,ffffff",
+        "sha256": "88b03c4cd8379de7fde123bf70b219494121dab130cdcd7823c98b2f4168cb0e"
+      },
+      {
+        "src": "/2026-11-25-elite/bezlepkove-bistro-u-vrzky-066/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13538608-bezlepkove-bistro-u-vrzky-jindrichuv-hradec-i.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_ob_A/nPTQKDwGerBTFDoB1sDwRR0G/ffee.jpeg",
+        "sha256": "89676ac6350d6502168cb80dbdc872741aec9c7ba42009799d41f306672a4854"
+      }
+    ]
   },
   {
     "id": "079",
@@ -38,7 +80,14 @@
       1200,
       800
     ],
-    "sha256": "3b5201e09d04c19338fdd402034650a687843e55a55d848e285ab090ceee1090"
+    "sha256": "3b5201e09d04c19338fdd402034650a687843e55a55d848e285ab090ceee1090",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/bistro-chodska-079/media/hero.jpg",
+        "source": "https://www.restiq.cz/restaurace/bistro-chodska",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "054",
@@ -52,7 +101,28 @@
       1200,
       799
     ],
-    "sha256": "e69a2394f2e3a2b0778e9d5302be84944dcdcc39490703833d4f9f97d5f8672a"
+    "sha256": "e69a2394f2e3a2b0778e9d5302be84944dcdcc39490703833d4f9f97d5f8672a",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/bojanovicka-hospudka-054/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13256554-bojanovicka-hospudka-bojanovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/bojanovicka-hospudka-054/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13256554-bojanovicka-hospudka-bojanovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gV_e/ubGJcZ.jpeg",
+        "sha256": "ae5f879d016ec16e12beb14e4503a615145b957f15a71286b4abce90e1d34907"
+      },
+      {
+        "src": "/2026-11-25-elite/bojanovicka-hospudka-054/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13256554-bojanovicka-hospudka-bojanovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gZ_r/eGcZZ.jpeg",
+        "sha256": "99c8f4f4e0ff6b2facaa544c44145c498bc33094caf11a68b6c60ff369481f6e"
+      }
+    ]
   },
   {
     "id": "042",
@@ -66,7 +136,28 @@
       1200,
       900
     ],
-    "sha256": "5e3ab1b9bd17e8f328919e6919f6063a18800447fff3e9c1509dadacb698f4ec"
+    "sha256": "5e3ab1b9bd17e8f328919e6919f6063a18800447fff3e9c1509dadacb698f4ec",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/boleradska-hospudka-042/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13122686-boleradska-hospudka-boleradice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/boleradska-hospudka-042/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13122686-boleradska-hospudka-boleradice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gT_t/KwZC44.jpeg",
+        "sha256": "9f32b928e86805870633b42d3f75d4aa2038f540f4f513515aba4e1d19a3de53"
+      },
+      {
+        "src": "/2026-11-25-elite/boleradska-hospudka-042/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13122686-boleradska-hospudka-boleradice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/kQMlcCt5zmCni4DLYDHDk86A/d636.jpeg",
+        "sha256": "f5f13524717a83ba2d56b63eb9039b6d1702a962e5e77e2a1f4280c0ca6cae53"
+      }
+    ]
   },
   {
     "id": "029",
@@ -80,7 +171,28 @@
       1125,
       1500
     ],
-    "sha256": "6730e988255a51412a272f79094f2ad9c83939ec924da91cd7b6a1d5cd46bb47"
+    "sha256": "6730e988255a51412a272f79094f2ad9c83939ec924da91cd7b6a1d5cd46bb47",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/bystrokocko-029/media/hero.jpg",
+        "source": "https://budejce.cz/gastro-zazitky/132-kocici-kavarna-bystrokocko",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/bystrokocko-029/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13080129-bystrokocko-ceske-budejovice-3.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_D/4JHCwp.jpeg",
+        "sha256": "22ecfb214b0fef4544c140630cef3e69df4cc850759cb5ce0a5892523e280e46"
+      },
+      {
+        "src": "/2026-11-25-elite/bystrokocko-029/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13080129-bystrokocko-ceske-budejovice-3.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/nPXMbbUsvqCrBESEnRFp4mFV/452d.jpeg",
+        "sha256": "7c8314560d84e3090f43d1367d712ae2449007b00c7802e7a6b53016b6424b48"
+      }
+    ]
   },
   {
     "id": "069",
@@ -94,7 +206,28 @@
       750,
       499
     ],
-    "sha256": "91b8186e5d23ff30e29594b2091feb22017cdc18713787215ee611ec691bc614"
+    "sha256": "91b8186e5d23ff30e29594b2091feb22017cdc18713787215ee611ec691bc614",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/cafe-auspitz-069/media/hero.jpg",
+        "source": "https://www.hustopece.cz/cafe-auspitz",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/cafe-auspitz-069/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13324735-cafe-auspitz-hustopece.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QN_o/nmFEXV.jpeg",
+        "sha256": "270a08fdcd1735346a5a517625d21114c1038892701522bf9ee4957b6747ff41"
+      },
+      {
+        "src": "/2026-11-25-elite/cafe-auspitz-069/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13324735-cafe-auspitz-hustopece.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_m3_A/kPX8laQTIiDwk2pWI3XYW/30ef.mpo",
+        "sha256": "6fcfea85b85c0d52f8b0029af3a544e06e1c5009b47676d320decb6b91878abd"
+      }
+    ]
   },
   {
     "id": "062",
@@ -108,7 +241,28 @@
       1600,
       1200
     ],
-    "sha256": "b5ee0032576590adfe05b00acce22e049ce0928fd4f6b794ba77dd48814b7c02"
+    "sha256": "b5ee0032576590adfe05b00acce22e049ce0928fd4f6b794ba77dd48814b7c02",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/catering-pixi-na-strelnici-062/media/hero.jpg",
+        "source": "https://rokycansky.denik.cz/pribehy-a-rozhovory/restaurace-na-strelnici-rokycany-opet-otevreno-cukrarna-vino-bar-akce-tanecni.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/catering-pixi-na-strelnici-062/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13659530-catering-pixi-na-strelnici-rokycany-stred.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kBfrbpoeNDt0rrX6Fj56iE/2f74.jpeg",
+        "sha256": "cf93eda70822c43517210e2f5b206bc44da4f19f6628f23116d832d833154614"
+      },
+      {
+        "src": "/2026-11-25-elite/catering-pixi-na-strelnici-062/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13659530-catering-pixi-na-strelnici-rokycany-stred.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_of_A/nDJ4VEZEqD86wCD79FFFm3A/6e70.jpeg",
+        "sha256": "ce0c37b324fcde50058eb7babae87b5d88e00963111658b17a7e70189511221d"
+      }
+    ]
   },
   {
     "id": "009",
@@ -122,7 +276,28 @@
       1200,
       674
     ],
-    "sha256": "3ee6dab20aa7a93fb618536246557619c092f6bf9e1e7500483c31b2454c4f1f"
+    "sha256": "3ee6dab20aa7a93fb618536246557619c092f6bf9e1e7500483c31b2454c4f1f",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/chata-bernava-009/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13077921-restaurace-chata-bernava-blatno-zakouti.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/chata-bernava-009/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13077921-restaurace-chata-bernava-blatno-zakouti.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QN_q/2V0CCM.jpeg",
+        "sha256": "3a8b34af4e5f147d786442951c8f094cfed200e93228665935afa622f1cd5502"
+      },
+      {
+        "src": "/2026-11-25-elite/chata-bernava-009/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13077921-restaurace-chata-bernava-blatno-zakouti.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/nCTUX1iX5BWLrlK66GKLzLb/ecbd.jpeg",
+        "sha256": "693331c5509c3922483b6596b858705262011a63b233c58ad6a1148540c8616f"
+      }
+    ]
   },
   {
     "id": "034",
@@ -136,7 +311,28 @@
       1200,
       900
     ],
-    "sha256": "03c832ed0d624a87652a3ef7c56602ea70523b46380056f5839648c38b183aec"
+    "sha256": "03c832ed0d624a87652a3ef7c56602ea70523b46380056f5839648c38b183aec",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/chateau-garden-034/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13642451-chateau-garden-teplice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/chateau-garden-034/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13642451-chateau-garden-teplice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m1_A/nOyK4m0UavCYqMNV7wEJn/7be9.jpeg",
+        "sha256": "06ea61627c9e34edcdde22535537385fea03bec32975484f946ddc9db2fff8b0"
+      },
+      {
+        "src": "/2026-11-25-elite/chateau-garden-034/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13642451-chateau-garden-teplice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oW_A/nOzqs9nZOdBXMR3U1CdqQYh/3872.jpeg",
+        "sha256": "a3f6abe0b3bc4415cec505799c7df38d6784ac4fcafe9a9bf1cfb94ab7cf3308"
+      }
+    ]
   },
   {
     "id": "005",
@@ -150,7 +346,28 @@
       1200,
       798
     ],
-    "sha256": "7dcb3bb8f0bf9b14f530d6098d20bafbfbd2e56534ce5ae92dc350b55244748f"
+    "sha256": "7dcb3bb8f0bf9b14f530d6098d20bafbfbd2e56534ce5ae92dc350b55244748f",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/cukrarna-kremrolka-005/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13483575-cukrarna-kremrolka-stepanovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/cukrarna-kremrolka-005/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13483575-cukrarna-kremrolka-stepanovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_p/6C8Hh.jpeg",
+        "sha256": "1dc95d79a528297ccafd24f85bdee8c29309656a1dec13e95b23cf03cd6f5051"
+      },
+      {
+        "src": "/2026-11-25-elite/cukrarna-kremrolka-005/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13483575-cukrarna-kremrolka-stepanovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpCYmZ7VkCEgknz/d5c2.jpeg",
+        "sha256": "c8510efd24d47a5f4fa80fdb504ade110b01cd5f046b5d4f3a1394f24b1a2504"
+      }
+    ]
   },
   {
     "id": "067",
@@ -164,7 +381,28 @@
       1200,
       799
     ],
-    "sha256": "d49c91c319343e37883e15ffcd5184444e429821beb40b0c3eb03ccf3a6209d6"
+    "sha256": "d49c91c319343e37883e15ffcd5184444e429821beb40b0c3eb03ccf3a6209d6",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/cukrarna-u-horaku-067/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13118323-cukrarna-u-horaku-litvinov-horni-litvinov.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/cukrarna-u-horaku-067/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13118323-cukrarna-u-horaku-litvinov-horni-litvinov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gX_t/PItcHX.jpeg",
+        "sha256": "a15f7fbca42acd55e2be7273a8ca86de304a120297ce175fbb9d0fd62dc3de54"
+      },
+      {
+        "src": "/2026-11-25-elite/cukrarna-u-horaku-067/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13118323-cukrarna-u-horaku-litvinov-horni-litvinov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oc_A/nPvSisOTaMsSOlCq0EHOZEq/cb45.jpeg",
+        "sha256": "d242eea2386254e36dacff8939b856048b2cb75984b2efd0de26b19da08c78f4"
+      }
+    ]
   },
   {
     "id": "064",
@@ -178,7 +416,14 @@
       1200,
       800
     ],
-    "sha256": "36de78318b073b910ada185d41948198fee8e0284022d6b65f73ecb88b3118e1"
+    "sha256": "36de78318b073b910ada185d41948198fee8e0284022d6b65f73ecb88b3118e1",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/cukrarna-u-radnice-064/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/461944-cukrarna-u-radnice-litvinov-horni-litvinov.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "007",
@@ -192,7 +437,28 @@
       1195,
       900
     ],
-    "sha256": "a800526756100d085b6711fece9d195c7c2dfe9e8b6be492c8a720beb2b82b50"
+    "sha256": "a800526756100d085b6711fece9d195c7c2dfe9e8b6be492c8a720beb2b82b50",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/farma-mechnov-restaurace-007/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13751065-farma-mechnov-restaurace-divisov-mechnov.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/farma-mechnov-restaurace-007/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13751065-farma-mechnov-restaurace-divisov-mechnov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojID1ZUrKYRDRlgdB/7f8f.jpeg",
+        "sha256": "bc9f844f01c62266ddccff9d0d6b0f865e3e329652cd8ae48a7931a6bee1680f"
+      },
+      {
+        "src": "/2026-11-25-elite/farma-mechnov-restaurace-007/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13751065-farma-mechnov-restaurace-divisov-mechnov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/kBkJRwehYQKXlDsVDRlgQU/ea77.jpeg",
+        "sha256": "09263acd9af32169c8f8356eccc3d199b15690a0b28ddae14aa20c800276b851"
+      }
+    ]
   },
   {
     "id": "016",
@@ -206,7 +472,28 @@
       1200,
       800
     ],
-    "sha256": "608767b18d087598aa5c5870c88e27bf392df4b63fee932fda97d49c701e6281"
+    "sha256": "608767b18d087598aa5c5870c88e27bf392df4b63fee932fda97d49c701e6281",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/gourmet-lounge-016/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12816647-gourmet-lounge-lanskroun-vnitrni-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/gourmet-lounge-016/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12816647-gourmet-lounge-lanskroun-vnitrni-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/2Bf2J2.jpeg",
+        "sha256": "c8942c1e11147a6b38f87538a41fa16e090fae2f700300e7ad81b8f5765367fc"
+      },
+      {
+        "src": "/2026-11-25-elite/gourmet-lounge-016/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12816647-gourmet-lounge-lanskroun-vnitrni-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_ob_B/kBj94XhVwCk8nVB5mD5krqE/ce63.jpeg",
+        "sha256": "321b970d0eca5e21b85d697f660b75549d6515f53acfadfce4ab24682ce64b4c"
+      }
+    ]
   },
   {
     "id": "033",
@@ -220,7 +507,28 @@
       1200,
       900
     ],
-    "sha256": "4b5f51d6e2d29b6f60aab4098a9daa8285fcc24e6bf46f75f88299d1bff38aba"
+    "sha256": "4b5f51d6e2d29b6f60aab4098a9daa8285fcc24e6bf46f75f88299d1bff38aba",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hospoda-pod-kastany-033/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13645856-hospoda-pod-kastany-razova.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hospoda-pod-kastany-033/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13645856-hospoda-pod-kastany-razova.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QO_BD/XhihM.jpeg",
+        "sha256": "d0f292378ba3b4bd53a65c3196e669d0a1933d50d6e3a0673a54faae89100f8e"
+      },
+      {
+        "src": "/2026-11-25-elite/hospoda-pod-kastany-033/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13645856-hospoda-pod-kastany-razova.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QN_8/xowfw.jpeg",
+        "sha256": "3f5a0c40cba04dbbc2c930de2c669d124a06c48944ec44c4262c78ecf6a158ea"
+      }
+    ]
   },
   {
     "id": "076",
@@ -234,7 +542,28 @@
       1200,
       800
     ],
-    "sha256": "dfa4a8e9baae2e80ddc29d047a30a1510a2cb5a5de3f5489a5ba2f41073bccdd"
+    "sha256": "dfa4a8e9baae2e80ddc29d047a30a1510a2cb5a5de3f5489a5ba2f41073bccdd",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hospoda-stare-smrkovice-076/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13903285-hospoda-stare-smrkovice-stare-smrkovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hospoda-stare-smrkovice-076/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13903285-hospoda-stare-smrkovice-stare-smrkovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oe_A/kOzmiQlmfoDuFBcELmEspohr/29c0.jpeg",
+        "sha256": "efa9c561149bbf2f38f6832660f73bd929805be9b36701c13c79e465266bd009"
+      },
+      {
+        "src": "/2026-11-25-elite/hospoda-stare-smrkovice-076/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13903285-hospoda-stare-smrkovice-stare-smrkovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oe_A/nO1Ur3YPjBD7Q0hmzEk94CL/f605.jpeg",
+        "sha256": "a0d3a4d87649366cd673418bd70d4c33e7a529334d5f5364ca6051ff2b0f53f8"
+      }
+    ]
   },
   {
     "id": "053",
@@ -248,7 +577,28 @@
       683,
       900
     ],
-    "sha256": "0868f13130a587b7a2cbe114e119c48834def541c693d5308986f1de01fd2460"
+    "sha256": "0868f13130a587b7a2cbe114e119c48834def541c693d5308986f1de01fd2460",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hospudka-na-kovarne-053/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13525349-hospudka-na-kovarne-veselicko.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hospudka-na-kovarne-053/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13525349-hospudka-na-kovarne-veselicko.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QI_y/62VBEtG.jpeg?fl=res,600,,1,ffffff",
+        "sha256": "32c688403a7be510aeb68d970a65c67593dc889b6be4543dfe736f638fcff778"
+      },
+      {
+        "src": "/2026-11-25-elite/hospudka-na-kovarne-053/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13525349-hospudka-na-kovarne-veselicko.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qC_A/nO2CysqjGrC2szhZ4kHDtRdN/eb2d.jpeg",
+        "sha256": "967fe08d5eaf1c21441ac868bbf7293bd0ded4f524b6c32bd56bb92aebc10c5e"
+      }
+    ]
   },
   {
     "id": "050",
@@ -262,7 +612,28 @@
       1024,
       768
     ],
-    "sha256": "f23bd5e2464770369a7a721f42acdfe34116f943fb0354a8e15d2de825dda41f"
+    "sha256": "f23bd5e2464770369a7a721f42acdfe34116f943fb0354a8e15d2de825dda41f",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hospudka-u-fugase-050/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13663604-hospudka-u-fugase-hovorany.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hospudka-u-fugase-050/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13663604-hospudka-u-fugase-hovorany.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QR_y/nSMsOn.jpeg",
+        "sha256": "6f88afdc0f38b58aa79444076896aa68d7180722eb93fa00cf2ace5267270986"
+      },
+      {
+        "src": "/2026-11-25-elite/hospudka-u-fugase-050/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13663604-hospudka-u-fugase-hovorany.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_ob_A/nPTQKDwGerpxkyDwMD0NrUp/14f2.jpeg",
+        "sha256": "e986813d06d9a9794eb0a5ef5990b87f95cd94c33ca40099f1bad60226e2cba4"
+      }
+    ]
   },
   {
     "id": "048",
@@ -276,7 +647,28 @@
       1200,
       799
     ],
-    "sha256": "99247118be553e198dedad30c6ef99bdb09acdab49ec92c7f08689f864579deb"
+    "sha256": "99247118be553e198dedad30c6ef99bdb09acdab49ec92c7f08689f864579deb",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hospudka-u-zvona-048/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13354718-hospudka-u-zvona-otrokovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hospudka-u-zvona-048/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13354718-hospudka-u-zvona-otrokovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_k/NmXC6V.jpeg",
+        "sha256": "cf2c481e2c5f5f28097730879306bea4c4112cff70926477aa87a7f33024cbad"
+      },
+      {
+        "src": "/2026-11-25-elite/hospudka-u-zvona-048/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13354718-hospudka-u-zvona-otrokovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QK_4/N2tBHZa.jpeg",
+        "sha256": "8a9b335aa147c1eb2ce6ae106d5822f4fc1499a955f4ded5ff76d5438c81a6b7"
+      }
+    ]
   },
   {
     "id": "006",
@@ -290,7 +682,28 @@
       1200,
       900
     ],
-    "sha256": "519abf3770dfd331f75cea6a0bbebd149b2773d5a83d4ebbf332a64876012e9c"
+    "sha256": "519abf3770dfd331f75cea6a0bbebd149b2773d5a83d4ebbf332a64876012e9c",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hostinec-lotz-006/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/14025761-hostinec-lotz-rejstejn-klastersky-mlyn.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hostinec-lotz-006/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/14025761-hostinec-lotz-rejstejn-klastersky-mlyn.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/UdKBWTT.jpeg",
+        "sha256": "c83cfa42ca6ded4ddd8ade67c766eb7b50552050bbd3e757429c1894c0bb5b7e"
+      },
+      {
+        "src": "/2026-11-25-elite/hostinec-lotz-006/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/14025761-hostinec-lotz-rejstejn-klastersky-mlyn.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/Go9BWp8.jpeg",
+        "sha256": "f0f0c4c6c1e074789a07bf4c6d95970f210e14dcb64bf5c8673251c5d30f547e"
+      }
+    ]
   },
   {
     "id": "044",
@@ -304,7 +717,28 @@
       1200,
       675
     ],
-    "sha256": "f34a716763f8009988bc361e7e337f11f7cd58c55500b863c63c66dac4bfe5c0"
+    "sha256": "f34a716763f8009988bc361e7e337f11f7cd58c55500b863c63c66dac4bfe5c0",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hostinec-u-jezeri-044/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13166641-hostinec-u-jezeri-horni-jiretin-cernice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hostinec-u-jezeri-044/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13166641-hostinec-u-jezeri-horni-jiretin-cernice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QP_x/YjyYb.jpeg",
+        "sha256": "416b3cf11c53fc95765679d85bf3354183689a37a298c505236f6d7235033fe3"
+      },
+      {
+        "src": "/2026-11-25-elite/hostinec-u-jezeri-044/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13166641-hostinec-u-jezeri-horni-jiretin-cernice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oW_A/nO1SBfAluiDshGGxDCW2FUb/f5fa.jpeg",
+        "sha256": "574cc2097e25ac43cfa26bdce20d609ae7d5b1a164a2c6cff903447f9ff99241"
+      }
+    ]
   },
   {
     "id": "017",
@@ -318,7 +752,28 @@
       1200,
       900
     ],
-    "sha256": "c98ad5009179555736c7439f179148f19f555c01d876d8e4c2d7d3f6e5db6429"
+    "sha256": "c98ad5009179555736c7439f179148f19f555c01d876d8e4c2d7d3f6e5db6429",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/hostinec-u-zaruby-017/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13109523-hostinec-u-zaruby-drozdov.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/hostinec-u-zaruby-017/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13109523-hostinec-u-zaruby-drozdov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QI_z/8PXi23.jpeg",
+        "sha256": "689d79f43122f2ad81785109281a1ed1aedbebc12689b17e55fc2921df98aa76"
+      },
+      {
+        "src": "/2026-11-25-elite/hostinec-u-zaruby-017/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13109523-hostinec-u-zaruby-drozdov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gS_8/TJ4VY.jpeg",
+        "sha256": "4617c3c97b9e95e973d832eb21f8785aba78616f5010b81b5181420ddd06072e"
+      }
+    ]
   },
   {
     "id": "052",
@@ -332,7 +787,28 @@
       1200,
       675
     ],
-    "sha256": "d32931d61f17b45e200f5de5925465ca98afe5a59776c4923776a292ef447f0e"
+    "sha256": "d32931d61f17b45e200f5de5925465ca98afe5a59776c4923776a292ef447f0e",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/kejzlicka-hospudka-052/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13139867-kejzlicka-hospudka-kejzlice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/kejzlicka-hospudka-052/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13139867-kejzlicka-hospudka-kejzlice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gW_f/epyP3p.jpeg",
+        "sha256": "38520395440911a07503c760ba0a42f9aaae4190cfa4e8ffb58584f047f94f0d"
+      },
+      {
+        "src": "/2026-11-25-elite/kejzlicka-hospudka-052/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13139867-kejzlicka-hospudka-kejzlice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qD_A/nO2CysqjGrScbvSRRHIvQRr/28d3.jpeg",
+        "sha256": "1777468952a1e306b55e0f5cb08e97dde07f833b44eae62ecad5284927177005"
+      }
+    ]
   },
   {
     "id": "078",
@@ -346,7 +822,28 @@
       565,
       900
     ],
-    "sha256": "0e333660e5bfc3f06685e16541f227d48fdf76979f9ac2518a486a9c28dd6d29"
+    "sha256": "0e333660e5bfc3f06685e16541f227d48fdf76979f9ac2518a486a9c28dd6d29",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/kiosek-houkala-078/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13014969-kiosek-houkala-krasovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/kiosek-houkala-078/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13014969-kiosek-houkala-krasovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qA_A/kcHp2YdDtBwNESBZEdGfN9GJ/4363.jpeg",
+        "sha256": "0ee89be4975e04caef0c12cbdf4c7425988dc6c7be74e2e97b090dbdd05e3ad1"
+      },
+      {
+        "src": "/2026-11-25-elite/kiosek-houkala-078/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13014969-kiosek-houkala-krasovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QL_2/pSMfQe.jpeg",
+        "sha256": "f85296789abeeb83836f6103e5d8e29f66f3c8dc026c62364b1de508b3b164e8"
+      }
+    ]
   },
   {
     "id": "043",
@@ -360,12 +857,35 @@
       1200,
       801
     ],
-    "sha256": "e5d2abc1e6958358eae30ea4d8a16a594b1448be845a03ef879e2423e43c264e"
+    "sha256": "e5d2abc1e6958358eae30ea4d8a16a594b1448be845a03ef879e2423e43c264e",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/klastersky-hostinec-u-karlovych-varu-043/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13356447-klastersky-hostinec-u-karlovych-varu-mnichovo-hradiste.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/klastersky-hostinec-u-karlovych-varu-043/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13356447-klastersky-hostinec-u-karlovych-varu-mnichovo-hradiste.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QO_m/6ylD9E.jpeg",
+        "sha256": "39339711dbc933daeacedec613bff726cd39d5b968b4d03335c45d246b4f2299"
+      },
+      {
+        "src": "/2026-11-25-elite/klastersky-hostinec-u-karlovych-varu-043/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13356447-klastersky-hostinec-u-karlovych-varu-mnichovo-hradiste.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qD_A/kQMlcCt5zmBDp4mWRLHPWSER/4c7c.jpeg",
+        "sha256": "825fa5ba8589bed0f6796d5642de3c6da24c7dfa381c8ede1c6112df6d61437c"
+      }
+    ]
   },
   {
     "id": "073",
     "status": "unresolved",
-    "source": "https://en.firmy.cz/company/14053325-kocici-sen-cafe-trutnov-dolni-predmesti.html"
+    "source": "https://en.firmy.cz/company/14053325-kocici-sen-cafe-trutnov-dolni-predmesti.html",
+    "fallback": "/2026-11-25-elite/kocici-sen-cafe-bar-073/media/illustration.jpg",
+    "gallery": []
   },
   {
     "id": "070",
@@ -379,7 +899,28 @@
       1800,
       1195
     ],
-    "sha256": "77fb1d081b04747028ce9be3f5b6c459d2e2bc0c8265dfae55995246baee710d"
+    "sha256": "77fb1d081b04747028ce9be3f5b6c459d2e2bc0c8265dfae55995246baee710d",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/kouzelna-kavarna-070/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13817723-kouzelna-kavarna-olomouc-olomouc.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/kouzelna-kavarna-070/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13660523-kouzelna-kavarna-ostrava-moravska-ostrava.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QN_BB/dvKBKf.jpeg?fl=res,600,,1,ffffff",
+        "sha256": "e173dfcdd2ca9ce3594b4b8201dcf54fff42cb0aa328cbb2c691f846331bd686"
+      },
+      {
+        "src": "/2026-11-25-elite/kouzelna-kavarna-070/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13660523-kouzelna-kavarna-ostrava-moravska-ostrava.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m3_A/kQOIvbF2D103URhlByqv5S/b19a.jpeg",
+        "sha256": "2258b8851ff0096a9abc84a990e6249ea7c06c90e92754795dff0d299e9ef9d7"
+      }
+    ]
   },
   {
     "id": "001",
@@ -393,7 +934,14 @@
       1000,
       750
     ],
-    "sha256": "2406d3adc6a4a01ab80b15d4250124b0f8f91402dc71e5c5249e024e52ad812d"
+    "sha256": "2406d3adc6a4a01ab80b15d4250124b0f8f91402dc71e5c5249e024e52ad812d",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/krystal-zr-s-r-o-restaurace-a-discobar-krystal-001/media/hero.jpg",
+        "source": "https://www.zdarskypruvodce.cz/restaurace-krystal/",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "025",
@@ -407,7 +955,28 @@
       1200,
       798
     ],
-    "sha256": "ad86fab1709f60c27ab13cb8e47bf10b364d7dae03463254c27d58c540976114"
+    "sha256": "ad86fab1709f60c27ab13cb8e47bf10b364d7dae03463254c27d58c540976114",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/kulturni-dum-nemcice-025/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12877806-kulturni-dum-nemcice-nemcice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/kulturni-dum-nemcice-025/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12877806-kulturni-dum-nemcice-nemcice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/7sYwZo.jpeg",
+        "sha256": "be374f99980e47c6e00820c0df0b64a5c6ba5c9254d3159438735aac538def02"
+      },
+      {
+        "src": "/2026-11-25-elite/kulturni-dum-nemcice-025/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12877806-kulturni-dum-nemcice-nemcice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m3_A/kQOIvbF2D1C1XuFjlB1VmLQ/794a.jpeg",
+        "sha256": "b180eee58768c24292b0cfd06add2968a1131ac2234c54a837245bc8d8f19d69"
+      }
+    ]
   },
   {
     "id": "020",
@@ -421,20 +990,62 @@
       1200,
       799
     ],
-    "sha256": "40aa29ca8e1e22db9d54edf5c4df093fc273dd37e8d8deb703a02bd087fccfde"
+    "sha256": "40aa29ca8e1e22db9d54edf5c4df093fc273dd37e8d8deb703a02bd087fccfde",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/la-tera-cafe-bistro-020/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13545085-la-tera-cafe-bistro-veverska-bityska.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/la-tera-cafe-bistro-020/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13545085-la-tera-cafe-bistro-veverska-bityska.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oX_A/nOzqs9nZOdDoRMetPClg1Tz/ed62.jpeg",
+        "sha256": "d0e46f9e15ba3b86746b1f07730caeae997c7fc30b900f81bd5bcc07986b0d15"
+      },
+      {
+        "src": "/2026-11-25-elite/la-tera-cafe-bistro-020/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13545085-la-tera-cafe-bistro-veverska-bityska.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oX_A/nOzqs9nZOdwXr3kAClg2BX/5e89.jpeg",
+        "sha256": "7283ee0e96fd0505e9bbf87cd1694ff9f312dc45feca2b9552645e0ecd2d96fa"
+      }
+    ]
   },
   {
     "id": "022",
     "status": "source-associated",
-    "source": "https://www.menicka.cz/8260-musov21-s.-r.-o..html",
+    "source": "https://www.firmy.cz/detail/13419713-musov-21-drnholec.html",
     "dir": "musov-21-022",
-    "image": "https://www.menicka.cz/images/og-image.jpg",
-    "kind": "metadata alternativního profilu",
+    "image": "https://d34-a.sdn.cz/d_34/c_img_gS_x/CBQd5Q.jpeg",
+    "kind": "dodatečně ověřený snímek z profilu",
     "size": [
-      800,
-      533
+      1800,
+      875
     ],
-    "sha256": "a7da19b8438774783569231e7e177ddc6c9ac1f44c59fc4bbefdb7cea4951011"
+    "sha256": "f4de2009fc4d6f6d42fc485f0b4f15d3af1ecee5525bab952ebc54f3e009e467",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/musov-21-022/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13419713-musov-21-drnholec.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/musov-21-022/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13419713-musov-21-drnholec.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_gQ_y/xWDd5q.jpeg",
+        "sha256": "a4df0d0041589a1cc00ac63cc5c9b37499d76c0fafcb75e876b669bebadbe243"
+      },
+      {
+        "src": "/2026-11-25-elite/musov-21-022/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13419713-musov-21-drnholec.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kQOIvbF2D1DN63hv1CBErZk/2932.jpeg",
+        "sha256": "78f8460672a90687dea824f1c22cec65083b1ba0039982aa3b9272e85d97d885"
+      }
+    ]
   },
   {
     "id": "038",
@@ -448,7 +1059,28 @@
       1800,
       1285
     ],
-    "sha256": "4b56b55f7142f9814b133b8bb028ffbe702f005ebd0e42d5a86c714256ff322f"
+    "sha256": "4b56b55f7142f9814b133b8bb028ffbe702f005ebd0e42d5a86c714256ff322f",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/na-vinici-038/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/2660804-na-vinici-praha-smichov.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/na-vinici-038/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/2660804-na-vinici-praha-smichov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/nlUGSU.jpeg",
+        "sha256": "e170cb7a447575402631f5634d2c68e730b20b1cf1f48534eae862f3ed4abc4f"
+      },
+      {
+        "src": "/2026-11-25-elite/na-vinici-038/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/2660804-na-vinici-praha-smichov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oa_A/nQOSLp28xnB7NkXB8vDf36nJ/a10d.mpo",
+        "sha256": "d5eaa04694f2ebe1c24c422c93cd50a030b2a0101b5c17d6404fd16c836d23fa"
+      }
+    ]
   },
   {
     "id": "011",
@@ -462,7 +1094,28 @@
       1200,
       432
     ],
-    "sha256": "293fbfdc40e05fab8fe83904c905bbb539412d08aa75d370349a51947a731561"
+    "sha256": "293fbfdc40e05fab8fe83904c905bbb539412d08aa75d370349a51947a731561",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/obecni-hostinec-provodov-sonov-011/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/14000145-obecni-hostinec-provodov-sonov-provodov-sonov-sonov-u-noveho-mesta-nad-metuji.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/obecni-hostinec-provodov-sonov-011/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/14000145-obecni-hostinec-provodov-sonov-provodov-sonov-sonov-u-noveho-mesta-nad-metuji.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qD_B/nEwftpXyZJX4uWlHVWFmC/42b5.jpeg",
+        "sha256": "2c96c8962821a00935451a94f23dda9e077dc7f339485675e912b9af37aa1c5d"
+      },
+      {
+        "src": "/2026-11-25-elite/obecni-hostinec-provodov-sonov-011/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/14000145-obecni-hostinec-provodov-sonov-provodov-sonov-sonov-u-noveho-mesta-nad-metuji.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qA_A/nCTUX1iX5CNPfpBVZZGbPAsg/da6a.jpeg",
+        "sha256": "148972b3835874172334f9b7e64846202e9480ab4f637731d74b242a7f9bb842"
+      }
+    ]
   },
   {
     "id": "021",
@@ -476,20 +1129,36 @@
       1200,
       801
     ],
-    "sha256": "ffecc027e400e43d03618b5abe1d62d7f61bf528dd578b2fcfd88b204ce774c6"
+    "sha256": "ffecc027e400e43d03618b5abe1d62d7f61bf528dd578b2fcfd88b204ce774c6",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/orfeus-cafe-wine-021/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13407397-orfeus-cafe-wine-nejdek.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/orfeus-cafe-wine-021/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13407397-orfeus-cafe-wine-nejdek.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QP_r/uvqFqn.jpeg",
+        "sha256": "ce1bad5fbbeec866f0bfe74159fac44f823aa57d8f029be221a198b4c3e5e21f"
+      },
+      {
+        "src": "/2026-11-25-elite/orfeus-cafe-wine-021/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13407397-orfeus-cafe-wine-nejdek.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_ob_A/nPTQKDwGerBTFDoB59D3xJDB/603b.mpo",
+        "sha256": "784d97d7439d0827e2be238518e59cdc699dd8f37a1ede68c9241a3a87a5df62"
+      }
+    ]
   },
   {
     "id": "071",
-    "status": "source-associated",
+    "status": "unresolved",
     "source": "https://www.kavarnasdetskymkoutkem.cz/cafe/kafe-kakao",
     "dir": "peliszek-jihlava-071",
-    "image": "https://www.kavarnasdetskymkoutkem.cz/Kavarna-s-detskym-koutkem_og.jpg",
-    "kind": "metadata alternativního profilu",
-    "size": [
-      1200,
-      630
-    ],
-    "sha256": "c27f9bae6da245a9a6390a54c765a29774dd790e9e3fb9484b87839b5b65d379"
+    "fallback": "/2026-11-25-elite/peliszek-jihlava-071/media/illustration.jpg",
+    "gallery": []
   },
   {
     "id": "032",
@@ -503,7 +1172,28 @@
       1200,
       900
     ],
-    "sha256": "a817c4f3de119728f84c5966ab316cc226f526e48507836393227b5a074c5458"
+    "sha256": "a817c4f3de119728f84c5966ab316cc226f526e48507836393227b5a074c5458",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/petkafe-032/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13134516-petkafe-prerov-i-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/petkafe-032/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13134516-petkafe-prerov-i-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_y/fXwVEV.jpeg",
+        "sha256": "fc1d11c6d681e7b89168de4cc023d6ae314c6bfa6d0fc5264a9bbf06c1ca9fab"
+      },
+      {
+        "src": "/2026-11-25-elite/petkafe-032/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13134516-petkafe-prerov-i-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_QR_t/8umcZj.jpeg",
+        "sha256": "02148dda7639058c4ce33718136d77a967789bfb83ae971a55539413bf70f425"
+      }
+    ]
   },
   {
     "id": "008",
@@ -517,7 +1207,28 @@
       1600,
       1043
     ],
-    "sha256": "3b01e241671e53cd715454a53acaba30cab4cb5ff6819900a1965ede469e88f1"
+    "sha256": "3b01e241671e53cd715454a53acaba30cab4cb5ff6819900a1965ede469e88f1",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/pivovar-steborice-s-r-o-008/media/hero.jpg",
+        "source": "https://www.eubytko.cz/ubytovani/penzion-pivovar-steborice/",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/pivovar-steborice-s-r-o-008/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12874415-pivovar-steborice-steborice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_H/BMSZll.jpeg",
+        "sha256": "4596cd4b8bfd4158e828a216bde07908669e5bedc13d16dd026e6a18ebc38b41"
+      },
+      {
+        "src": "/2026-11-25-elite/pivovar-steborice-s-r-o-008/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12874415-pivovar-steborice-steborice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QK_BC/SfqDMn.jpeg",
+        "sha256": "2f2005148adafa94541af09400ce5ae987f7c5464aa0d0a937a1670dc1f048e8"
+      }
+    ]
   },
   {
     "id": "002",
@@ -531,7 +1242,28 @@
       1137,
       900
     ],
-    "sha256": "37219603a72f81bf965763d0f72c56cd43810f759adcfe47026c3bd182924964"
+    "sha256": "37219603a72f81bf965763d0f72c56cd43810f759adcfe47026c3bd182924964",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/pivovarsky-sal-002/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13262859-pivovarsky-sal-litomerice-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/pivovarsky-sal-002/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13262859-pivovarsky-sal-litomerice-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/nPXMbbUsvqDzGaHGo0FtPqZG/5338.jpeg",
+        "sha256": "61278aeb0fdd64ca7ab98430c7a337f99cd30585902059cf04104f90f992e688"
+      },
+      {
+        "src": "/2026-11-25-elite/pivovarsky-sal-002/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13262859-pivovarsky-sal-litomerice-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/nPXMbbUsvqECACpJLZFtMGPD/c48d.jpeg",
+        "sha256": "8bc7c5277075309ba0f66660d4e9f571e7a00c2afdef14527220b39476577c38"
+      }
+    ]
   },
   {
     "id": "035",
@@ -545,7 +1277,28 @@
       1200,
       554
     ],
-    "sha256": "3bfd6a79eed40b35fddf144d5fb49cd0092e96a4e7313497f263b4a6a13a5eaa"
+    "sha256": "3bfd6a79eed40b35fddf144d5fb49cd0092e96a4e7313497f263b4a6a13a5eaa",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-cerveny-kohout-035/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13933111-restaurace-cerveny-kohout-plzen-radcice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-cerveny-kohout-035/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13933111-restaurace-cerveny-kohout-plzen-radcice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_of_A/kOzkBkwYBTxrzzBOUFDrlML/f66b.jpeg",
+        "sha256": "72cb579d6acac1ee74632cc35406a0704b30e72955afc7ee3bdcf32a905bee45"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-cerveny-kohout-035/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13933111-restaurace-cerveny-kohout-plzen-radcice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_og_A/nDJ4VEZEqCemGmFO1FLOU6m/01a5.mpo",
+        "sha256": "0464f64b2e94221891e6817f3db833943c8d04e659524bb380a4f3e213cea895"
+      }
+    ]
   },
   {
     "id": "015",
@@ -559,7 +1312,28 @@
       1200,
       800
     ],
-    "sha256": "a5e87d47fe70b85baa2c67c83efa6fbbac431acf68b36ad606d3306240628040"
+    "sha256": "a5e87d47fe70b85baa2c67c83efa6fbbac431acf68b36ad606d3306240628040",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-delnicky-dum-015/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/1989386-restaurace-delnicky-dum-oslavany.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-delnicky-dum-015/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/1989386-restaurace-delnicky-dum-oslavany.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/d3VByBu.jpeg",
+        "sha256": "12d63f7cd268b5502a515028cad932f6a4ef3b824800f6cdc82d03ea0c03dc83"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-delnicky-dum-015/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/1989386-restaurace-delnicky-dum-oslavany.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m1_A/kO1SI6eo54CFOmrUKu4Fn/fe4d.jpeg",
+        "sha256": "f4bf3d0c2b56c3dd2d260403257054a34ce17d257982b0eee48921c24db78ce0"
+      }
+    ]
   },
   {
     "id": "026",
@@ -573,7 +1347,28 @@
       1200,
       800
     ],
-    "sha256": "86d3079c2ec00f1af3e3a8c0579c77ea57a36928f58caf61ec963e909bb7e988"
+    "sha256": "86d3079c2ec00f1af3e3a8c0579c77ea57a36928f58caf61ec963e909bb7e988",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-destna-026/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13981275-restaurace-destna-destna.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-destna-026/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13981275-restaurace-destna-destna.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/nCTUX1iX5bIUBMC7GKuvPw/9d32.jpeg",
+        "sha256": "7abea56e150d317aed470a4bfe159103151146e3ed3d6712d6f9c7458cef6aeb"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-destna-026/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13981275-restaurace-destna-destna.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kcHp2YdDtCDcb5JGpGK3zx1/3ed3.jpeg",
+        "sha256": "1c0fcd38a4b860b6c0604bd0271c561f387d5c15f0f06441137305edbe968c48"
+      }
+    ]
   },
   {
     "id": "037",
@@ -587,7 +1382,14 @@
       822,
       520
     ],
-    "sha256": "6e95eb6a76c87cddf62c6684a15eddd56f1ff83a549aef552d16c50ddca2fedd"
+    "sha256": "6e95eb6a76c87cddf62c6684a15eddd56f1ff83a549aef552d16c50ddca2fedd",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-domasinska-brana-037/media/hero.jpg",
+        "source": "https://www.vlasimskypark.cz/tipy-pro-navstevniky/restaurace-a-obcerstveni-v-parku",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "057",
@@ -600,7 +1402,14 @@
       550,
       733
     ],
-    "sha256": "9a8ef5ab6e436b0dd2d94a4b8ba529eeee629e743fda1a3967656393f56bb5cf"
+    "sha256": "9a8ef5ab6e436b0dd2d94a4b8ba529eeee629e743fda1a3967656393f56bb5cf",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-formanka-brno-057/media/hero.jpg",
+        "source": "https://restaurantguru.com/Formanka-Brno",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "045",
@@ -614,7 +1423,28 @@
       1200,
       675
     ],
-    "sha256": "f4224342384f99d67d6deb71de75d5a2209e8ff835e36f1cd1305425c5863918"
+    "sha256": "f4224342384f99d67d6deb71de75d5a2209e8ff835e36f1cd1305425c5863918",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-komorany-045/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/14020793-restaurace-komorany-komorany.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-komorany-045/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/14020793-restaurace-komorany-komorany.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/kQMlcCt5zmwiaBD0sG0WAkX/a5de.jpeg",
+        "sha256": "cff0e49aee1722756721cea8b34d9db5ff31e9e4926ff8f65ffe0651f28fa7d9"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-komorany-045/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/14020793-restaurace-komorany-komorany.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/nO2CysqjGrDPliFGZbG0WAlV/2e78.jpeg",
+        "sha256": "970996bd7c21586f3d58c2ca9eb74a2b9d6ec6a96b6507ebf57fa19971b5edcf"
+      }
+    ]
   },
   {
     "id": "010",
@@ -628,7 +1458,28 @@
       1200,
       798
     ],
-    "sha256": "fc0accde16f927999357a43e63e4d1b7b13377d2009ea822b4e5a807520a19f1"
+    "sha256": "fc0accde16f927999357a43e63e4d1b7b13377d2009ea822b4e5a807520a19f1",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-na-dlouhe-010/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12750987-restaurace-na-dlouhe-olomouc-lazce.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-na-dlouhe-010/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12750987-restaurace-na-dlouhe-olomouc-lazce.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_F_L/ByGWB.jpeg",
+        "sha256": "e34af0314110046ba43b1f8676e17dc73c5a7e1299a077ceda82af53007f057f"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-na-dlouhe-010/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12750987-restaurace-na-dlouhe-olomouc-lazce.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_E_I/pGoVs.jpeg",
+        "sha256": "448b7d57bd8e2373bd12721a5c860e9ec41053cd760cffc7ede4edf00070a467"
+      }
+    ]
   },
   {
     "id": "019",
@@ -642,12 +1493,62 @@
       1200,
       799
     ],
-    "sha256": "4af529127a9a9094abed3b4b053316001d5376eb71f51874dc73e45dd1789f48"
+    "sha256": "4af529127a9a9094abed3b4b053316001d5376eb71f51874dc73e45dd1789f48",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-na-zebracce-019/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13117433-restaurace-na-zebracce-bystrice-pod-hostynem-hlinsko-pod-hostynem.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-na-zebracce-019/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13117433-restaurace-na-zebracce-bystrice-pod-hostynem-hlinsko-pod-hostynem.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/vIaBbmt.jpeg",
+        "sha256": "4dd3c45bb87e761015b1ce79a461b35d36d3ca215f4a2ac1fb6c048c3e13ce87"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-na-zebracce-019/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13117433-restaurace-na-zebracce-bystrice-pod-hostynem-hlinsko-pod-hostynem.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_ob_A/nPTQKDwGerDZzxhDUUDzSZMv/0618.jpeg",
+        "sha256": "5b94509f2990f2540c07d4a0837e95148c32b3b98441ffff1c5ec5a90112b6c1"
+      }
+    ]
   },
   {
     "id": "055",
-    "status": "unresolved",
-    "source": "https://www.firmy.cz/detail/13548199-restaurace-pod-habesem-palkovice.html"
+    "status": "source-associated",
+    "source": "https://www.firmy.cz/detail/13548199-restaurace-pod-habesem-palkovice.html",
+    "dir": "restaurace-pod-habesem-055",
+    "image": "https://d34-a.sdn.cz/d_34/c_img_of_A/nOztZkD4ZlBWHnvD3WE6hPfH/5ab3.mpo",
+    "kind": "dodatečně ověřený snímek z profilu",
+    "size": [
+      1125,
+      1500
+    ],
+    "sha256": "f71977f58b711e334434ada0444ef2c8ee9a0dbcaaa5f34f32031c3b26d36df4",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-pod-habesem-055/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13548199-restaurace-pod-habesem-palkovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-pod-habesem-055/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13548199-restaurace-pod-habesem-palkovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_of_A/nOztZkD4ZlEAMYFD23E6hPmV/2a2a.mpo",
+        "sha256": "e94437a6ac8b20146dbbbf2bb8fd7855356a8e28378da1b93846246646bf676a"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-pod-habesem-055/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13548199-restaurace-pod-habesem-palkovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpBsBluVpCEe0K4/50ce.jpeg",
+        "sha256": "a555ab70aa3e4c629959df4a458e2657109cc946f2644c8694eb571c364ec750"
+      }
+    ]
   },
   {
     "id": "041",
@@ -661,7 +1562,14 @@
       1200,
       800
     ],
-    "sha256": "e32d5df58c4aeb981c3522149809f92e4dddb3aba15c3c4c26663dbf4a633ac0"
+    "sha256": "e32d5df58c4aeb981c3522149809f92e4dddb3aba15c3c4c26663dbf4a633ac0",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-pod-hradem-krivoklat-041/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13370013-restaurace-pod-hradem-krivoklat.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "012",
@@ -675,7 +1583,28 @@
       1200,
       799
     ],
-    "sha256": "5a63c9db25d655731075c9e8f9960e6429f8680900082e38b09348299cf9613e"
+    "sha256": "5a63c9db25d655731075c9e8f9960e6429f8680900082e38b09348299cf9613e",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-rychtar-012/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12894956-restaurace-rychtar-kamenicky.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-rychtar-012/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12894956-restaurace-rychtar-kamenicky.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/08fBATo.jpeg",
+        "sha256": "09bf5dbee3487e83f47c6c114b474dd678006e6f2bdeab8a0f888a16938b3852"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-rychtar-012/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12894956-restaurace-rychtar-kamenicky.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qE_A/nO573v8MsNCYTbpN7HHbr5jg/ddeb.jpeg",
+        "sha256": "0646ee8fc730c4ad5094fe3239c9e0b6f06df82dd34062d032c5c6ef16198065"
+      }
+    ]
   },
   {
     "id": "039",
@@ -689,7 +1618,28 @@
       1200,
       799
     ],
-    "sha256": "e868252cbeb70e68c97d9e05312d9a5e45f8b2e2174712d8df531f0f52756d7b"
+    "sha256": "e868252cbeb70e68c97d9e05312d9a5e45f8b2e2174712d8df531f0f52756d7b",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-sk-kladno-039/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13129271-restaurace-sk-kladno-kladno.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-sk-kladno-039/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13129271-restaurace-sk-kladno-kladno.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_F_E/pVfDmg.jpeg",
+        "sha256": "0d2cc3b78797468f0bb73c64217b84b51e84c2408fd5f827dbc75fd933b9d915"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-sk-kladno-039/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13129271-restaurace-sk-kladno-kladno.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QI_3/SLgQTV.jpeg",
+        "sha256": "cd2225aea17a12903163682ccf61150e44f56f19f1038f1e771c1f945b90c3b2"
+      }
+    ]
   },
   {
     "id": "075",
@@ -703,7 +1653,28 @@
       1200,
       800
     ],
-    "sha256": "0e8433c4544825cad14b798456096e7651be86a03230ec09b54039283a4cf323"
+    "sha256": "0e8433c4544825cad14b798456096e7651be86a03230ec09b54039283a4cf323",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-kaci-075/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12793552-restaurace-u-kaci-most.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-kaci-075/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12793552-restaurace-u-kaci-most.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QK_s/RIrRSH.jpeg",
+        "sha256": "1cec731e7148aa2491f158194f4329bf4ad02157945ddb2314d606ebc61427f9"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-kaci-075/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12793552-restaurace-u-kaci-most.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gZ_1/NdrIDA.jpeg",
+        "sha256": "6a9cb9e2237b53e7ce6f22d762cf3ec392dbe0cce7d9d3fa4737c6df94703960"
+      }
+    ]
   },
   {
     "id": "027",
@@ -717,7 +1688,28 @@
       1200,
       675
     ],
-    "sha256": "bcfabb7f123a96ef6bdaa7d8fa1ad8f2be6ff3c12eb58f09c10bc1946ea5e27e"
+    "sha256": "bcfabb7f123a96ef6bdaa7d8fa1ad8f2be6ff3c12eb58f09c10bc1946ea5e27e",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-kulturniho-domu-027/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13029081-restaurace-u-kulturniho-domu-polepy.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-kulturniho-domu-027/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13029081-restaurace-u-kulturniho-domu-polepy.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QJ_r/r91KkW.jpeg",
+        "sha256": "f11a2fb7d1b75404967b77e8e975527bc05c219595462dffef16b5f1bfc129e6"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-kulturniho-domu-027/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13029081-restaurace-u-kulturniho-domu-polepy.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qG_A/kcKfrMAkFCDh883BFIHH1OU/119d.jpeg",
+        "sha256": "41b46b79d6711ba7ac3d73705b384122ea4f12658640b84a3689564ed7adc843"
+      }
+    ]
   },
   {
     "id": "003",
@@ -731,7 +1723,28 @@
       1200,
       800
     ],
-    "sha256": "4c0074b295254d2f3c00ece8e8e7a279a1f58d5a78dd7675de0e39bf48afa159"
+    "sha256": "4c0074b295254d2f3c00ece8e8e7a279a1f58d5a78dd7675de0e39bf48afa159",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-maria-003/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12833986-restaurace-u-maria-holubov.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-maria-003/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12833986-restaurace-u-maria-holubov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/vTEf6x.jpeg",
+        "sha256": "7d322f0af778813e921861721383a36a248774b8f17b0b94b56c147a10d24c91"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-maria-003/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12833986-restaurace-u-maria-holubov.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QP_BJ/V5lMz.jpeg",
+        "sha256": "6901bd407e93607600040d667bb73e38482e68b97b2056e5825313ee11bacf4c"
+      }
+    ]
   },
   {
     "id": "047",
@@ -745,7 +1758,28 @@
       1800,
       1383
     ],
-    "sha256": "fb9a664736221c0a0c06a0778f5692b8e5234bf2b26e05d55f1b1a5de894fbec"
+    "sha256": "fb9a664736221c0a0c06a0778f5692b8e5234bf2b26e05d55f1b1a5de894fbec",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-netopyra-047/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13114935-restaurace-u-netopyra-male-kysice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-netopyra-047/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13114935-restaurace-u-netopyra-male-kysice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_E/G0nIMT.jpeg",
+        "sha256": "5ed9aa40bf77623d71f34c2163063952ce5eddef1a62ecc0942335e899a5e867"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-netopyra-047/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13114935-restaurace-u-netopyra-male-kysice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oc_A/kcukOQcMmDac1jBUMD9pg1F/732c.jpeg",
+        "sha256": "cbc528c1b6b69ec5aea62d051ba8f6cc3c00c1b3b3fbe698f272b9e3588772ee"
+      }
+    ]
   },
   {
     "id": "056",
@@ -759,7 +1793,28 @@
       1200,
       900
     ],
-    "sha256": "0edc3e45afa832ae0592b33751b81127e87f4af63b7849558fd41b1208ec1938"
+    "sha256": "0edc3e45afa832ae0592b33751b81127e87f4af63b7849558fd41b1208ec1938",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-pstruha-056/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13091557-restaurace-u-pstruha-ohrazenice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-pstruha-056/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13091557-restaurace-u-pstruha-ohrazenice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oX_A/kb9Yg2GWeBMSGthxCqjtdG/b026.jpeg",
+        "sha256": "8ebf9101cf617a06e03a46793bad7da74b28ec2801c43ef728dc673bd53c88b8"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-pstruha-056/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13091557-restaurace-u-pstruha-ohrazenice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/kb4JgeTdkC4TclFSS2IUGauR/6942.jpeg",
+        "sha256": "954bf9cdf5f3bee65c0e7873e4d9c2e495578cc0d28d36dd09cca23b7d07a758"
+      }
+    ]
   },
   {
     "id": "049",
@@ -773,7 +1828,28 @@
       1200,
       900
     ],
-    "sha256": "8ab0ce6cb2ffed8dfd33b0b55b1932f03e31ba6bdf5c75c9c1e0247e983680b4"
+    "sha256": "8ab0ce6cb2ffed8dfd33b0b55b1932f03e31ba6bdf5c75c9c1e0247e983680b4",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-stadionu-chocenice-049/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13867097-restaurace-u-stadionu-chocenice-chocenice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-stadionu-chocenice-049/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13867097-restaurace-u-stadionu-chocenice-chocenice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qA_A/kcHp2YdDtDgLT0SfcGQqs0U/f14f.jpeg",
+        "sha256": "409b5696a400dca61f0f8306fef26e75ae661e282348e0ec5ac1fabb5ccc1444"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-stadionu-chocenice-049/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13867097-restaurace-u-stadionu-chocenice-chocenice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_of_A/kOdLsFJxntBzxsLzdE8hneX/68f1.jpeg",
+        "sha256": "787e30e74626cdfdfb18484967239c40f5e958e64c785c6af6ab2a513bedbe23"
+      }
+    ]
   },
   {
     "id": "059",
@@ -787,7 +1863,28 @@
       1200,
       799
     ],
-    "sha256": "55e848d7c021ab58578a374af50e1e824ad20f78d068b01973c3703814ff3e3d"
+    "sha256": "55e848d7c021ab58578a374af50e1e824ad20f78d068b01973c3703814ff3e3d",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-u-zamku-059/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13135009-restaurace-u-zamku-kosmonosy.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-zamku-059/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13135009-restaurace-u-zamku-kosmonosy.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_M/LV0BBX.jpeg",
+        "sha256": "c6e4fae5179305f592ceeb3ec940128ea25d1ed7f994cfa7541b013931783301"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-u-zamku-059/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13135009-restaurace-u-zamku-kosmonosy.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_F_F/Lm1FQZ.jpeg",
+        "sha256": "4b50fe14b7ac757c41aa7789f319bcca6dd7441625ee7cbfd5c6eb243de90be1"
+      }
+    ]
   },
   {
     "id": "014",
@@ -801,7 +1898,28 @@
       1200,
       583
     ],
-    "sha256": "d42670d6474fd78a72f48af9419a98428e7617f8ce2d9c06cd0775f6e340c6d6"
+    "sha256": "d42670d6474fd78a72f48af9419a98428e7617f8ce2d9c06cd0775f6e340c6d6",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurace-vinopa-014/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12873092-restaurace-vinopa-velke-pavlovice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-vinopa-014/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12873092-restaurace-vinopa-velke-pavlovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_H/7Bbgno.jpeg",
+        "sha256": "2eb767eded4bb8f08c3324d92323083dca956421e489f3099befae797641a5ca"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurace-vinopa-014/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12873092-restaurace-vinopa-velke-pavlovice.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qD_A/kQMlcCt5zmCCIyqBvR8HOUZcw/c22d.jpeg",
+        "sha256": "87d8142ccdcce31a759f4e8275b4cda53b212f9403c83bd50060364e669f5cc2"
+      }
+    ]
   },
   {
     "id": "018",
@@ -815,7 +1933,28 @@
       1800,
       1188
     ],
-    "sha256": "6d2c8af4b993a7e39833841ab2ac5cc895aa27ad77fddb9a08835f7a7cb80c0f"
+    "sha256": "6d2c8af4b993a7e39833841ab2ac5cc895aa27ad77fddb9a08835f7a7cb80c0f",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/restaurant-strelecky-ostrov-018/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13078087-restaurant-strelecky-ostrov-praha-stare-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurant-strelecky-ostrov-018/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13078087-restaurant-strelecky-ostrov-praha-stare-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_F_G/F47BtQ.jpeg",
+        "sha256": "dda373ba0ce4846ba6fd9fadcab63fea6fdfac1ba5eb8fa66a6c909cf291f6df"
+      },
+      {
+        "src": "/2026-11-25-elite/restaurant-strelecky-ostrov-018/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13078087-restaurant-strelecky-ostrov-praha-stare-mesto.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qE_A/kPVqmweP7JD9RxnqxHjwJvD/0ffe.jpeg",
+        "sha256": "eec0c95926e9e395d7f238516326aaf5b1f38f5ad4907edd380db7b12ee70db1"
+      }
+    ]
   },
   {
     "id": "013",
@@ -829,7 +1968,14 @@
       1200,
       900
     ],
-    "sha256": "32f7792935484d445dbefdaa04b312a180862768603184afb3869d002a4bc3e9"
+    "sha256": "32f7792935484d445dbefdaa04b312a180862768603184afb3869d002a4bc3e9",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/u-brabcu-sal-veletice-013/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13135724-u-brabcu-sal-veletice-holedec-veletice.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      }
+    ]
   },
   {
     "id": "023",
@@ -843,7 +1989,28 @@
       1196,
       900
     ],
-    "sha256": "f4c4580139ca8346d6f5206557112a67c0945869c0bb31da34402e10399b9b22"
+    "sha256": "f4c4580139ca8346d6f5206557112a67c0945869c0bb31da34402e10399b9b22",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/u-radnice-stachy-023/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/14024267-u-radnice-stachy-stachy.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/u-radnice-stachy-023/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/14024267-u-radnice-stachy-stachy.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/nO2CysqjGrDPliFLasG53fJR/9738.jpeg",
+        "sha256": "bbac8e965b117aa2b982b7e4ad38dd6f1687d5ac2b7c8f54eede78e3b76f85f0"
+      },
+      {
+        "src": "/2026-11-25-elite/u-radnice-stachy-023/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/14024267-u-radnice-stachy-stachy.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qG_A/kb4JgeTdkB87eWBq3mIOV7hF/3424.jpeg",
+        "sha256": "abeb3b7786e4da29e2d15f26d249121000796deb5e6dad0511838313ff3848af"
+      }
+    ]
   },
   {
     "id": "061",
@@ -857,7 +2024,28 @@
       1800,
       1355
     ],
-    "sha256": "8afabd52d6ae158286936f80c6a67f4c1e5e8126b14853847c749ae982f33f76"
+    "sha256": "8afabd52d6ae158286936f80c6a67f4c1e5e8126b14853847c749ae982f33f76",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/u-vypichlyho-voka-061/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12852176-u-vypichlyho-voka-velky-osek.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/u-vypichlyho-voka-061/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12852176-u-vypichlyho-voka-velky-osek.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QJ_n/s4ADKm.jpeg",
+        "sha256": "458404c49e52210086ad84395b19e5708c2f92df606020ebe427dcb482643fe9"
+      },
+      {
+        "src": "/2026-11-25-elite/u-vypichlyho-voka-061/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12852176-u-vypichlyho-voka-velky-osek.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qB_A/nCTUX1iX5DwDWzBmQBGjMn1R/d857.jpeg",
+        "sha256": "667f38b0c12888e34df0fca3c53602f7aa39f20e031d34249ab4d9a7b661a769"
+      }
+    ]
   },
   {
     "id": "077",
@@ -871,7 +2059,28 @@
       1200,
       799
     ],
-    "sha256": "0f70ffeb9f7dd4fbede95958342edde736721830278b22e1421bf8e645ced7d2"
+    "sha256": "0f70ffeb9f7dd4fbede95958342edde736721830278b22e1421bf8e645ced7d2",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/vodarna-077/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/12989839-vodarna-kostelec-nad-orlici.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/vodarna-077/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/12989839-vodarna-kostelec-nad-orlici.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gR_q/DKNO9F.jpeg",
+        "sha256": "e6d3017b39e0fb768224f4aaf61b78340978d1d0ded9caaf90579df49a2f8724"
+      },
+      {
+        "src": "/2026-11-25-elite/vodarna-077/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/12989839-vodarna-kostelec-nad-orlici.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_gU_v/1sgVRe.jpeg",
+        "sha256": "a82445eb8207782f59daa6db91ffa219fa53a8828789bb5756fd847c4fef7923"
+      }
+    ]
   },
   {
     "id": "068",
@@ -885,6 +2094,27 @@
       1200,
       799
     ],
-    "sha256": "758170716d76eea2d1e67ec153573e00b76f066b1c1222fb6b5d47fb0dc8cee2"
+    "sha256": "758170716d76eea2d1e67ec153573e00b76f066b1c1222fb6b5d47fb0dc8cee2",
+    "gallery": [
+      {
+        "src": "/2026-11-25-elite/zrnko-cafe-068/media/hero.jpg",
+        "source": "https://www.firmy.cz/detail/13023174-zrnko-cafe-sobeslav-ii.html",
+        "caption": "Fotografie z veřejného profilu podniku"
+      },
+      {
+        "src": "/2026-11-25-elite/zrnko-cafe-068/media/gallery-1.jpg",
+        "source": "https://www.firmy.cz/detail/13023174-zrnko-cafe-sobeslav-ii.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/t2VB73g.jpeg",
+        "sha256": "6dd2cf48a38b9c3b30ae82a54a60a3eae81066a9f630b988e0cb087820d7e3e4"
+      },
+      {
+        "src": "/2026-11-25-elite/zrnko-cafe-068/media/gallery-2.jpg",
+        "source": "https://www.firmy.cz/detail/13023174-zrnko-cafe-sobeslav-ii.html",
+        "caption": "Fotografie z veřejného profilu podniku",
+        "image": "https://d34-a.sdn.cz/d_34/c_img_od_A/nPSV1TXV2nBiOl7Bb0EaCTae/9007.mpo",
+        "sha256": "ca17578c3be4e54d554cd8d838bd0a0df2dc7196ad5f29f57216099bde692582"
+      }
+    ]
   }
 ]

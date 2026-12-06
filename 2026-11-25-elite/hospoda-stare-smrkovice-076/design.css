@@ -6,3 +6,6 @@
 
 @media(max-width:760px){.hero:not(.subhero):after{background:linear-gradient(90deg,#090a08d9,#090a0880),linear-gradient(0deg,#090a0899,transparent)!important}.hero:not(.subhero) h1{font-size:clamp(2.6rem,10vw,4.6rem)!important}.signature .shell{grid-template-columns:1fr}.hero-content{padding-top:80px!important;padding-bottom:100px!important}.subhero .hero-content{padding:55px 0!important}}
 .photo-credit{max-width:82%;line-height:1.35}.hero .eyebrow{overflow-wrap:anywhere}.nav .btn{white-space:normal}.signature-intro h2{text-wrap:balance}
+
+/* gallery-flex */
+.gallery:has(figure:only-child){grid-template-columns:1fr}.gallery:has(figure:nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}.gallery figure{margin:0;min-width:0}.gallery figcaption a{text-decoration:underline}@media(max-width:760px){.gallery:has(figure:nth-child(3)){grid-template-columns:1fr}}
