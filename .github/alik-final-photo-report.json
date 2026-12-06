@@ -29,8 +29,16 @@
   },
   {
     "id": "079",
-    "status": "unresolved",
-    "source": "https://www.firmy.cz/detail/13824722-bistro-chodska-roznov-pod-radhostem.html"
+    "status": "source-associated",
+    "source": "https://www.restiq.cz/restaurace/bistro-chodska",
+    "dir": "bistro-chodska-079",
+    "image": "https://www.restiq.cz/media/511e414bf842d5045387b7b0.jpg",
+    "kind": "metadata alternativního profilu",
+    "size": [
+      1200,
+      800
+    ],
+    "sha256": "3b5201e09d04c19338fdd402034650a687843e55a55d848e285ab090ceee1090"
   },
   {
     "id": "054",
@@ -417,8 +425,16 @@
   },
   {
     "id": "022",
-    "status": "unresolved",
-    "source": "https://www.firmy.cz/detail/13419713-musov-21-drnholec.html"
+    "status": "source-associated",
+    "source": "https://www.menicka.cz/8260-musov21-s.-r.-o..html",
+    "dir": "musov-21-022",
+    "image": "https://www.menicka.cz/images/og-image.jpg",
+    "kind": "metadata alternativního profilu",
+    "size": [
+      800,
+      533
+    ],
+    "sha256": "a7da19b8438774783569231e7e177ddc6c9ac1f44c59fc4bbefdb7cea4951011"
   },
   {
     "id": "038",
@@ -464,8 +480,16 @@
   },
   {
     "id": "071",
-    "status": "unresolved",
-    "source": null
+    "status": "source-associated",
+    "source": "https://www.kavarnasdetskymkoutkem.cz/cafe/kafe-kakao",
+    "dir": "peliszek-jihlava-071",
+    "image": "https://www.kavarnasdetskymkoutkem.cz/Kavarna-s-detskym-koutkem_og.jpg",
+    "kind": "metadata alternativního profilu",
+    "size": [
+      1200,
+      630
+    ],
+    "sha256": "c27f9bae6da245a9a6390a54c765a29774dd790e9e3fb9484b87839b5b65d379"
   },
   {
     "id": "032",
@@ -567,8 +591,16 @@
   },
   {
     "id": "057",
-    "status": "unresolved",
-    "source": "https://www.firmy.cz/detail/13330807-restaurace-formanka-brno-veveri.html"
+    "status": "source-associated",
+    "source": "https://restaurantguru.com/Formanka-Brno",
+    "dir": "restaurace-formanka-brno-057",
+    "image": "https://img.restaurantguru.com/w550/h367/r245-interior-Formanka-2021-09.jpg",
+    "kind": "metadata alternativního profilu",
+    "size": [
+      550,
+      733
+    ],
+    "sha256": "9a8ef5ab6e436b0dd2d94a4b8ba529eeee629e743fda1a3967656393f56bb5cf"
   },
   {
     "id": "045",
