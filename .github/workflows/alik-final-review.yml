@@ -1,0 +1,41 @@
+name: Alik final source photos and browser QA
+on:
+  push:
+    paths:
+      - '.github/workflows/alik-final-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  photos-and-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pillow
+      - name: Validate source-associated photos
+        run: python .github/scripts/alik-final-photos.py
+      - name: Publish validated photo assets
+        run: |
+          git config user.name 'Digitory automation'
+          git config user.email 'digitory-automation@users.noreply.github.com'
+          git add 2026-11-25-elite .github/alik-final-photo-report.json
+          git diff --cached --quiet || git commit -m 'Alik: validated venue profile photographs'
+          git push origin HEAD:main
+      - name: Browser setup
+        run: npm install --prefix /tmp/alik-final --no-save --no-audit --no-fund playwright-core@1.57.0
+      - name: Test every page at mobile and desktop widths
+        run: |
+          python -m http.server 8123 --bind 127.0.0.1 >/tmp/alik-http.log 2>&1 &
+          NODE_PATH=/tmp/alik-final/node_modules node .github/scripts/alik-final-qa.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alik-final-qa
+          path: |
+            /tmp/alik-final-report/
+            .github/alik-final-photo-report.json
+          retention-days: 7
