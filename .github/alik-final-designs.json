@@ -1,0 +1,979 @@
+{
+  "070": {
+    "layout": "magic",
+    "bg": "#17231c",
+    "panel": "#263a2c",
+    "ink": "#f6edd8",
+    "accent": "#d5a967",
+    "on": "#211a10",
+    "kicker": "Pobočky, které stojí za návštěvu",
+    "title": "Dvě místa. Jeden kouzelný zážitek.",
+    "items": [
+      "Ostrava – Škroupova 6",
+      "Olomouc – Masarykova třída 903/11",
+      "Kvízy, workshopy a poukazy"
+    ]
+  },
+  "061": {
+    "layout": "capacity",
+    "bg": "#191b1a",
+    "panel": "#303630",
+    "ink": "#f9f2e7",
+    "accent": "#d1ac6c",
+    "on": "#20170e",
+    "kicker": "Vyberte si prostor",
+    "title": "Od menšího posezení až po velkou slavnost.",
+    "items": [
+      "50 míst – restaurace",
+      "100 míst – letní terasa",
+      "30 míst – salonek",
+      "350 míst – sál"
+    ]
+  },
+  "062": {
+    "layout": "occasion",
+    "bg": "#f7f0e5",
+    "panel": "#e5e9e1",
+    "ink": "#263b34",
+    "accent": "#4b705e",
+    "on": "#fff",
+    "kicker": "Na každý typ slavnosti",
+    "title": "Catering, restaurace a sladké výrobky spolu.",
+    "items": [
+      "Polední nabídka",
+      "Zakázkový dort",
+      "Svatby a rauty"
+    ]
+  },
+  "064": {
+    "layout": "order",
+    "bg": "#f9ede7",
+    "panel": "#f0d7d0",
+    "ink": "#512f37",
+    "accent": "#a64f68",
+    "on": "#fff",
+    "kicker": "Od nápadu k dortu",
+    "title": "Zakázková a sezonní výroba.",
+    "items": [
+      "Příležitost a příchuť",
+      "Množství a termín",
+      "Potvrzení místa výdeje"
+    ]
+  },
+  "066": {
+    "layout": "menu",
+    "bg": "#f5f2e6",
+    "panel": "#dfe8cf",
+    "ink": "#243725",
+    "accent": "#426d39",
+    "on": "#fff",
+    "kicker": "Bezlepková nabídka",
+    "title": "Každodenní bistro, pekárna a cukrárna.",
+    "items": [
+      "Denní jídla",
+      "Pečivo",
+      "Dorty a sladké výrobky"
+    ]
+  },
+  "022": {
+    "layout": "delivery",
+    "bg": "#f7f1df",
+    "panel": "#efdfb9",
+    "ink": "#3c3528",
+    "accent": "#a1452d",
+    "on": "#fff",
+    "kicker": "Rozvoz pro váš běžný den",
+    "title": "Domácnosti, firmy a společenské příležitosti.",
+    "items": [
+      "Vyberte termín",
+      "Zadejte počet porcí",
+      "Domluvte doručení"
+    ]
+  },
+  "037": {
+    "layout": "occasion",
+    "bg": "#f5e8e4",
+    "panel": "#ecd2cc",
+    "ink": "#52343b",
+    "accent": "#8f4658",
+    "on": "#fff",
+    "kicker": "Hostina v zámeckém parku",
+    "title": "Příležitost pro rodinu a přátele.",
+    "items": [
+      "Restaurace",
+      "Svatba",
+      "Slavnostní hostina"
+    ]
+  },
+  "047": {
+    "layout": "occasion",
+    "bg": "#e9eadb",
+    "panel": "#d6dcc4",
+    "ink": "#303b26",
+    "accent": "#4b6442",
+    "on": "#fff",
+    "kicker": "U Netopýra",
+    "title": "Společné chvíle v Malých Kyšicích.",
+    "items": [
+      "Stůl pro návštěvu",
+      "Svatba",
+      "Firemní večírek"
+    ]
+  },
+  "048": {
+    "layout": "delivery",
+    "bg": "#f8ead9",
+    "panel": "#eacda9",
+    "ink": "#39251e",
+    "accent": "#a04e35",
+    "on": "#fff",
+    "kicker": "Oběd, rozvoz nebo salonek",
+    "title": "Otrokovice a okolí.",
+    "items": [
+      "Polední menu",
+      "Rozvoz",
+      "Oslavy a školení"
+    ]
+  },
+  "055": {
+    "layout": "capacity",
+    "bg": "#202826",
+    "panel": "#34453d",
+    "ink": "#f6efdb",
+    "accent": "#d5b16a",
+    "on": "#24201a",
+    "kicker": "Od oběda po velký sál",
+    "title": "Palkovice – každodenní i společenské stravování.",
+    "items": [
+      "Denní menu",
+      "Rozvoz",
+      "Catering",
+      "Až 200 osob"
+    ]
+  },
+  "056": {
+    "layout": "program",
+    "bg": "#e8e8d9",
+    "panel": "#d5dec8",
+    "ink": "#2e3c28",
+    "accent": "#4a6343",
+    "on": "#fff",
+    "kicker": "Život kolem společného stolu",
+    "title": "Restaurace a kulturní program.",
+    "items": [
+      "Posezení",
+      "Svatby",
+      "Catering a kulturní akce"
+    ]
+  },
+  "038": {
+    "layout": "occasion",
+    "bg": "#2b2428",
+    "panel": "#3f3339",
+    "ink": "#f8e9df",
+    "accent": "#dbaf8a",
+    "on": "#271d1a",
+    "kicker": "Smíchovské setkání",
+    "title": "Od běžného posezení po vlastní raut.",
+    "items": [
+      "Svatby",
+      "Rauty",
+      "Firemní akce"
+    ]
+  },
+  "053": {
+    "layout": "delivery",
+    "bg": "#f6e8cd",
+    "panel": "#edcf92",
+    "ink": "#36271a",
+    "accent": "#b74828",
+    "on": "#fff",
+    "kicker": "Občerstvení na cestách",
+    "title": "Hospůdka a mobilní street food.",
+    "items": [
+      "Vyberte akci",
+      "Počet porcí",
+      "Místo a termín"
+    ]
+  },
+  "057": {
+    "layout": "menu",
+    "bg": "#f6eadb",
+    "panel": "#e4d3bc",
+    "ink": "#35291f",
+    "accent": "#8c522d",
+    "on": "#fff",
+    "kicker": "Poledne ve Formance",
+    "title": "Denní menu a posezení v Brně.",
+    "items": [
+      "Polední nabídka",
+      "Rezervace stolu",
+      "Salonek"
+    ]
+  },
+  "067": {
+    "layout": "order",
+    "bg": "#f9f0e6",
+    "panel": "#edd8c0",
+    "ink": "#493125",
+    "accent": "#925f3d",
+    "on": "#fff",
+    "kicker": "Dorty a svatební koláčky",
+    "title": "Objednávka na konkrétní příležitost.",
+    "items": [
+      "Druh výrobku",
+      "Množství",
+      "Datum vyzvednutí"
+    ]
+  },
+  "068": {
+    "layout": "order",
+    "bg": "#f3e7d6",
+    "panel": "#ddc9ae",
+    "ink": "#382a23",
+    "accent": "#885839",
+    "on": "#fff",
+    "kicker": "Vyrobeno ve Zrnku",
+    "title": "Vlastní cukrářská výroba v Soběslavi.",
+    "items": [
+      "Dort na zakázku",
+      "Pralinky",
+      "Sezonní boxy"
+    ]
+  },
+  "076": {
+    "layout": "program",
+    "bg": "#e9e5d7",
+    "panel": "#d3d4bf",
+    "ink": "#32362b",
+    "accent": "#586749",
+    "on": "#fff",
+    "kicker": "Co se děje ve Starých Smrkovicích",
+    "title": "Místní setkávání.",
+    "items": [
+      "Tematická menu",
+      "Turnaje",
+      "Komunitní akce"
+    ]
+  },
+  "016": {
+    "layout": "occasion",
+    "bg": "#191c24",
+    "panel": "#2c303b",
+    "ink": "#f3e9db",
+    "accent": "#d7b38b",
+    "on": "#231b19",
+    "kicker": "Gourmet Lounge pro vaše hosty",
+    "title": "Každodenní nabídka i catering.",
+    "items": [
+      "Restaurace",
+      "Cukrářství",
+      "Firemní akce"
+    ]
+  },
+  "019": {
+    "layout": "delivery",
+    "bg": "#f1e4d1",
+    "panel": "#e3cfb2",
+    "ink": "#403022",
+    "accent": "#835333",
+    "on": "#fff",
+    "kicker": "Od poledního menu k hostině",
+    "title": "Hlinsko pod Hostýnem.",
+    "items": [
+      "Oběd a rozvoz",
+      "Svatba",
+      "Catering"
+    ]
+  },
+  "023": {
+    "layout": "lodge",
+    "bg": "#e7e9dc",
+    "panel": "#d0dccb",
+    "ink": "#263b32",
+    "accent": "#416851",
+    "on": "#fff",
+    "kicker": "Zastavte se ve Stachách",
+    "title": "Šumavská restaurace a společenský sál.",
+    "items": [
+      "Oběd",
+      "Rozvoz",
+      "Sál a catering"
+    ]
+  },
+  "025": {
+    "layout": "capacity",
+    "bg": "#ebe8e1",
+    "panel": "#d9d4c7",
+    "ink": "#3d3a35",
+    "accent": "#71623e",
+    "on": "#fff",
+    "kicker": "Událost v kulturním domě",
+    "title": "Gastro servis pro váš program.",
+    "items": [
+      "Svatba",
+      "Seminář",
+      "Soukromá akce"
+    ]
+  },
+  "032": {
+    "layout": "program",
+    "bg": "#fff0ea",
+    "panel": "#f2d5cb",
+    "ink": "#49342d",
+    "accent": "#a54d40",
+    "on": "#fff",
+    "kicker": "Prostor pro nápady",
+    "title": "Workshopová místnost pro 12–18 osob.",
+    "items": [
+      "Kavárna",
+      "12–18 osob",
+      "Workshop"
+    ]
+  },
+  "033": {
+    "layout": "menu",
+    "bg": "#e9e4d7",
+    "panel": "#d4c7ac",
+    "ink": "#403727",
+    "accent": "#785e36",
+    "on": "#fff",
+    "kicker": "Hody pod kaštany",
+    "title": "Nabídka pro návštěvu i vlastní slavnost.",
+    "items": [
+      "Hody",
+      "Jídla na objednávku",
+      "Menší svatby"
+    ]
+  },
+  "034": {
+    "layout": "occasion",
+    "bg": "#e5eadc",
+    "panel": "#cadac9",
+    "ink": "#273f2e",
+    "accent": "#4e7151",
+    "on": "#fff",
+    "kicker": "V zámecké zahradě",
+    "title": "Teplice – místo pro slavnost i kávu.",
+    "items": [
+      "Kavárna",
+      "Svatby",
+      "Tematické akce"
+    ]
+  },
+  "035": {
+    "layout": "menu",
+    "bg": "#2f2023",
+    "panel": "#4a2e32",
+    "ink": "#fff0dd",
+    "accent": "#e39472",
+    "on": "#301d18",
+    "kicker": "Sezonní chuť",
+    "title": "Radčice – nabídka a setkání.",
+    "items": [
+      "Sezonní menu",
+      "Konference",
+      "Soukromá akce"
+    ]
+  },
+  "043": {
+    "layout": "occasion",
+    "bg": "#f1e6d3",
+    "panel": "#dccdb4",
+    "ink": "#48382c",
+    "accent": "#926845",
+    "on": "#fff",
+    "kicker": "Hostinec pro vaši společnost",
+    "title": "Mnichovo Hradiště.",
+    "items": [
+      "Polední menu",
+      "Svatba",
+      "Catering"
+    ]
+  },
+  "052": {
+    "layout": "menu",
+    "bg": "#eee6da",
+    "panel": "#d7c6ae",
+    "ink": "#3d3027",
+    "accent": "#8c6144",
+    "on": "#fff",
+    "kicker": "Kejžlický stůl",
+    "title": "Denní návštěva nebo soukromá hostina.",
+    "items": [
+      "Oběd",
+      "Hostina",
+      "Komunitní akce"
+    ]
+  },
+  "069": {
+    "layout": "program",
+    "bg": "#eae3d5",
+    "panel": "#d5c7b1",
+    "ink": "#43392c",
+    "accent": "#806643",
+    "on": "#fff",
+    "kicker": "Káva s kulturním programem",
+    "title": "Muzejní kavárna v Hustopečích.",
+    "items": [
+      "Kavárna",
+      "Vlastní dezerty",
+      "Kulturní program"
+    ]
+  },
+  "001": {
+    "layout": "program",
+    "bg": "#191824",
+    "panel": "#303044",
+    "ink": "#f7eafd",
+    "accent": "#cba6f5",
+    "on": "#1d142a",
+    "kicker": "Od restaurace po večerní program",
+    "title": "Žďár nad Sázavou.",
+    "items": [
+      "50 míst – restaurace",
+      "15 míst – salonek",
+      "Rauty a akce"
+    ]
+  },
+  "014": {
+    "layout": "delivery",
+    "bg": "#eee5d9",
+    "panel": "#dfd0c0",
+    "ink": "#3f2d26",
+    "accent": "#85513d",
+    "on": "#fff",
+    "kicker": "Vinopa pro vás",
+    "title": "Velké Pavlovice.",
+    "items": [
+      "Denní nabídka",
+      "Rozvoz",
+      "Svatby a rauty"
+    ]
+  },
+  "018": {
+    "layout": "occasion",
+    "bg": "#171f24",
+    "panel": "#263b43",
+    "ink": "#f9f1e3",
+    "accent": "#d6b788",
+    "on": "#1b2022",
+    "kicker": "Společné chvíle na ostrově",
+    "title": "Praha – Střelecký ostrov.",
+    "items": [
+      "Restaurace",
+      "Svatby",
+      "Firemní akce"
+    ]
+  },
+  "026": {
+    "layout": "order",
+    "bg": "#f4ecde",
+    "panel": "#ebd4b8",
+    "ink": "#393124",
+    "accent": "#a56b36",
+    "on": "#fff",
+    "kicker": "Objednejte oběd dopředu",
+    "title": "Deštná u Jindřichova Hradce.",
+    "items": [
+      "Denní nabídka",
+      "Předobjednávka",
+      "Catering"
+    ]
+  },
+  "029": {
+    "layout": "program",
+    "bg": "#faeee0",
+    "panel": "#f0dac8",
+    "ink": "#4a332a",
+    "accent": "#b76b41",
+    "on": "#fff",
+    "kicker": "Než přijdete za kočkami",
+    "title": "Kavárna a zážitkový program.",
+    "items": [
+      "Pravidla návštěvy",
+      "Besedy",
+      "Workshopy"
+    ]
+  },
+  "041": {
+    "layout": "lodge",
+    "bg": "#e7e8da",
+    "panel": "#d5dbca",
+    "ink": "#354238",
+    "accent": "#576d53",
+    "on": "#fff",
+    "kicker": "Zastávka pod hradem",
+    "title": "Pro výletníky i skupiny.",
+    "items": [
+      "Restaurace",
+      "Školní skupiny",
+      "Turistické skupiny"
+    ]
+  },
+  "049": {
+    "layout": "menu",
+    "bg": "#e5e9e4",
+    "panel": "#ccd9cc",
+    "ink": "#304238",
+    "accent": "#416b50",
+    "on": "#fff",
+    "kicker": "Na stadionu i u stolu",
+    "title": "Chocenice.",
+    "items": [
+      "Domácí kuchyně",
+      "Jídelna",
+      "Catering"
+    ]
+  },
+  "071": {
+    "layout": "program",
+    "bg": "#fff3dc",
+    "panel": "#e5eddb",
+    "ink": "#334a38",
+    "accent": "#b45347",
+    "on": "#fff",
+    "kicker": "Děti si hrají, rodiče odpočívají",
+    "title": "Rodinná kavárna a hernička.",
+    "items": [
+      "Kavárna a bistro",
+      "Hernička",
+      "Komunitní akce"
+    ]
+  },
+  "075": {
+    "layout": "capacity",
+    "bg": "#e8dfd9",
+    "panel": "#d7bfae",
+    "ink": "#4b3730",
+    "accent": "#9b6150",
+    "on": "#fff",
+    "kicker": "Vyberte svůj salonek",
+    "title": "Most – skupinové setkání.",
+    "items": [
+      "Rezervace stolu",
+      "Salonek",
+      "Menu a technika"
+    ]
+  },
+  "007": {
+    "layout": "lodge",
+    "bg": "#f0eddd",
+    "panel": "#dbe1bf",
+    "ink": "#3b452b",
+    "accent": "#6a7947",
+    "on": "#fff",
+    "kicker": "Slavnost na farmě",
+    "title": "Měchnov u Divišova.",
+    "items": [
+      "Restaurace",
+      "Soukromé akce",
+      "Catering"
+    ]
+  },
+  "017": {
+    "layout": "lodge",
+    "bg": "#e9ebe5",
+    "panel": "#d2dcd3",
+    "ink": "#304137",
+    "accent": "#537b60",
+    "on": "#fff",
+    "kicker": "V Drozdovské Pile",
+    "title": "Domluvte návštěvu před cestou.",
+    "items": [
+      "Hostinec",
+      "Svatba",
+      "Catering"
+    ]
+  },
+  "039": {
+    "layout": "delivery",
+    "bg": "#edece8",
+    "panel": "#d9dce2",
+    "ink": "#283444",
+    "accent": "#3f607e",
+    "on": "#fff",
+    "kicker": "Oběd i večírek v Kladně",
+    "title": "Denní nabídka a společenské akce.",
+    "items": [
+      "Denní menu",
+      "Rozvoz",
+      "Svatby a firemní večírky"
+    ]
+  },
+  "008": {
+    "layout": "lodge",
+    "bg": "#252b22",
+    "panel": "#3a4631",
+    "ink": "#f5e5c4",
+    "accent": "#cfa763",
+    "on": "#231e13",
+    "kicker": "Pobyt ve Stěbořicích",
+    "title": "Restaurace a ubytování na jednom místě.",
+    "items": [
+      "24 lůžek",
+      "Svatby a akce",
+      "Prodej masa"
+    ]
+  },
+  "010": {
+    "layout": "occasion",
+    "bg": "#f4e9d8",
+    "panel": "#ddc3a9",
+    "ink": "#473226",
+    "accent": "#925d3d",
+    "on": "#fff",
+    "kicker": "U společného stolu",
+    "title": "Olomouc – Lazce.",
+    "items": [
+      "Restaurace",
+      "Salonek",
+      "Catering"
+    ]
+  },
+  "042": {
+    "layout": "menu",
+    "bg": "#f5eadc",
+    "panel": "#e4d0b9",
+    "ink": "#4b352d",
+    "accent": "#9b6149",
+    "on": "#fff",
+    "kicker": "Poledne v Boleradicích",
+    "title": "Hospůdka v kulturním domě.",
+    "items": [
+      "Denní menu",
+      "Posezení",
+      "Soukromé akce"
+    ]
+  },
+  "044": {
+    "layout": "occasion",
+    "bg": "#e5e7db",
+    "panel": "#c8d3c4",
+    "ink": "#334239",
+    "accent": "#54735d",
+    "on": "#fff",
+    "kicker": "Pod Jezeřím",
+    "title": "Hostinec, slavnosti a zastávka na cestě.",
+    "items": [
+      "Svatby",
+      "Plesy",
+      "Firemní večírky"
+    ]
+  },
+  "045": {
+    "layout": "menu",
+    "bg": "#f4e9dc",
+    "panel": "#ead0b6",
+    "ink": "#473021",
+    "accent": "#9b592d",
+    "on": "#fff",
+    "kicker": "Obědy v Komořanech",
+    "title": "Denní nabídka a soukromé akce.",
+    "items": [
+      "Polední menu",
+      "Salonek",
+      "Oslavy"
+    ]
+  },
+  "059": {
+    "layout": "occasion",
+    "bg": "#f3e7d9",
+    "panel": "#e5d1b6",
+    "ink": "#483426",
+    "accent": "#916746",
+    "on": "#fff",
+    "kicker": "Setkání U Zámku",
+    "title": "Kosmonosy – vlastní slavnost.",
+    "items": [
+      "Svatby",
+      "Rodinné oslavy",
+      "Firemní večírky"
+    ]
+  },
+  "002": {
+    "layout": "menu",
+    "bg": "#23251c",
+    "panel": "#3d422c",
+    "ink": "#f7ead1",
+    "accent": "#d5ac55",
+    "on": "#201a13",
+    "kicker": "Pivovarský sál",
+    "title": "Litoměřice – společný stůl.",
+    "items": [
+      "Denní menu",
+      "Zahrádka",
+      "Společenské akce"
+    ]
+  },
+  "005": {
+    "layout": "magic",
+    "bg": "#faf1e9",
+    "panel": "#ecd7d3",
+    "ink": "#513b3d",
+    "accent": "#a45760",
+    "on": "#fff",
+    "kicker": "Dvě místa pro sladké objednávky",
+    "title": "Štěpánovice a České Budějovice.",
+    "items": [
+      "Zakázkové dorty",
+      "Sezonní výroba",
+      "Výběr místa výdeje"
+    ]
+  },
+  "009": {
+    "layout": "lodge",
+    "bg": "#e3e7de",
+    "panel": "#cbd7d1",
+    "ink": "#263f36",
+    "accent": "#416b5c",
+    "on": "#fff",
+    "kicker": "Na chvíli blíž horám",
+    "title": "Zákoutí – pobyty a stravování.",
+    "items": [
+      "Skupinový pobyt",
+      "Restaurace",
+      "Soukromé akce"
+    ]
+  },
+  "011": {
+    "layout": "lodge",
+    "bg": "#efe9da",
+    "panel": "#dfd3b8",
+    "ink": "#433d29",
+    "accent": "#817344",
+    "on": "#fff",
+    "kicker": "Hostinec na návsi",
+    "title": "Provodov-Šonov.",
+    "items": [
+      "Restaurace",
+      "Ubytování",
+      "Společenská setkání"
+    ]
+  },
+  "013": {
+    "layout": "occasion",
+    "bg": "#f4eee5",
+    "panel": "#e3d8c8",
+    "ink": "#4d4036",
+    "accent": "#8e7358",
+    "on": "#fff",
+    "kicker": "Váš sál ve Veleticích",
+    "title": "Prostor pro události.",
+    "items": [
+      "Svatby",
+      "Školení",
+      "Oslavy"
+    ]
+  },
+  "020": {
+    "layout": "occasion",
+    "bg": "#efe6d9",
+    "panel": "#dcc8b5",
+    "ink": "#48352a",
+    "accent": "#875b43",
+    "on": "#fff",
+    "kicker": "Atmosféra La Tera",
+    "title": "Veverská Bítýška.",
+    "items": [
+      "Kavárna a bistro",
+      "Catering",
+      "Soukromé akce"
+    ]
+  },
+  "073": {
+    "layout": "program",
+    "bg": "#f3e6dc",
+    "panel": "#e8ccbb",
+    "ink": "#493127",
+    "accent": "#ab674b",
+    "on": "#fff",
+    "kicker": "Kočičí návštěva",
+    "title": "Trutnov – zážitková kavárna.",
+    "items": [
+      "Pravidla a délka návštěvy",
+      "Kavárna",
+      "Sezonní program"
+    ]
+  },
+  "078": {
+    "layout": "order",
+    "bg": "#f8e8bf",
+    "panel": "#f3d69a",
+    "ink": "#3f3022",
+    "accent": "#b7552e",
+    "on": "#fff",
+    "kicker": "Předobjednejte si dobroty",
+    "title": "Sezonní kiosek v Krašovicích.",
+    "items": [
+      "Druh výrobku",
+      "Množství",
+      "Termín vyzvednutí"
+    ]
+  },
+  "021": {
+    "layout": "program",
+    "bg": "#2b202c",
+    "panel": "#443446",
+    "ink": "#f6e7dc",
+    "accent": "#d6a185",
+    "on": "#24161e",
+    "kicker": "Káva, víno a hudba",
+    "title": "Orfeus v Nejdku.",
+    "items": [
+      "Koncerty",
+      "Degustace",
+      "Návštěva kavárny"
+    ]
+  },
+  "006": {
+    "layout": "lodge",
+    "bg": "#e9e3d5",
+    "panel": "#d8d0b8",
+    "ink": "#3f4934",
+    "accent": "#65794b",
+    "on": "#fff",
+    "kicker": "Šumavský hostinec",
+    "title": "Klášterský Mlýn.",
+    "items": [
+      "Restaurace",
+      "Svatby",
+      "Hostiny"
+    ]
+  },
+  "027": {
+    "layout": "capacity",
+    "bg": "#ede6dc",
+    "panel": "#d6c5b6",
+    "ink": "#463a30",
+    "accent": "#83634e",
+    "on": "#fff",
+    "kicker": "Akce v kulturním domě",
+    "title": "Polepy – restaurace a catering.",
+    "items": [
+      "Sál",
+      "Svatby a rauty",
+      "Catering"
+    ]
+  },
+  "054": {
+    "layout": "program",
+    "bg": "#242130",
+    "panel": "#383447",
+    "ink": "#f2e7e0",
+    "accent": "#c5a15e",
+    "on": "#241d15",
+    "kicker": "Letní program v Bojanovicích",
+    "title": "Hudba, setkávání a soukromé akce.",
+    "items": [
+      "Koncerty",
+      "Hospůdka",
+      "Soukromá oslava"
+    ]
+  },
+  "015": {
+    "layout": "capacity",
+    "bg": "#eae4db",
+    "panel": "#d3c9b8",
+    "ink": "#39342d",
+    "accent": "#83694b",
+    "on": "#fff",
+    "kicker": "Vyberte vhodný prostor",
+    "title": "Oslavany – restaurace, salonek, zahrádka.",
+    "items": [
+      "Restaurace",
+      "Salonek",
+      "Zahrádka"
+    ]
+  },
+  "030": {
+    "layout": "menu",
+    "bg": "#39201b",
+    "panel": "#562e24",
+    "ink": "#fff0de",
+    "accent": "#e9a46c",
+    "on": "#2c190f",
+    "kicker": "Bašta na každý den",
+    "title": "Jiříkovice.",
+    "items": [
+      "Denní menu",
+      "Předobjednávka",
+      "Catering"
+    ]
+  },
+  "050": {
+    "layout": "lodge",
+    "bg": "#302822",
+    "panel": "#463b30",
+    "ink": "#f8ebd3",
+    "accent": "#c6a579",
+    "on": "#271e16",
+    "kicker": "Zůstaňte v Hovoranech",
+    "title": "Rodinná hospůdka a ubytování.",
+    "items": [
+      "Ubytování",
+      "Hospůdka",
+      "Menší svatby"
+    ]
+  },
+  "079": {
+    "layout": "delivery",
+    "bg": "#f3e9d7",
+    "panel": "#e7d1a9",
+    "ink": "#3c3325",
+    "accent": "#a56a2e",
+    "on": "#fff",
+    "kicker": "Polední nabídka bez komplikací",
+    "title": "Bistro v Rožnově pod Radhoštěm.",
+    "items": [
+      "Denní menu",
+      "Rozvoz",
+      "Vyzvednutí"
+    ]
+  },
+  "003": {
+    "layout": "occasion",
+    "bg": "#e9e9d9",
+    "panel": "#d2dac4",
+    "ink": "#37412d",
+    "accent": "#587142",
+    "on": "#fff",
+    "kicker": "Stůl pro rodinné chvíle",
+    "title": "Holubov.",
+    "items": [
+      "Restaurace",
+      "Rodinné oslavy",
+      "Svatby"
+    ]
+  },
+  "012": {
+    "layout": "capacity",
+    "bg": "#eee6d4",
+    "panel": "#d8c7a6",
+    "ink": "#493a25",
+    "accent": "#926c3d",
+    "on": "#fff",
+    "kicker": "Prostor u Rychtáře",
+    "title": "Kameničky.",
+    "items": [
+      "Hostinec",
+      "Pronájem",
+      "Oslavy"
+    ]
+  },
+  "077": {
+    "layout": "order",
+    "bg": "#f4e6cc",
+    "panel": "#e7c98f",
+    "ink": "#3e2e1f",
+    "accent": "#b65b2d",
+    "on": "#fff",
+    "kicker": "Sezonní grilování",
+    "title": "Vodárna v Kostelci nad Orlicí.",
+    "items": [
+      "Vyberte termín",
+      "Počet porcí",
+      "Místo vyzvednutí"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+name: Alik final venue identity and QA
+on:
+  push:
+    paths:
+      - '.github/workflows/alik-final-identity.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pillow
+      - name: Complete venue-specific identities and retry unresolved photos
+        run: python .github/scripts/alik-final-identity.py
+      - name: Publish new identities
+        run: |
+          git config user.name 'Digitory automation'
+          git config user.email 'digitory-automation@users.noreply.github.com'
+          git add 2026-11-25-elite .github/alik-final-photo-report.json
+          git diff --cached --quiet || git commit -m 'Alik: 65 local design identities and venue photo updates'
+          git push origin HEAD:main
+      - run: npm install --prefix /tmp/alik-final --no-save --no-audit --no-fund playwright-core@1.57.0
+      - name: Browser audit for all new designs
+        run: |
+          python -m http.server 8123 --bind 127.0.0.1 >/tmp/alik-http.log 2>&1 &
+          NODE_PATH=/tmp/alik-final/node_modules node .github/scripts/alik-final-qa.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alik-final-identity-qa
+          path: |
+            /tmp/alik-final-report/
+            .github/alik-final-photo-report.json
+          retention-days: 7
