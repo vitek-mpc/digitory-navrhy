@@ -1,0 +1,51 @@
+name: Alik final gallery accuracy and visual review
+on:
+  push:
+    paths:
+      - '.github/workflows/alik-final-gallery.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pillow
+      - name: Complete source galleries and reject generic images
+        run: python .github/scripts/alik-final-gallery.py
+      - name: Publish corrected gallery assets
+        run: |
+          git config user.name 'Digitory automation'
+          git config user.email 'digitory-automation@users.noreply.github.com'
+          git add 2026-11-25-elite .github/alik-final-photo-report.json
+          git diff --cached --quiet || git commit -m 'Alik: accurately attributed venue galleries and photo fallbacks'
+          git push origin HEAD:main
+      - run: npm install --prefix /tmp/alik-final --no-save --no-audit --no-fund playwright-core@1.57.0
+      - name: Browser audit of corrected gallery versions
+        run: |
+          python -m http.server 8123 --bind 127.0.0.1 >/tmp/alik-http.log 2>&1 &
+          NODE_PATH=/tmp/alik-final/node_modules node .github/scripts/alik-final-qa.cjs
+      - name: Create contact sheets for direct visual review
+        if: always()
+        run: python .github/scripts/alik-final-contact-sheets.py
+      - name: Save audit contact sheets
+        if: always()
+        run: |
+          git config user.name 'Digitory automation'
+          git config user.email 'digitory-automation@users.noreply.github.com'
+          git add .github/alik-final-contact-sheets
+          git diff --cached --quiet || git commit -m 'Alik: desktop and mobile QA contact sheets'
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alik-final-gallery-qa
+          path: |
+            /tmp/alik-final-report/
+            .github/alik-final-photo-report.json
+          retention-days: 7
