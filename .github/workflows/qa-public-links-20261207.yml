@@ -1,0 +1,41 @@
+name: Check public Digitory links
+on:
+  push:
+    branches: [qa-public-links-20261207]
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify live DNS and every proposal
+        run: |
+          python - <<'PY'
+          import urllib.request, concurrent.futures, json, pathlib, re, socket
+          from html import unescape
+          base=pathlib.Path('2026-11-25-elite')
+          dirs=sorted(p for p in base.iterdir() if (p/'index.html').is_file())
+          assert len(dirs)==65
+          for host in ['navrhy.digitory.cz','digitory-navrhy.pages.dev']:
+              try: print('DNS',host,socket.getaddrinfo(host,443)[0][4][0],flush=True)
+              except Exception as e: print('DNS_ERROR',host,str(e),flush=True)
+          def check(task):
+              host,p=task
+              url=f'https://{host}/{base.name}/{p.name}/'
+              try:
+                  local=(p/'index.html').read_text()
+                  h1=re.search(r'<h1>(.*?)</h1>',local,re.S).group(1)
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 Digitory QA'}),timeout=10) as r:
+                      body=r.read().decode('utf-8','replace')
+                      result={'id':p.name[-3:],'host':host,'status':r.status,'url':r.geturl(),'matching':h1 in body,'latest':('/'+p.name+'/design.css') in body}
+              except Exception as e: result={'id':p.name[-3:],'host':host,'error':str(e)}
+              return result
+          tasks=[(host,p) for host in ['navrhy.digitory.cz','digitory-navrhy.pages.dev'] for p in dirs]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex: results=list(ex.map(check,tasks))
+          for x in results: print('LINK_RESULT',json.dumps(x,ensure_ascii=False),flush=True)
+          for host in ['navrhy.digitory.cz','digitory-navrhy.pages.dev']:
+              xs=[x for x in results if x['host']==host]
+              print('LINK_SUMMARY',host,len(xs),sum(x.get('status')==200 and x.get('matching') for x in xs),sum(x.get('status')==200 and x.get('matching') and x.get('latest') for x in xs),flush=True)
+          PY
