@@ -1,0 +1,67 @@
+name: Alik 7 hero photo source audit and repair
+on:
+  push:
+    paths:
+      - '.github/alik7-photo-sources.json'
+      - '.github/workflows/alik7-photo-repair.yml'
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4 pillow playwright
+      - run: python .github/scripts/alik7-photo-repair.py
+      - name: Browser check of all four revised heroes
+        run: |
+          python -m http.server 8123 --bind 127.0.0.1 >/tmp/alik-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import shutil, time
+          dirs=[p for p in Path("2026-12-13-alik-7").iterdir() if p.name[-3:] in ["002","003","004","005"]]
+          time.sleep(2)
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(executable_path=shutil.which("google-chrome"),args=["--no-sandbox"])
+              for d in dirs:
+                  for w in [1440,390,320,768]:
+                      page=browser.new_page(viewport={"width":w,"height":900})
+                      page.goto("http://127.0.0.1:8123/"+d.as_posix()+"/",wait_until="load")
+                      v=page.locator(".photo-hero-wide").evaluate("(e)=>({width:e.getBoundingClientRect().width,scroll:document.documentElement.scrollWidth,inner:innerWidth,loaded:e.querySelector('img').naturalWidth})")
+                      assert abs(v["width"]-w)<3 and v["scroll"]<=w+3 and v["loaded"]>0,(d.name,w,v)
+                      page.close()
+              browser.close()
+          print("HERO_QA 16/16")
+          PY
+      - name: Commit only audited sources and revised public pages
+        run: |
+          git config user.name "Digitory automation"
+          git config user.email "digitory-automation@users.noreply.github.com"
+          git add 2026-12-13-alik-7 .github/alik7-photo-candidates.json
+          git diff --cached --check
+          git diff --cached --quiet || git commit -m "Fix full-width hero layouts and add original-photo source references"
+          git push origin HEAD:main
+      - name: Verify published canonical URLs with browser user agent
+        run: |
+          python - <<'PY'
+          import requests,time,concurrent.futures
+          from pathlib import Path
+          ds=[p for p in Path("2026-12-13-alik-7").iterdir() if p.name[-3:] in ["002","003","004","005"]]
+          hosts=["https://navrhy.digitory.cz","https://digitory-navrhy.pages.dev"]
+          def check(item):
+              host,d=item
+              u=host+"/"+d.as_posix()+"/"
+              for i in range(10):
+                  try:
+                      r=requests.get(u,headers={"User-Agent":"Mozilla/5.0 Digitory QA"},timeout=12)
+                      if r.status_code==200 and "alik7-20261213-v3-hero" in r.text:return (u,"OK")
+                      last=(r.status_code,"version mismatch")
+                  except Exception as e:last=str(e)
+                  time.sleep(6)
+              return (u,last)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:res=list(ex.map(check,[(h,d) for h in hosts for d in ds]))
+          for r in res:print("LIVE_HERO",*r)
+          assert all(x[1]=="OK" for x in res)
+          PY

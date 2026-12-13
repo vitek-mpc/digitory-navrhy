@@ -1,0 +1,735 @@
+[
+  {
+    "id": "A7-002",
+    "slug": "tesarstvi-jelinek-002",
+    "name": "Tesařství Jelínek",
+    "urls": [
+      "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+      "https://www.zivefirmy.cz/tesarstvi-jelinek_f1923135?cz=18&loc=10000086&skupina=100"
+    ]
+  },
+  {
+    "id": "A7-003",
+    "slug": "ondrej-husarek-tesarstvi-pokryvacstvi-003",
+    "name": "Ondřej Husárek – Tesařství, pokrývačství",
+    "urls": [
+      "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html"
+    ]
+  },
+  {
+    "id": "A7-004",
+    "slug": "truhlarstvi-fejgl-004",
+    "name": "Truhlářství Fejgl",
+    "urls": [
+      "https://www.firmy.cz/detail/12968967-truhlarstvi-fejgl-hradec-kralove-trebes.html",
+      "https://www.zivefirmy.cz/truhlarstvi-fejgl_f1950023?cz=901&loc=20003602"
+    ]
+  },
+  {
+    "id": "A7-005",
+    "slug": "finecut-s-r-o-005",
+    "name": "FINECUT s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+      "https://www.zivefirmy.cz/finecut_f1855808?loc=20003703&order=abc&skupina=100"
+    ]
+  },
+  {
+    "id": "A7-006",
+    "slug": "fg-isofas-s-r-o-006",
+    "name": "FG Isofas s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13075335-fg-isofas-sumperk.html",
+      "https://www.ekatalog.cz/firma/719574-fg-isofas-sro/"
+    ]
+  },
+  {
+    "id": "A7-007",
+    "slug": "instalaterstvi-jirgl-007",
+    "name": "Instalatérství Jirgl",
+    "urls": [
+      "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html"
+    ]
+  },
+  {
+    "id": "A7-008",
+    "slug": "pernica-zemni-vykopove-a-stavebni-prace-008",
+    "name": "PERNICA – Zemní, výkopové a stavební práce",
+    "urls": [
+      "https://www.firmy.cz/detail/13293371-pernica-zemni-vykopove-a-stavebni-prace-boskovice.html",
+      "https://www.zivefirmy.cz/pernica---zemni-vykopove-a-stavebni-prace_f1911221?cz=473&loc=20003701&order=pozice"
+    ]
+  },
+  {
+    "id": "A7-009",
+    "slug": "vel-tek-miroslav-velebil-009",
+    "name": "Vel-TEK Miroslav Velebil",
+    "urls": [
+      "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html"
+    ]
+  },
+  {
+    "id": "A7-010",
+    "slug": "podlahy-hruby-lubos-hruby-010",
+    "name": "Podlahy Hrubý – Luboš Hrubý",
+    "urls": [
+      "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html"
+    ]
+  },
+  {
+    "id": "A7-011",
+    "slug": "david-lisy-hydroizolace-a-strechy-011",
+    "name": "David Lisý – hydroizolace a střechy",
+    "urls": [
+      "https://www.firmy.cz/detail/2495891-david-lisy-drozdov.html"
+    ]
+  },
+  {
+    "id": "A7-012",
+    "slug": "jiri-braza-truhlarstvi-012",
+    "name": "Jiří Bráza – truhlářství",
+    "urls": [
+      "https://www.firmy.cz/detail/1993348-jiri-braza-truhlarstvi-pardubice-trnova.html",
+      "https://www.firmy.cz/detail/2488633-jiri-braza-pardubice-trnova.html"
+    ]
+  },
+  {
+    "id": "A7-013",
+    "slug": "kovovyroba-michal-ciesla-nerez-vyroba-brusperk-013",
+    "name": "Kovovýroba Michal Ciesla – Nerez výroba Brušperk",
+    "urls": [
+      "https://www.firmy.cz/detail/13321260-kovovyroba-michal-ciesla-brusperk.html"
+    ]
+  },
+  {
+    "id": "A7-014",
+    "slug": "truhlarstvi-jan-vetricek-014",
+    "name": "Truhlářství Jan Větříček",
+    "urls": [
+      "https://www.firmy.cz/detail/2600054-truhlarstvi-jan-vetricek-opatovice.html",
+      "https://www.ekatalog.cz/firma/524043-truhlarstvi-jan-vetricek/"
+    ]
+  },
+  {
+    "id": "A7-015",
+    "slug": "ladislav-stolfa-fotovoltaika-a-elektroinstalace-015",
+    "name": "Ladislav Štolfa – fotovoltaika a elektroinstalace",
+    "urls": [
+      "https://www.firmy.cz/detail/2222555-ladislav-stolfa-ivanovice-na-hane.html"
+    ]
+  },
+  {
+    "id": "A7-016",
+    "slug": "petro-holovka-stavebni-prace-016",
+    "name": "Petro Holovka – stavební práce",
+    "urls": [
+      "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html"
+    ]
+  },
+  {
+    "id": "A7-017",
+    "slug": "strechy-michal-pfeifer-017",
+    "name": "Střechy Michal Pfeifer",
+    "urls": [
+      "https://www.firmy.cz/detail/2026786-strechy-michal-pfeifer-lanskroun-ostrovske-predmesti.html"
+    ]
+  },
+  {
+    "id": "A7-018",
+    "slug": "tomas-plhal-zamecnictvi-a-kovovyroba-018",
+    "name": "Tomáš Plhal – zámečnictví a kovovýroba",
+    "urls": [
+      "https://www.firmy.cz/detail/12994197-tomas-plhal-bilovec.html"
+    ]
+  },
+  {
+    "id": "A7-019",
+    "slug": "josef-liston-stavebni-prace-019",
+    "name": "Josef Listoň – stavební práce",
+    "urls": [
+      "https://www.firmy.cz/detail/2455703-josef-liston-zabori-nad-labem.html",
+      "https://www.firmy.cz/detail/13168662-josef-liston-zabori-nad-labem.html"
+    ]
+  },
+  {
+    "id": "A7-021",
+    "slug": "zt-zednictvi-zdenek-sir-021",
+    "name": "ZT Zednictví – Zdeněk Šír",
+    "urls": [
+      "https://www.firmy.cz/detail/13258513-zt-zednictvi-hlinsko.html",
+      "https://www.zivefirmy.cz/zt-zednictvi_f1908217?cz=903&loc=30571393"
+    ]
+  },
+  {
+    "id": "A7-022",
+    "slug": "stolarna-na-dvorku-karel-puklicky-022",
+    "name": "Stolárna na dvorku – Karel Puklický",
+    "urls": [
+      "https://www.firmy.cz/detail/13959627-stolarna-na-dvorku-jaromerice-nad-rokytnou.html",
+      "https://www.zivefirmy.cz/stolarna-na-dvorku_f1950154?loc=30590754"
+    ]
+  },
+  {
+    "id": "A7-023",
+    "slug": "truhlarstvi-michal-pok-023",
+    "name": "Truhlářství Michal Pok",
+    "urls": [
+      "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html"
+    ]
+  },
+  {
+    "id": "A7-024",
+    "slug": "avizolace-antonin-vecera-024",
+    "name": "AVizolace – Antonín Večeřa",
+    "urls": [
+      "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html",
+      "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html?c=1484"
+    ]
+  },
+  {
+    "id": "A7-025",
+    "slug": "jan-svacha-instalaterstvi-a-topenarstvi-025",
+    "name": "Jan Švácha – instalatérství a topenářství",
+    "urls": [
+      "https://www.firmy.cz/detail/13870061-jan-svacha-benesov.html"
+    ]
+  },
+  {
+    "id": "A7-026",
+    "slug": "stolarstvi-pavel-kisa-026",
+    "name": "Stolařství Pavel Kiša",
+    "urls": [
+      "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html"
+    ]
+  },
+  {
+    "id": "A7-027",
+    "slug": "elektroprace-havlik-radek-havlik-027",
+    "name": "Elektropráce Havlík – Radek Havlík",
+    "urls": [
+      "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386"
+    ]
+  },
+  {
+    "id": "A7-028",
+    "slug": "lednacek-sf-vasyl-shelelo-028",
+    "name": "Ledňáček SF – Vasyl Shelelo",
+    "urls": [
+      "https://www.ekatalog.cz/firma/714375-lednacek-sf/"
+    ]
+  },
+  {
+    "id": "A7-029",
+    "slug": "kovovyroba-pisek-h-m-jan-vorobljev-029",
+    "name": "KOVOVÝROBA Písek (H&M) – Jan Vorobljev",
+    "urls": [
+      "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+      "https://www.firmy.cz/detail/13927884-kovovyroba-h-m-pisek-budejovicke-predmesti.html"
+    ]
+  },
+  {
+    "id": "A7-032",
+    "slug": "nej-rekonstrukce-peter-perdoch-032",
+    "name": "NEJ-Rekonstrukce – Peter Perďoch",
+    "urls": [
+      "https://www.firmy.cz/detail/13907779-nej-rekonstrukce-vratimov.html"
+    ]
+  },
+  {
+    "id": "A7-033",
+    "slug": "stavebni-prace-jaromir-olsak-033",
+    "name": "Stavební práce Jaromír Olšák",
+    "urls": [
+      "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+      "https://www.firmy.cz/detail/13361754-stavebni-prace-jaromir-olsak-prilepy.html"
+    ]
+  },
+  {
+    "id": "A7-034",
+    "slug": "ibbrabuss-cz-s-r-o-034",
+    "name": "IBBRABUSS – CZ s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/12831170-ibbrabuss-cz-dobev-stara-dobev.html"
+    ]
+  },
+  {
+    "id": "A7-036",
+    "slug": "tubeservis-s-r-o-036",
+    "name": "TUBESERVIS s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/2693019-tubeservis-orechov.html"
+    ]
+  },
+  {
+    "id": "A7-037",
+    "slug": "max-sound-petr-kalas-037",
+    "name": "MAX Sound – Petr Kalaš",
+    "urls": [
+      "https://www.maxsound.cz/",
+      "https://www.firmy.cz/detail/2181091-max-sound-pohorelice.html",
+      "https://www.zivefirmy.cz/max-sound_f1377597"
+    ]
+  },
+  {
+    "id": "A7-038",
+    "slug": "nastrojarna-pnov-s-r-o-038",
+    "name": "NÁSTROJÁRNA PŇOV s.r.o.",
+    "urls": [
+      "https://nastrojarnapnov.cz/",
+      "https://www.zivefirmy.cz/nastrojarna-pnov_f1689645"
+    ]
+  },
+  {
+    "id": "A7-040",
+    "slug": "frantisek-pavlicek-s-r-o-040",
+    "name": "František Pavlíček s.r.o.",
+    "urls": [
+      "https://www.pavlicekfr.cz/",
+      "https://www.firmy.cz/detail/2072563-frantisek-pavlicek-pecka.html"
+    ]
+  },
+  {
+    "id": "A7-041",
+    "slug": "autolakovna-zlin-pavel-bilik-041",
+    "name": "Autolakovna Zlín – Pavel Bilík",
+    "urls": [
+      "https://www.autolakovna-zlin.com/",
+      "https://www.firmy.cz/detail/2212925-pavel-bilik-autolakovna-zlin-priluky.html"
+    ]
+  },
+  {
+    "id": "A7-042",
+    "slug": "ales-sykora-truhlarstvi-042",
+    "name": "Aleš Sýkora – truhlářství",
+    "urls": [
+      "https://www.sykora-truhlarstvi.cz/",
+      "https://www.firmy.cz/detail/2488410-ales-sykora-truhlarstvi-ostrava-stara-bela.html"
+    ]
+  },
+  {
+    "id": "A7-043",
+    "slug": "zednicke-a-obkladacske-prace-rychecky-michael-rychecky-043",
+    "name": "Zednické a obkladačské práce Rychecký – Michael Rychecký",
+    "urls": [
+      "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html"
+    ]
+  },
+  {
+    "id": "A7-044",
+    "slug": "rekonstrukce-obklady-jakub-ruml-044",
+    "name": "Rekonstrukce, obklady – Jakub Ruml",
+    "urls": [
+      "https://www.firmy.cz/detail/13370159-rekonstrukce-obklady-jakub-ruml-decin-xxvii-breziny.html"
+    ]
+  },
+  {
+    "id": "A7-045",
+    "slug": "ps-klimatizace-pavel-sousek-045",
+    "name": "PS klimatizace – Pavel Soušek",
+    "urls": [
+      "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html"
+    ]
+  },
+  {
+    "id": "A7-046",
+    "slug": "automaticke-zavlahy-filip-kulhanek-046",
+    "name": "Automatické závlahy – Filip Kulhánek",
+    "urls": [
+      "https://www.firmy.cz/detail/14023088-automaticke-zavlahy-filip-kulhanek-ricany-radosovice.html"
+    ]
+  },
+  {
+    "id": "A7-047",
+    "slug": "jaromir-krejcik-zakazkovy-nabytek-a-montaze-047",
+    "name": "Jaromír Krejčík – zakázkový nábytek a montáže",
+    "urls": [
+      "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html"
+    ]
+  },
+  {
+    "id": "A7-048",
+    "slug": "wall-masters-jakub-stefek-048",
+    "name": "Wall Masters – Jakub Štefek",
+    "urls": [
+      "https://www.firmy.cz/detail/13197270-wall-masters-praha.html"
+    ]
+  },
+  {
+    "id": "A7-049",
+    "slug": "nykl-strechy-filip-nyklicek-049",
+    "name": "Nykl Střechy – Filip Nyklíček",
+    "urls": [
+      "https://www.firmy.cz/detail/13459907-tesarske-a-pokryvacske-prace-filip-nyklicek-male-svatonovice.html"
+    ]
+  },
+  {
+    "id": "A7-050",
+    "slug": "zahradnicke-sluzby-martin-havelka-050",
+    "name": "Zahradnické služby Martin Havelka",
+    "urls": [
+      "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html"
+    ]
+  },
+  {
+    "id": "A7-051",
+    "slug": "petr-kocian-zednicke-a-obkladacske-prace-051",
+    "name": "Petr Kocián – zednické a obkladačské práce",
+    "urls": [
+      "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html"
+    ]
+  },
+  {
+    "id": "A7-052",
+    "slug": "jakub-chrastek-rekonstrukce-a-zednictvi-052",
+    "name": "Jakub Chrástek – rekonstrukce a zednictví",
+    "urls": [
+      "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html"
+    ]
+  },
+  {
+    "id": "A7-053",
+    "slug": "jakub-vesely-strechy-vesely-053",
+    "name": "Jakub Veselý – Střechy Veselý",
+    "urls": [
+      "https://strechyvesely.webnode.cz/",
+      "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html"
+    ]
+  },
+  {
+    "id": "A7-054",
+    "slug": "lubos-jirasek-vyroba-nabytku-054",
+    "name": "Luboš Jirásek – Výroba nábytku",
+    "urls": [
+      "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+      "https://www.zivefirmy.cz/lubos-jirasek---vyroba-nabytku_f1917543?cz=383&loc=cr%7C35"
+    ]
+  },
+  {
+    "id": "A7-055",
+    "slug": "michal-levay-ploty-a-zamkova-dlazba-055",
+    "name": "Michal Levay – ploty a zámková dlažba",
+    "urls": [
+      "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+      "https://www.zivefirmy.cz/stavebni-firma-michal-levay_f1821429?cz=830&loc=20003806"
+    ]
+  },
+  {
+    "id": "A7-056",
+    "slug": "jd-stav-sery-jiri-sery-056",
+    "name": "JD.stav Šerý – Jiří Šerý",
+    "urls": [
+      "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+      "https://www.zivefirmy.cz/jd-stav-sery_f1917602"
+    ]
+  },
+  {
+    "id": "A7-057",
+    "slug": "pal-a-mar-kovovyroba-s-r-o-057",
+    "name": "Pal a Mar Kovovýroba s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+      "https://www.zivefirmy.cz/palmar-kovovyroba_f1906253?cz=65&loc=20003406&order=abc_desc"
+    ]
+  },
+  {
+    "id": "A7-058",
+    "slug": "filip-satke-instalaterstvi-a-topenarstvi-058",
+    "name": "Filip Satke – instalatérství a topenářství",
+    "urls": [
+      "https://www.firmy.cz/detail/12789502-filip-satke-opava-male-hostice.html"
+    ]
+  },
+  {
+    "id": "A7-060",
+    "slug": "studny-martin-kosmak-060",
+    "name": "Studny Martin Kosmák",
+    "urls": [
+      "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+      "https://www.zivefirmy.cz/vrtane-studny_f1922530?cz=622&loc=ce%7C3606"
+    ]
+  },
+  {
+    "id": "A7-062",
+    "slug": "lekr-stolarstvi-s-r-o-062",
+    "name": "LEKR – stolařství s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+      "https://www.ekatalog.cz/firma/386366-lekr-stolarstvi-sro/"
+    ]
+  },
+  {
+    "id": "A7-063",
+    "slug": "josef-drbal-umelecke-kovarstvi-063",
+    "name": "Josef Drbal – umělecké kovářství",
+    "urls": [
+      "https://www.firmy.cz/detail/405024-josef-drbal-umelecke-kovarstvi-vyskytna-nad-jihlavou-rounek.html"
+    ]
+  },
+  {
+    "id": "A7-064",
+    "slug": "pokryvacstvi-rauser-miroslav-rauser-064",
+    "name": "Pokrývačství Raušer – Miroslav Raušer",
+    "urls": [
+      "https://www.pokryvaci-rauser.cz/",
+      "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html"
+    ]
+  },
+  {
+    "id": "A7-066",
+    "slug": "jaroslav-plichta-tesarske-klempirske-a-pokryvacske-prace-066",
+    "name": "Jaroslav Plichta – tesařské, klempířské a pokrývačské práce",
+    "urls": [
+      "https://sluzby.bazos.cz/inzerat/227494842/tesarske-klempirske-a-pokryvacske-prace.php",
+      "https://en.firmy.cz/company/14112169-tesarske-klempirske-a-pokryvacske-prace-jaroslav-plichta-praha-slivenec.html"
+    ]
+  },
+  {
+    "id": "A7-067",
+    "slug": "nabytek-knap-jaroslav-knap-067",
+    "name": "Nábytek Knap – Jaroslav Knap",
+    "urls": [
+      "https://www.firmy.cz/detail/13208158-nabytek-knap-kromeriz.html"
+    ]
+  },
+  {
+    "id": "A7-068",
+    "slug": "kuchyne-vaculik-s-r-o-068",
+    "name": "KUCHYNĚ VACULÍK s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+      "https://www.ekatalog.cz/firma/747941-m-r-interier-sro/",
+      "https://www.zivefirmy.cz/kuchyne-vaculik_f1957635?cz=168&loc=cu%7C459674"
+    ]
+  },
+  {
+    "id": "A7-070",
+    "slug": "silvie-stoupalova-realitni-maklerka-070",
+    "name": "Silvie Stoupalová – realitní makléřka",
+    "urls": [
+      "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html"
+    ]
+  },
+  {
+    "id": "A7-071",
+    "slug": "ploty-schwarz-david-schwarz-071",
+    "name": "Ploty Schwarz – David Schwarz",
+    "urls": [
+      "https://www.firmy.cz/detail/13832111-ploty-schwarz-dobrany.html"
+    ]
+  },
+  {
+    "id": "A7-073",
+    "slug": "otakar-marcin-mladsi-kamenosocharstvi-a-restaurovani-073",
+    "name": "Otakar Marcin mladší – kamenosochařství a restaurování",
+    "urls": [
+      "https://www.regionvysocina.cz/zpravodajstvi/kasny-s-neptunem-a-amfitrite-v-jihlave-p-307715/"
+    ]
+  },
+  {
+    "id": "A7-074",
+    "slug": "simek-catering-s-r-o-074",
+    "name": "Šimek catering s.r.o.",
+    "urls": [
+      "https://www.simek-catering.cz/"
+    ]
+  },
+  {
+    "id": "A7-075",
+    "slug": "s-atelier-ka-s-r-o-ing-jitka-schneiderova-075",
+    "name": "s-atelier KA, s.r.o. – Ing. Jitka Schneiderová",
+    "urls": [
+      "https://www.s-atelier.cz/"
+    ]
+  },
+  {
+    "id": "A7-076",
+    "slug": "koupelny-bodlak-martin-bodlak-076",
+    "name": "Koupelny Bodlák – Martin Bodlák",
+    "urls": [
+      "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html"
+    ]
+  },
+  {
+    "id": "A7-077",
+    "slug": "truhlarstvi-petr-bratrsovsky-077",
+    "name": "Truhlářství – Petr Bratršovský",
+    "urls": [
+      "https://www.firmy.cz/detail/2474656-petr-bratrsovsky-ostrov-vykmanov.html"
+    ]
+  },
+  {
+    "id": "A7-078",
+    "slug": "sound-factory-s-r-o-078",
+    "name": "SOUND FACTORY s.r.o.",
+    "urls": [
+      "https://www.sound-factory.cz/",
+      "https://www.firmy.cz/detail/2253493-sound-factory-s-r-o-pardubice-zelene-predmesti.html"
+    ]
+  },
+  {
+    "id": "A7-079",
+    "slug": "miroslav-frolik-elektrosluzby-a-revize-079",
+    "name": "Miroslav Frolík – Elektroslužby a revize",
+    "urls": [
+      "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html"
+    ]
+  },
+  {
+    "id": "A7-080",
+    "slug": "interier-tabor-milan-strouhal-080",
+    "name": "Interiér Tábor – Milan Strouhal",
+    "urls": [
+      "https://www.firmy.cz/detail/626950-milan-strouhal-tabor.html"
+    ]
+  },
+  {
+    "id": "A7-081",
+    "slug": "calounictvi-libor-lanka-081",
+    "name": "Čalounictví Libor Laňka",
+    "urls": [
+      "https://calounictvi-libor-lanka.webnode.cz/"
+    ]
+  },
+  {
+    "id": "A7-082",
+    "slug": "frantisek-moravec-calounictvi-082",
+    "name": "František Moravec – čalounictví",
+    "urls": [
+      "https://www.firmy.cz/detail/711810-frantisek-moravec-calounictvi-humpolec.html"
+    ]
+  },
+  {
+    "id": "A7-084",
+    "slug": "varhanarsky-atelier-tomase-jerabka-084",
+    "name": "Varhanářský ateliér Tomáše Jeřábka",
+    "urls": [
+      "https://jerabek-orgelbau-cz.webnode.cz/"
+    ]
+  },
+  {
+    "id": "A7-086",
+    "slug": "pbkov-petr-binar-086",
+    "name": "PBkov – Petr Binar",
+    "urls": [
+      "https://www.firmy.cz/detail/13939275-pbkov-velka-polom.html",
+      "https://www.firmy.cz/detail/13939407-pbkov-ostrava-radvanice.html",
+      "https://www.zivefirmy.cz/pbkov_f1918072"
+    ]
+  },
+  {
+    "id": "A7-087",
+    "slug": "radomir-surma-restaurovani-umeleckych-del-087",
+    "name": "Radomír Surma – restaurování uměleckých děl",
+    "urls": [
+      "https://www.galerie-mesta-olomouce.cz/detail/cz/180",
+      "https://olomouc.rozhlas.cz/zachranit-vzacne-barokni-fresky-se-snazi-v-kostele-svate-anny-a-svateho-jakuba-9515176"
+    ]
+  },
+  {
+    "id": "A7-088",
+    "slug": "radka-kalabisova-restaurovani-historickeho-textilu-088",
+    "name": "Radka Kalabisová – restaurování historického textilu",
+    "urls": [
+      "https://www.upm.cz/restaurovani-a-konzervovani-textilu-ze-sbirky-upm/"
+    ]
+  },
+  {
+    "id": "A7-089",
+    "slug": "agentura-jan-zrzavy-spol-s-r-o-089",
+    "name": "Agentura \"Jan Zrzavý\", spol. s r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/450316-agentura-jan-zrzavy-praha-vinohrady.html"
+    ]
+  },
+  {
+    "id": "A7-090",
+    "slug": "ing-bohumil-stastny-projekce-bazenovych-technologii-090",
+    "name": "Ing. Bohumil Šťastný – projekce bazénových technologií",
+    "urls": [
+      "https://www.stavbaroku.cz/soutezici/modernizace-plovarny-ve-slanem/"
+    ]
+  },
+  {
+    "id": "A7-091",
+    "slug": "pchd-transport-s-r-o-091",
+    "name": "PCHD Transport s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13592326-pchd-transport-praha-veleslavin.html"
+    ]
+  },
+  {
+    "id": "A7-092",
+    "slug": "ge-pa-spol-s-r-o-092",
+    "name": "GE-PA, spol. s r.o.",
+    "urls": [
+      "http://www.ge-pa.cz/",
+      "https://www.firmy.cz/detail/168979-ge-pa-prosec-pod-jestedem-javornik.html"
+    ]
+  },
+  {
+    "id": "A7-093",
+    "slug": "hort-dekorace-stepan-hort-093",
+    "name": "Hort Dekorace – Štěpán Hort",
+    "urls": [
+      "https://www.hortdekorace.cz/",
+      "https://www.firmy.cz/detail/12970232-hort-dekorace-cerveny-ujezd.html"
+    ]
+  },
+  {
+    "id": "A7-094",
+    "slug": "petr-szyroki-vystavni-modely-a-exponaty-094",
+    "name": "Petr Szyroki – výstavní modely a exponáty",
+    "urls": [
+      "https://szyroki.webnode.cz/"
+    ]
+  },
+  {
+    "id": "A7-095",
+    "slug": "calounictvi-kotasek-miroslav-kotasek-095",
+    "name": "Čalounictví Kotásek – Miroslav Kotásek",
+    "urls": [
+      "https://www.firmy.cz/detail/1994096-calounictvi-kotasek-ostrava-polanka-nad-odrou.html"
+    ]
+  },
+  {
+    "id": "A7-096",
+    "slug": "dekorace-vip-s-r-o-096",
+    "name": "Dekorace-VIP s.r.o.",
+    "urls": [
+      "https://www.dekorace-vip.cz/",
+      "https://www.ekatalog.cz/firma/778017-dekorace-vip-sro/"
+    ]
+  },
+  {
+    "id": "A7-098",
+    "slug": "martin-roub-098",
+    "name": "Martin Roub",
+    "urls": [
+      "https://www.firmy.cz/neoverena-firma/102354331-martin-roub-sezemice.html"
+    ]
+  },
+  {
+    "id": "A7-099",
+    "slug": "truhlarstvi-grohman-s-r-o-099",
+    "name": "Truhlářství Grohman s.r.o.",
+    "urls": []
+  },
+  {
+    "id": "A7-100",
+    "slug": "jitka-musilova-100",
+    "name": "Jitka Musilová",
+    "urls": [
+      "https://www.hradek.speaker.cz/?q=node%2F76"
+    ]
+  },
+  {
+    "id": "A7-101",
+    "slug": "pavel-sedlacek-azan-101",
+    "name": "Pavel Sedláček – AZAN",
+    "urls": [
+      "https://www.azan.cz/",
+      "https://www.firmy.cz/detail/12984155-pavel-sedlacek-servis-mikroskopu-sepekov.html",
+      "https://www.zivefirmy.cz/sedlacek-pavel-mikroskopy_f1165050"
+    ]
+  }
+]
