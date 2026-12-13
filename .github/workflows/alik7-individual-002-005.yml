@@ -1,0 +1,86 @@
+name: Alik 7 individual rebuild 002-005
+on:
+  push:
+    paths:
+      - '.github/alik7-rebuild-002-005.zip'
+permissions:
+  contents: write
+concurrency:
+  group: alik7-individual-release
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Unpack exactly four site revisions and obtain credited open-license photos
+        run: |
+          unzip -o .github/alik7-rebuild-002-005.zip
+          python - <<'PY'
+          import json,urllib.request,io,pathlib,hashlib
+          from PIL import Image,ImageOps
+          srcs=json.load(open('.github/alik7-rebuild-media.json'))
+          assert len(srcs)==4
+          for s in srcs:
+              req=urllib.request.Request(s['url'],headers={'User-Agent':'Digitory proposal quality review/2.0 (digitory.cz)'})
+              with urllib.request.urlopen(req,timeout=45) as r: data=r.read()
+              img=ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')
+              img.thumbnail((1600,1200))
+              dest=pathlib.Path('2026-12-13-alik-7')/s['slug']/'media'/'hero.webp'
+              dest.parent.mkdir(exist_ok=True)
+              img.save(dest,'WEBP',quality=84)
+              s.update(width=img.width,height=img.height,sha256=hashlib.sha256(dest.read_bytes()).hexdigest())
+              print('PHOTO',s['slug'],img.size,dest.stat().st_size,flush=True)
+          pathlib.Path('.github/alik7-rebuild-media.json').write_text(json.dumps(srcs,ensure_ascii=False,indent=2))
+          PY
+      - name: Browser QA before publishing each proposal
+        run: |
+          export CHROME="$(which google-chrome || which chromium || which chromium-browser)"
+          export QA_OUT=/tmp/alik7-rebuild-local
+          python .github/scripts/qa-alik7-individual.py . local
+      - name: Publish only four verified revisions, preserve existing URLs
+        run: |
+          git config user.name "Digitory automation"
+          git config user.email "digitory-automation@users.noreply.github.com"
+          rm .github/alik7-rebuild-002-005.zip
+          git add 2026-12-13-alik-7/tesarstvi-jelinek-002 2026-12-13-alik-7/ondrej-husarek-tesarstvi-pokryvacstvi-003 2026-12-13-alik-7/truhlarstvi-fejgl-004 2026-12-13-alik-7/finecut-s-r-o-005 .github/alik7-rebuild-media.json .github/scripts/qa-alik7-individual.py .github/alik7-rebuild-002-005.zip
+          git diff --cached --check
+          git commit -m "Rebuild four Alik 7 sites with distinct editorial designs and credited media"
+          git push origin HEAD:main
+      - name: Confirm every revised page on both domains
+        run: |
+          python - <<'PY'
+          import urllib.request,pathlib,time
+          batch=pathlib.Path('2026-12-13-alik-7')
+          pages=[p for d in batch.iterdir() if d.name[-3:] in ['002','003','004','005'] for p in d.glob('*.html')]
+          assert len(pages)==28
+          for host in ['https://navrhy.digitory.cz','https://digitory-navrhy.pages.dev']:
+              for attempt in range(36):
+                  try:
+                      with urllib.request.urlopen(host+'/'+pages[0].as_posix(),timeout=15) as r:
+                          if 'alik7-20261213-v2-individual' in r.read().decode():break
+                  except Exception:pass
+                  time.sleep(8)
+              for p in pages:
+                  with urllib.request.urlopen(host+'/'+p.as_posix(),timeout=20) as r:
+                      assert r.status==200 and 'alik7-20261213-v2-individual-A7-'+p.parent.name[-3:] in r.read().decode(),p
+              print('LIVE_HTTP',host,len(pages),flush=True)
+          PY
+      - name: Live browser QA primary domain
+        run: |
+          export CHROME="$(which google-chrome || which chromium || which chromium-browser)"
+          export QA_OUT=/tmp/alik7-rebuild-live
+          python .github/scripts/qa-alik7-individual.py . live https://navrhy.digitory.cz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alik7-individual-002-005-qa
+          path: |
+            /tmp/alik7-rebuild-local/
+            /tmp/alik7-rebuild-live/
+          retention-days: 7
