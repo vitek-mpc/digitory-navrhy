@@ -1,0 +1,3833 @@
+[
+  {
+    "id": "A7-002",
+    "slug": "tesarstvi-jelinek-002",
+    "name": "Tesařství Jelínek",
+    "urls": [
+      "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+      "https://www.zivefirmy.cz/tesarstvi-jelinek_f1923135?cz=18&loc=10000086&skupina=100"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kcHp2YdDtCDcb5YwF72Jpm/d2d9.jpeg",
+        "source": "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2666,
+        "sha256": "be87611ad6889ed465b1468ad958dde996e547fb990d3ac8ad6e69f235ec25fa",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/nPVpfd5QLLChvUCJ0KF7czoJ/f00a.jpeg",
+        "source": "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "4a067219f5303484c0019a259e090c068c833ddd211335a599252cc704907898",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kY1K2LlXQB7HUzGPEF7czNP/948c.jpeg",
+        "source": "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+        "kind": "matching image alt",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "7dca25d02dad574c0dc7d419edf1a9bf9bbbab8f89fa8a9f8d5292b3d3c51f68",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kY1K2LlXQBsPCGCXGF7czJ2/783c.jpeg",
+        "source": "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+        "kind": "matching image alt",
+        "width": 1080,
+        "height": 566,
+        "sha256": "d3078aa4257ce2c51a2c93462c147334d82adaaae175060a63c9f36661dc8926",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13969266-tesarstvi-jelinek-horice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-003",
+    "slug": "ondrej-husarek-tesarstvi-pokryvacstvi-003",
+    "name": "Ondřej Husárek – Tesařství, pokrývačství",
+    "urls": [
+      "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QQ_5/BCDB1P.jpeg",
+        "source": "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1277,
+        "sha256": "a1243e48b9f7c9dcb498164ad8d55d0c9d637abbaa7f9f12030aeb8c32ba1c82",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QK_4/weg8cv.jpeg",
+        "source": "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html",
+        "kind": "matching image alt",
+        "width": 750,
+        "height": 1000,
+        "sha256": "5e43407576580d828a90cdd1efa058c9a0198b41f71253db31ee607b40b7bcea",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QL_1/kie981.jpeg",
+        "source": "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html",
+        "kind": "matching image alt",
+        "width": 1000,
+        "height": 750,
+        "sha256": "99010ead4d340d144a5d3d2e3eac04c39b4e922e202e1aae3516199ecb380b6d",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_6/Nb3l4m.jpeg",
+        "source": "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html",
+        "kind": "matching image alt",
+        "width": 1000,
+        "height": 750,
+        "sha256": "1f2dd191669e309c2de0965798be8705d63f8dd8a173caba13150d9518f6d722",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13562289-ondrej-husarek-tesarstvi-pokryvacstvi-sumvald.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-004",
+    "slug": "truhlarstvi-fejgl-004",
+    "name": "Truhlářství Fejgl",
+    "urls": [
+      "https://www.firmy.cz/detail/12968967-truhlarstvi-fejgl-hradec-kralove-trebes.html",
+      "https://www.zivefirmy.cz/truhlarstvi-fejgl_f1950023?cz=901&loc=20003602"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/da1Bnqi.jpeg",
+        "source": "https://www.firmy.cz/detail/12968967-truhlarstvi-fejgl-hradec-kralove-trebes.html",
+        "kind": "matching image alt",
+        "width": 960,
+        "height": 720,
+        "sha256": "089cbc16311192717d2127b81142933b130923430625b5f0b16ac05cd66c7062",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QN_4/tNdSXe.jpeg",
+        "source": "https://www.firmy.cz/detail/12968967-truhlarstvi-fejgl-hradec-kralove-trebes.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "2488ab431f2f801062ee9f717abc7bcb7212569551163230b24dbbe3aa5f8930",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/da1Bnqi.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/12968967-truhlarstvi-fejgl-hradec-kralove-trebes.html",
+        "kind": "profile cover candidate",
+        "width": 960,
+        "height": 720,
+        "sha256": "4d339a6d0c2b6c2a6e89a1f0d82b6583d0019de41f9c57debb51e8c816686df6",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12968967-truhlarstvi-fejgl-hradec-kralove-trebes.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      },
+      {
+        "url": "https://www.zivefirmy.cz/truhlarstvi-fejgl_f1950023?cz=901&loc=20003602",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-005",
+    "slug": "finecut-s-r-o-005",
+    "name": "FINECUT s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+      "https://www.zivefirmy.cz/finecut_f1855808?loc=20003703&order=abc&skupina=100"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m1_A/nOyK4m0UavWRqggVxja9/8ef8.jpeg",
+        "source": "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+        "kind": "matching image alt",
+        "width": 1536,
+        "height": 1024,
+        "sha256": "2fcc563416eee9c2cd7ba2a3e88ffa0d7cc01cfe1133ce97c43e0a06e43cef0a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qG_A/nCXhmtHPUCHypVfdnIKwy8k/b6aa.jpeg",
+        "source": "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+        "kind": "matching image alt",
+        "width": 3000,
+        "height": 4000,
+        "sha256": "e7bfdfbf96c8e7766a2e9d18bfc5cea50279bdb9cb84bee48c6eddd7ce897fc0",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qG_A/kPyfG4fPEeD7yCdCFR5IKwxB9/b222.jpeg",
+        "source": "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+        "kind": "matching image alt",
+        "width": 3000,
+        "height": 4000,
+        "sha256": "cc14e85af96d4a0de1e70a935e5f65d28e89ad83047fe199222108e89bad694e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m1_A/nOyK4m0UavCYqMNYpxjXB/04ba.jpeg",
+        "source": "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+        "kind": "matching image alt",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "67f3df542aef0e655a9a00ccb277cb38087593803c69e157dca70c92e9799da6",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13721877-finecut-s-r-o-bilovice-nad-svitavou.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-006",
+    "slug": "fg-isofas-s-r-o-006",
+    "name": "FG Isofas s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13075335-fg-isofas-sumperk.html",
+      "https://www.ekatalog.cz/firma/719574-fg-isofas-sro/"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_7/DhQTNe.jpeg",
+        "source": "https://www.firmy.cz/detail/13075335-fg-isofas-sumperk.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "1adbc626996b03b77a2ece31db238206a7767e47a571cf3c473e51d877d49ac5",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13075335-fg-isofas-sumperk.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      },
+      {
+        "url": "https://www.ekatalog.cz/firma/719574-fg-isofas-sro/",
+        "error": "403 Client Error: Forbidden for url: https://www.ekatalog.cz/firma/719574-fg-isofas-sro/"
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-007",
+    "slug": "instalaterstvi-jirgl-007",
+    "name": "Instalatérství Jirgl",
+    "urls": [
+      "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QQ_BD/q8eBhm.jpeg",
+        "source": "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html",
+        "kind": "matching image alt",
+        "width": 3371,
+        "height": 2247,
+        "sha256": "174c7ddfb078fdea5e814e3e97753784676b05589b92fc8bdc7dbd98971a4311",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gS_9/DAwF19.jpeg",
+        "source": "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "5094325b00b0e92c4f23e16ea6445fa47a6053c6f79f0e7681af8b28da319c45",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QQ_BD/ZWzGq.jpeg",
+        "source": "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "6ee2e75c88e9200e4fd962965984dc6ff525e6f9419ee7c237955346a91038a2",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gY_7/7K1ISY.jpeg",
+        "source": "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "0077114362455a888cd3eceb6a2cddab8e3cac7e0942c05e138f0f53ac922b67",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13695731-instalaterstvi-jirgl-stahlavy.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-008",
+    "slug": "pernica-zemni-vykopove-a-stavebni-prace-008",
+    "name": "PERNICA – Zemní, výkopové a stavební práce",
+    "urls": [
+      "https://www.firmy.cz/detail/13293371-pernica-zemni-vykopove-a-stavebni-prace-boskovice.html",
+      "https://www.zivefirmy.cz/pernica---zemni-vykopove-a-stavebni-prace_f1911221?cz=473&loc=20003701&order=pozice"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gV_T/BsGI7z.jpeg",
+        "source": "https://www.firmy.cz/detail/13293371-pernica-zemni-vykopove-a-stavebni-prace-boskovice.html",
+        "kind": "matching image alt",
+        "width": 3135,
+        "height": 2093,
+        "sha256": "55c33c0af4855ba2136d632787b58a3e0bdcae2b85bb61af61c3addbd6d4aada",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gV_T/BsGI7z.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13293371-pernica-zemni-vykopove-a-stavebni-prace-boskovice.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 801,
+        "sha256": "d9db8548a14d2c85c6921a494f909050fbb1a87a0d727edad7e77bfa4e5bcfab",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13293371-pernica-zemni-vykopove-a-stavebni-prace-boskovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 4
+      },
+      {
+        "url": "https://www.zivefirmy.cz/pernica---zemni-vykopove-a-stavebni-prace_f1911221?cz=473&loc=20003701&order=pozice",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-009",
+    "slug": "vel-tek-miroslav-velebil-009",
+    "name": "Vel-TEK Miroslav Velebil",
+    "urls": [
+      "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kOzkBkwYBTqAqfMSJFabSyy/1ebe.jpeg",
+        "source": "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html",
+        "kind": "matching image alt",
+        "width": 1267,
+        "height": 845,
+        "sha256": "1eba7a1a35c8418466586710fbed4e8e220e472caca84f6dfd2eef1fad48d188",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qE_A/kO7lxrd9zlCpCkJ3WxHcD8gc/c284.jpeg",
+        "source": "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html",
+        "kind": "matching image alt",
+        "width": 1152,
+        "height": 864,
+        "sha256": "20239da273608cd3d29171e841325eb0b00ae9a41c54c61a0d8b91249563f8fd",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qE_A/nO573v8MsND2JCbDanHcD8fz/b2d1.jpeg",
+        "source": "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html",
+        "kind": "matching image alt",
+        "width": 864,
+        "height": 1152,
+        "sha256": "f8ddccd88b614ec23dfa6d2895c647bef74b00a05266fb6a67cc9eae47d0c95f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/nDJ4VEZEqCemGmOs5FabN60/1b39.jpeg",
+        "source": "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html",
+        "kind": "matching image alt",
+        "width": 864,
+        "height": 1152,
+        "sha256": "1e7d00e4b0b2c250785aed22672340ad7c851abe6e444a6c58f232af1f344357",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13600825-vel-tek-miroslav-velebil-varnsdorf.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-010",
+    "slug": "podlahy-hruby-lubos-hruby-010",
+    "name": "Podlahy Hrubý – Luboš Hrubý",
+    "urls": [
+      "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/kBfrbpoeNDt0rrEE7FrAomO/983b.jpeg",
+        "source": "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1500,
+        "sha256": "b51efcfc9755cbb0b823a7960c731b9fc9ef8e0d8ab52d93719311e890f63672",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_of_A/kOzkBkwYBTB7NAfYdE9G0i6/1d60.jpeg",
+        "source": "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "e47d77c2ce1bf99af7947fa5dc2ea95570a1205e95a0669361ba178438b43a37",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_og_A/nDJ4VEZEqBf89nCnAFG3faS/6ba1.jpeg",
+        "source": "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "6bb716e06f1ef82c6b1bdd6cfd12c277700563c61a7c76fa2496e1a22c1b8b31",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qG_A/kcKfrMAkFCDh88DUqH8yilV/cf2e.jpeg",
+        "source": "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 1600,
+        "sha256": "96b8f6d9b9272053ad686bf1b75176033ee53121bc877e10e84f2ab8a8848aee",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13820765-lubos-hruby-podlahy-hruby-sendrazice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-011",
+    "slug": "david-lisy-hydroizolace-a-strechy-011",
+    "name": "David Lisý – hydroizolace a střechy",
+    "urls": [
+      "https://www.firmy.cz/detail/2495891-david-lisy-drozdov.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QO_BA/bZcY4B.jpeg",
+        "source": "https://www.firmy.cz/detail/2495891-david-lisy-drozdov.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "39535b2f1cba286b0f2f663b32745e90d0f86af04c5ac5cddf5c0cec2d21aac1",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2495891-david-lisy-drozdov.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-012",
+    "slug": "jiri-braza-truhlarstvi-012",
+    "name": "Jiří Bráza – truhlářství",
+    "urls": [
+      "https://www.firmy.cz/detail/1993348-jiri-braza-truhlarstvi-pardubice-trnova.html",
+      "https://www.firmy.cz/detail/2488633-jiri-braza-pardubice-trnova.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/ncXPqZ.jpeg",
+        "source": "https://www.firmy.cz/detail/1993348-jiri-braza-truhlarstvi-pardubice-trnova.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1280,
+        "sha256": "f57c661e6d1cbcdf6fcd2704272bbeb115583689e7b870b28590895d3c485293",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/nPt0vAiT3tDLjEJShCBTD69/ed84.jpeg",
+        "source": "https://www.firmy.cz/detail/1993348-jiri-braza-truhlarstvi-pardubice-trnova.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "d711a74f06fc2d96012cac311ab67729ce6ec8e9d5e68f6df1a3719cc8ce5d46",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/ncXPqZ.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/1993348-jiri-braza-truhlarstvi-pardubice-trnova.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "71a95d74052a0f0077cb446dc4fae2a916fc3c06dbfba303f55436094c3b0edd",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/l9qPqa.jpeg",
+        "source": "https://www.firmy.cz/detail/2488633-jiri-braza-pardubice-trnova.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1280,
+        "sha256": "a42123ef269c1c374e32117828fe4dbf6a9754f8995cc353b90bf18fac5ac51e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/1993348-jiri-braza-truhlarstvi-pardubice-trnova.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      },
+      {
+        "url": "https://www.firmy.cz/detail/2488633-jiri-braza-pardubice-trnova.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-013",
+    "slug": "kovovyroba-michal-ciesla-nerez-vyroba-brusperk-013",
+    "name": "Kovovýroba Michal Ciesla – Nerez výroba Brušperk",
+    "urls": [
+      "https://www.firmy.cz/detail/13321260-kovovyroba-michal-ciesla-brusperk.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oV_A/kQOIvbF2D1DN63hnbB6Z8RB/2fdb.mpo",
+        "source": "https://www.firmy.cz/detail/13321260-kovovyroba-michal-ciesla-brusperk.html",
+        "kind": "matching image alt",
+        "width": 3072,
+        "height": 4096,
+        "sha256": "d81841ca7d4ac88217eedb8732d46087d828406dddc622e64ad8212ccd89eebf",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oV_A/kQOIvbF2D103URpMB6Z8RC/c77b.mpo",
+        "source": "https://www.firmy.cz/detail/13321260-kovovyroba-michal-ciesla-brusperk.html",
+        "kind": "matching image alt",
+        "width": 3072,
+        "height": 4096,
+        "sha256": "c6387a6dab22ea0010235505509876c5dedc8dd8541c1cfe7897e112ca648aeb",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13321260-kovovyroba-michal-ciesla-brusperk.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-014",
+    "slug": "truhlarstvi-jan-vetricek-014",
+    "name": "Truhlářství Jan Větříček",
+    "urls": [
+      "https://www.firmy.cz/detail/2600054-truhlarstvi-jan-vetricek-opatovice.html",
+      "https://www.ekatalog.cz/firma/524043-truhlarstvi-jan-vetricek/"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kQOIvbF2D1C2jWPxzCBJOO1/0eee.jpeg",
+        "source": "https://www.firmy.cz/detail/2600054-truhlarstvi-jan-vetricek-opatovice.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "f8c436ddb8d08ac50bd771741fb58ec1c21055db458ea0bcfe3fae2ac872b821",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2600054-truhlarstvi-jan-vetricek-opatovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      },
+      {
+        "url": "https://www.ekatalog.cz/firma/524043-truhlarstvi-jan-vetricek/",
+        "error": "403 Client Error: Forbidden for url: https://www.ekatalog.cz/firma/524043-truhlarstvi-jan-vetricek/"
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-015",
+    "slug": "ladislav-stolfa-fotovoltaika-a-elektroinstalace-015",
+    "name": "Ladislav Štolfa – fotovoltaika a elektroinstalace",
+    "urls": [
+      "https://www.firmy.cz/detail/2222555-ladislav-stolfa-ivanovice-na-hane.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gW_Z/ckRG0.jpeg",
+        "source": "https://www.firmy.cz/detail/2222555-ladislav-stolfa-ivanovice-na-hane.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "31c1f8e6466024f74acf99f13c6a3679e6416a49fbc817aae47a64a991b76017",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gW_Z/ckRG0.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/2222555-ladislav-stolfa-ivanovice-na-hane.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "8c45cfce8f1a2d26b8843419d71669467640c56d99c74c0591e011db8b826a2a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2222555-ladislav-stolfa-ivanovice-na-hane.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 4
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-016",
+    "slug": "petro-holovka-stavebni-prace-016",
+    "name": "Petro Holovka – stavební práce",
+    "urls": [
+      "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/nQO0xPd86TBVyhhErNXIbB9LF/d3ef.jpeg",
+        "source": "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html",
+        "kind": "matching image alt",
+        "width": 2000,
+        "height": 900,
+        "sha256": "4b8547d0b404719f8a0ccea95d1d076a33f5aa627377788602e6a483f8d49094",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/nQO0xPd86TDyA6jETsNIbB9Ly/37d5.jpeg",
+        "source": "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html",
+        "kind": "matching image alt",
+        "width": 1000,
+        "height": 667,
+        "sha256": "e054b8aa6b034f92637ebda2ceb2a7ac9ed072d6138e32e4ed83fc70ab7d24e3",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/nQO0xPd86TDrngKEwyBIbB9LE/0635.jpeg",
+        "source": "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html",
+        "kind": "matching image alt",
+        "width": 960,
+        "height": 1280,
+        "sha256": "5388c85bfc64bad6f8dcca2a5ebf5a84ee0c164a672e96292e22559c3849b6ab",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/kb4JgeTdkBcInfIie2IbB9LP/9ae9.jpeg",
+        "source": "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "ac8788762169fd77d419e2b7e0dcb8d41b767ca0aab274a8e3b77ded450de8d0",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/14102911-stavebni-firmy-petro-holovka-praha-dubec.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-017",
+    "slug": "strechy-michal-pfeifer-017",
+    "name": "Střechy Michal Pfeifer",
+    "urls": [
+      "https://www.firmy.cz/detail/2026786-strechy-michal-pfeifer-lanskroun-ostrovske-predmesti.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/gt817v.jpeg",
+        "source": "https://www.firmy.cz/detail/2026786-strechy-michal-pfeifer-lanskroun-ostrovske-predmesti.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1280,
+        "sha256": "d7ac31e03c558d6ac08d3219b3b1e9f66d1a4de4dab992542463f341c658cb7e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kQOIvbF2D1CgWWKznCBOpkx/baec.jpeg",
+        "source": "https://www.firmy.cz/detail/2026786-strechy-michal-pfeifer-lanskroun-ostrovske-predmesti.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "c9c2a621b3fa2edb15832c6d778b78f55f7da9b07269c314f955a60b239a5226",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/gt817v.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/2026786-strechy-michal-pfeifer-lanskroun-ostrovske-predmesti.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "145f88158f0616c4727423b6bf7d7496e96314a945d03d53a5034d86f6c2a935",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2026786-strechy-michal-pfeifer-lanskroun-ostrovske-predmesti.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-018",
+    "slug": "tomas-plhal-zamecnictvi-a-kovovyroba-018",
+    "name": "Tomáš Plhal – zámečnictví a kovovýroba",
+    "urls": [
+      "https://www.firmy.cz/detail/12994197-tomas-plhal-bilovec.html"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12994197-tomas-plhal-bilovec.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-019",
+    "slug": "josef-liston-stavebni-prace-019",
+    "name": "Josef Listoň – stavební práce",
+    "urls": [
+      "https://www.firmy.cz/detail/2455703-josef-liston-zabori-nad-labem.html",
+      "https://www.firmy.cz/detail/13168662-josef-liston-zabori-nad-labem.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_J/btU90.jpeg",
+        "source": "https://www.firmy.cz/detail/2455703-josef-liston-zabori-nad-labem.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "a0fbde05607895e3018b0df0cbbd67a408f5732062b98f9df6a23090f4042066",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oY_A/kBkJRwehYDi8gR3ADAKbDS/529e.jpeg",
+        "source": "https://www.firmy.cz/detail/2455703-josef-liston-zabori-nad-labem.html",
+        "kind": "matching image alt",
+        "width": 920,
+        "height": 1435,
+        "sha256": "84fdec0f3d79739da92ebc7cfca5ad2b223dab648c04b67d23e5bc55ab7b73e2",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_J/btU90.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/2455703-josef-liston-zabori-nad-labem.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "bf8ab4a7765ce4a22707b1d9719505efa9c67624e7f6dc20d0262f68a3c0a232",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_of_A/kPSgqAbxVYCbv7JBKQEzi1d1/d746.jpeg",
+        "source": "https://www.firmy.cz/detail/13168662-josef-liston-zabori-nad-labem.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "43b36354ad8982a59027341a2e624c1a4e87c69e78d1dc313dded1573d77e2c7",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2455703-josef-liston-zabori-nad-labem.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 7
+      },
+      {
+        "url": "https://www.firmy.cz/detail/13168662-josef-liston-zabori-nad-labem.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-021",
+    "slug": "zt-zednictvi-zdenek-sir-021",
+    "name": "ZT Zednictví – Zdeněk Šír",
+    "urls": [
+      "https://www.firmy.cz/detail/13258513-zt-zednictvi-hlinsko.html",
+      "https://www.zivefirmy.cz/zt-zednictvi_f1908217?cz=903&loc=30571393"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13258513-zt-zednictvi-hlinsko.html",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      },
+      {
+        "url": "https://www.zivefirmy.cz/zt-zednictvi_f1908217?cz=903&loc=30571393",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-022",
+    "slug": "stolarna-na-dvorku-karel-puklicky-022",
+    "name": "Stolárna na dvorku – Karel Puklický",
+    "urls": [
+      "https://www.firmy.cz/detail/13959627-stolarna-na-dvorku-jaromerice-nad-rokytnou.html",
+      "https://www.zivefirmy.cz/stolarna-na-dvorku_f1950154?loc=30590754"
+    ],
+    "candidates": [
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qE_B/kPVqmweP7JCpoDkEYSHmj15W/6828.jpeg",
+        "source": "https://www.firmy.cz/detail/13959627-stolarna-na-dvorku-jaromerice-nad-rokytnou.html",
+        "kind": "matching image alt",
+        "width": 4032,
+        "height": 3024,
+        "sha256": "2b024ad6c5e9b419353aafb394e7212ab9691c8645273694cc3f5457979d8dab",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kOzkBkwYBTBCGZ9NX7FdtvOZ/9420.jpeg",
+        "source": "https://www.firmy.cz/detail/13959627-stolarna-na-dvorku-jaromerice-nad-rokytnou.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "892f2d14ab7ced4922378049b026f20135487e1f7d096af6969b1e4801a63298",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13959627-stolarna-na-dvorku-jaromerice-nad-rokytnou.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      },
+      {
+        "url": "https://www.zivefirmy.cz/stolarna-na-dvorku_f1950154?loc=30590754",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-023",
+    "slug": "truhlarstvi-michal-pok-023",
+    "name": "Truhlářství Michal Pok",
+    "urls": [
+      "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/pRXB3bN.jpeg",
+        "source": "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html",
+        "kind": "matching image alt",
+        "width": 2570,
+        "height": 1710,
+        "sha256": "023507e79d1ac92f66608ea7c8cb145000e17c2e0df0d095d6bd9ff7d11c139c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/YBPB2oZ.jpeg",
+        "source": "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html",
+        "kind": "matching image alt",
+        "width": 2848,
+        "height": 1896,
+        "sha256": "6d55153b85dea285c5479d8f21f2d31d07e75f357fb3f9945cdeefa1fe5372c2",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/5ahB2oa.jpeg",
+        "source": "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html",
+        "kind": "matching image alt",
+        "width": 2848,
+        "height": 1896,
+        "sha256": "bc84039f865bc764a2259cccf06aa4ee00bf34232714ae0989de5ec0151962e3",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/8P9B3HJ.jpeg",
+        "source": "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html",
+        "kind": "matching image alt",
+        "width": 1896,
+        "height": 2848,
+        "sha256": "7856374fb7393e85fa2b50d042e93e449e9881c76b7c78ec58ee280a926b2731",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13022748-truhlarstvi-michal-pok-plzen-bolevec.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-024",
+    "slug": "avizolace-antonin-vecera-024",
+    "name": "AVizolace – Antonín Večeřa",
+    "urls": [
+      "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html",
+      "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html?c=1484"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QO_BF/WQ5Gn1.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "e96a0059730961616a5f46c1d47d6b89934e8d1887d43bef0a114537b6466485",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      },
+      {
+        "url": "https://www.firmy.cz/detail/13668218-avizolace-dzbanice.html?c=1484",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-025",
+    "slug": "jan-svacha-instalaterstvi-a-topenarstvi-025",
+    "name": "Jan Švácha – instalatérství a topenářství",
+    "urls": [
+      "https://www.firmy.cz/detail/13870061-jan-svacha-benesov.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oc_A/nPvSisOTaMsSOlDrRECHTmj/9633.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13870061-jan-svacha-benesov.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "f9497c2243237412506f34df3665b1269efb1bbaf548dbc73196115561612c00",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13870061-jan-svacha-benesov.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-026",
+    "slug": "stolarstvi-pavel-kisa-026",
+    "name": "Stolařství Pavel Kiša",
+    "urls": [
+      "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/kBkJRwehYBvTPBCOcDNBCty/4dab.jpeg",
+        "source": "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html",
+        "kind": "matching image alt",
+        "width": 1280,
+        "height": 851,
+        "sha256": "43002b574b202c32852bc06d7a9a0b683e4ba0c7d01b94ba8635cfa9d6073230",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojIreywHIfDNCeBq/eb15.jpeg",
+        "source": "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html",
+        "kind": "matching image alt",
+        "width": 960,
+        "height": 1280,
+        "sha256": "d3deb044a0d909513320ef50fec8ef51b821d8e3e5a673e888ed396d6d2a58a4",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qD_A/kQMlcCt5zmChFvGaV7HP7fhx/4c56.jpeg",
+        "source": "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html",
+        "kind": "matching image alt",
+        "width": 2048,
+        "height": 1152,
+        "sha256": "06ae11c6c13a84966e44481cc0730327bc710e9fba39c58f32bdb20f7278ceef",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oc_A/kcukOQcMmBKdMECxYEEbRZx/9c9f.jpeg",
+        "source": "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html",
+        "kind": "matching image alt",
+        "width": 1840,
+        "height": 3984,
+        "sha256": "b6c10aec7ceb7dca4bc6b4a82bd28a876b1b12154ea80250871ee302469c51b5",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13827269-stolarstvi-pavel-kisa-ostravice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-027",
+    "slug": "elektroprace-havlik-radek-havlik-027",
+    "name": "Elektropráce Havlík – Radek Havlík",
+    "urls": [
+      "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m3_A/kQOIvbF2D1bMIzTtBp293N/2b4c.jpeg",
+        "source": "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1500,
+        "sha256": "d6eb55e96c300bb95cceed3565ef6e824d188534748e405e2d83498cab1fe981",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oX_A/nOzqs9nZOdBr9sZdFCh8ITx/6644.jpeg",
+        "source": "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386",
+        "kind": "matching image alt",
+        "width": 1687,
+        "height": 3000,
+        "sha256": "e2eb114fb71d3728b637fb568fa0a0b3593cafb12c7f1a3eaf353b81f5a6baed",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oX_A/nOzqs9nZOdD1A3zelCh8IQD/9d47.jpeg",
+        "source": "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "7b92e3fce2557fd0c6c08dec08218ac1f0f3973f3ecbe244ad0f18966e5c3fbc",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oX_A/nOzqs9nZOdDoRMehpCh8IfM/f32d.jpeg",
+        "source": "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386",
+        "kind": "matching image alt",
+        "width": 1687,
+        "height": 3000,
+        "sha256": "5fba4dd9f52745715d0cf5a05216b7d85a7c64d33ae5e1bb88697a0918c03e96",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13743232-elektroprace-havlik-cholina.html?c=1386",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-028",
+    "slug": "lednacek-sf-vasyl-shelelo-028",
+    "name": "Ledňáček SF – Vasyl Shelelo",
+    "urls": [
+      "https://www.ekatalog.cz/firma/714375-lednacek-sf/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.ekatalog.cz/firma/714375-lednacek-sf/",
+        "error": "403 Client Error: Forbidden for url: https://www.ekatalog.cz/firma/714375-lednacek-sf/"
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-029",
+    "slug": "kovovyroba-pisek-h-m-jan-vorobljev-029",
+    "name": "KOVOVÝROBA Písek (H&M) – Jan Vorobljev",
+    "urls": [
+      "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+      "https://www.firmy.cz/detail/13927884-kovovyroba-h-m-pisek-budejovicke-predmesti.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_og_A/kOzkBkwYBTEBlmaCtxFGyZWn/e062.jpeg",
+        "source": "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 802,
+        "sha256": "e26ce510c2c2b7b26f34a98b79c693c6bedeb0205f930c3e721e9bdf68e65b2c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/kb4JgeTdkBcInfFORAIUBG7H/837d.jpeg",
+        "source": "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 3280,
+        "height": 1840,
+        "sha256": "92ab5a01c5a13b4d37a06f1256045e7119a021cac7ed79259894f62588a25f4c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qH_A/kb4JgeTdk3RI9E3acIUBHAh/a9e6.jpeg",
+        "source": "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "5b98af9a318e5ef2aec2033c3483591b93710d1ed8c0ae0307cb7330a36f373a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_og_A/nDJ4VEZEqx7ONHpoFKUVN1/e59c.jpeg",
+        "source": "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 3024,
+        "height": 4032,
+        "sha256": "8b4cbe3f300e7821f673e3a01152eb8fafcd6c7765cf8f0b3392c86b311df93e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13927884-kovovyroba-pisek-pisek-budejovicke-predmesti.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 10
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-032",
+    "slug": "nej-rekonstrukce-peter-perdoch-032",
+    "name": "NEJ-Rekonstrukce – Peter Perďoch",
+    "urls": [
+      "https://www.firmy.cz/detail/13907779-nej-rekonstrukce-vratimov.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qB_A/nCTUX1iX5bIUBBZeAGsLKjF/b6e1.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13907779-nej-rekonstrukce-vratimov.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 799,
+        "sha256": "b689ea924b4d65ffeda1f7f2b4119acefe30ac237d2d2ba3b353aefa692a7de0",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13907779-nej-rekonstrukce-vratimov.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-033",
+    "slug": "stavebni-prace-jaromir-olsak-033",
+    "name": "Stavební práce Jaromír Olšák",
+    "urls": [
+      "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+      "https://www.firmy.cz/detail/13361754-stavebni-prace-jaromir-olsak-prilepy.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gW_k/IGISr0.jpeg",
+        "source": "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1496,
+        "sha256": "1738cddb20e5c07afde80215a8d575e9bdb6c8b413e398c6179bbd4d06a578d1",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kOzkBkwYBTBCGZ9LikFaKFgR/929d.jpeg",
+        "source": "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+        "kind": "matching image alt",
+        "width": 1440,
+        "height": 1080,
+        "sha256": "42f5af291c3289aabe6cd0a71673ce42227ea962761ee2dcc72aa064b86c2771",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/nDJ4VEZEqCaOxZRfKFaJ332/74ae.jpeg",
+        "source": "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "2273195ef8831dc8ec90392092b5d59f7f67f01c3e1e6e9d89802fc4bfcc8cc9",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kOzkBkwYBTBLrRlL1VFaJ0Rk/80d7.jpeg",
+        "source": "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "38e9982e8e9408ba14ee0f39fb847c7c6be025a9560730dfca90e071c87ac1fb",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13344035-stavebni-prace-jaromir-olsak-pacetluky.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-034",
+    "slug": "ibbrabuss-cz-s-r-o-034",
+    "name": "IBBRABUSS – CZ s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/12831170-ibbrabuss-cz-dobev-stara-dobev.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpB0vDxXJCEcryz/5409.jpeg",
+        "source": "https://www.firmy.cz/detail/12831170-ibbrabuss-cz-dobev-stara-dobev.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "0143262595132f6ca7a04ad770dee4fec4606ec83b1b4d5668f543940a945180",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12831170-ibbrabuss-cz-dobev-stara-dobev.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-036",
+    "slug": "tubeservis-s-r-o-036",
+    "name": "TUBESERVIS s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/2693019-tubeservis-orechov.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/nPt0vAiT3tD3HCkVUCBOOYl/823d.jpeg",
+        "source": "https://www.firmy.cz/detail/2693019-tubeservis-orechov.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "804d09c5e61054a0b7aa8804bd35ba88d4f2985cf79f30be8f9b159c124a5964",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2693019-tubeservis-orechov.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-037",
+    "slug": "max-sound-petr-kalas-037",
+    "name": "MAX Sound – Petr Kalaš",
+    "urls": [
+      "https://www.maxsound.cz/",
+      "https://www.firmy.cz/detail/2181091-max-sound-pohorelice.html",
+      "https://www.zivefirmy.cz/max-sound_f1377597"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_E_G/nO5VwD.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/2181091-max-sound-pohorelice.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "320301ecfd0629aed0c082191c84a521e8246e25f1eac6c2df32408690c3fcc6",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.maxsound.cz/",
+        "error": "HTTPSConnectionPool(host='www.maxsound.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIF"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/2181091-max-sound-pohorelice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      },
+      {
+        "url": "https://www.zivefirmy.cz/max-sound_f1377597",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-038",
+    "slug": "nastrojarna-pnov-s-r-o-038",
+    "name": "NÁSTROJÁRNA PŇOV s.r.o.",
+    "urls": [
+      "https://nastrojarnapnov.cz/",
+      "https://www.zivefirmy.cz/nastrojarna-pnov_f1689645"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://nastrojarnapnov.cz/",
+        "error": "HTTPSConnectionPool(host='nastrojarnapnov.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VE"
+      },
+      {
+        "url": "https://www.zivefirmy.cz/nastrojarna-pnov_f1689645",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-040",
+    "slug": "frantisek-pavlicek-s-r-o-040",
+    "name": "František Pavlíček s.r.o.",
+    "urls": [
+      "https://www.pavlicekfr.cz/",
+      "https://www.firmy.cz/detail/2072563-frantisek-pavlicek-pecka.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QR_z/wo8ZHB.jpeg",
+        "source": "https://www.firmy.cz/detail/2072563-frantisek-pavlicek-pecka.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "f8fb5e42b65197586e3947acf688d8e0e2b3a2514dae30e8d16dbbae645eabb6",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.pavlicekfr.cz/",
+        "error": "HTTPSConnectionPool(host='www.pavlicekfr.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VER"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/2072563-frantisek-pavlicek-pecka.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-041",
+    "slug": "autolakovna-zlin-pavel-bilik-041",
+    "name": "Autolakovna Zlín – Pavel Bilík",
+    "urls": [
+      "https://www.autolakovna-zlin.com/",
+      "https://www.firmy.cz/detail/2212925-pavel-bilik-autolakovna-zlin-priluky.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/gxzBRFP.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/2212925-pavel-bilik-autolakovna-zlin-priluky.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 799,
+        "sha256": "b8ac387ac9214d98b07b5da74da35fcbee707064540daca2d7c813c2f75e433a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.autolakovna-zlin.com/",
+        "error": "403 Client Error: Forbidden for url: https://www.edb.cz/firma-412421-pavel-bilik-zlin-priluky/"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/2212925-pavel-bilik-autolakovna-zlin-priluky.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-042",
+    "slug": "ales-sykora-truhlarstvi-042",
+    "name": "Aleš Sýkora – truhlářství",
+    "urls": [
+      "https://www.sykora-truhlarstvi.cz/",
+      "https://www.firmy.cz/detail/2488410-ales-sykora-truhlarstvi-ostrava-stara-bela.html"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.sykora-truhlarstvi.cz/",
+        "error": "HTTPSConnectionPool(host='www.sykora-truhlarstvi.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/2488410-ales-sykora-truhlarstvi-ostrava-stara-bela.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-043",
+    "slug": "zednicke-a-obkladacske-prace-rychecky-michael-rychecky-043",
+    "name": "Zednické a obkladačské práce Rychecký – Michael Rychecký",
+    "urls": [
+      "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojICbyt3BUtDEbajG/7f9e.jpeg",
+        "source": "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 3374,
+        "height": 2245,
+        "sha256": "0e11bc2d6bbbfaaa09a688b6abd41e229e1dc6604d5a0b40f7f9765cc20ec447",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_oX_A/nPw2pRkMOeBJ1Aui4CtGOiQ/fb8d.jpeg",
+        "source": "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2252,
+        "sha256": "bdd8253b0069cadc3b296edfe566267f4874d049eae86ea17dab778c2b60a41f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_od_A/kOes7N5Ni6EC0ezD2NESQSdR/8f41.jpeg",
+        "source": "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "d8794bbf5e5add37cb500b18d215963612543da5a5a76d6d66aa4a360f4ed009",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_ob_A/kPxAuWMbDHD1D1pmPDsB4Ws/3050.jpeg",
+        "source": "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html",
+        "kind": "matching image alt",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "ec6551df40e753fef2869f016471008948600ef7aba3c10bfb05d3a7ea026835",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13767209-zednicke-a-obkladacske-prace-rychecky-bilina-mostecke-predmesti.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-044",
+    "slug": "rekonstrukce-obklady-jakub-ruml-044",
+    "name": "Rekonstrukce, obklady – Jakub Ruml",
+    "urls": [
+      "https://www.firmy.cz/detail/13370159-rekonstrukce-obklady-jakub-ruml-decin-xxvii-breziny.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/kQMlcCt5zmD87zEIk6G7yXcd/4665.jpeg",
+        "source": "https://www.firmy.cz/detail/13370159-rekonstrukce-obklady-jakub-ruml-decin-xxvii-breziny.html",
+        "kind": "matching image alt",
+        "width": 3370,
+        "height": 2247,
+        "sha256": "8f0ef745282383b5724fea277ea5ee03177f8f93d69f74686b63d6853550c6fc",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/kQMlcCt5zmD87zEIk6G7yXcd/4665.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13370159-rekonstrukce-obklady-jakub-ruml-decin-xxvii-breziny.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "2d7864f8cda2dabbb287227012f79e8b187768d0436db90299aebe7a4feef086",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13370159-rekonstrukce-obklady-jakub-ruml-decin-xxvii-breziny.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 4
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-045",
+    "slug": "ps-klimatizace-pavel-sousek-045",
+    "name": "PS klimatizace – Pavel Soušek",
+    "urls": [
+      "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_p9_A/nCTUX1iX5Do9kXMquGLLyM5/c3fb.jpeg",
+        "source": "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html",
+        "kind": "matching image alt",
+        "width": 1080,
+        "height": 2400,
+        "sha256": "e7a27b72bb556511d7f396888bfab3d7d6ada73f7fd1cc411a9cb1d503d53ee4",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_p9_A/kcHp2YdDtCJexHLKNGLLyPg/ae5d.jpeg",
+        "source": "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html",
+        "kind": "matching image alt",
+        "width": 3072,
+        "height": 4096,
+        "sha256": "74edf90789868e890a35a1903ee2725ad3d5aeaf8a7fb71f773d9b28c631effb",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_p9_A/nCTUX1iX5CGpNZLvdGLLyQO/1419.jpeg",
+        "source": "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html",
+        "kind": "matching image alt",
+        "width": 4096,
+        "height": 3072,
+        "sha256": "1eae808b811e85c7a859d446017b3ac546f33c5c619ab4fcbd971e8c14219efb",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_p9_A/kcHp2YdDtJj1UMhxGLLyPE/4bee.jpeg",
+        "source": "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html",
+        "kind": "matching image alt",
+        "width": 935,
+        "height": 714,
+        "sha256": "2905f1e38cc03676d4c8658a0835a8c87bff02035731921e508a85b67c875c01",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13873106-klimatizace-pavel-sousek-ps-klimatizace-hodonin.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 7
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-046",
+    "slug": "automaticke-zavlahy-filip-kulhanek-046",
+    "name": "Automatické závlahy – Filip Kulhánek",
+    "urls": [
+      "https://www.firmy.cz/detail/14023088-automaticke-zavlahy-filip-kulhanek-ricany-radosovice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/nO2CysqjGrDPliFJIbG3LWhc/c39d.jpeg",
+        "source": "https://www.firmy.cz/detail/14023088-automaticke-zavlahy-filip-kulhanek-ricany-radosovice.html",
+        "kind": "matching image alt",
+        "width": 2529,
+        "height": 1685,
+        "sha256": "78ad7709a9683dd4359705abd09abb19703193f07b6e296170a7acb594ffc38f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/nO2CysqjGrCP7qOIf6G2z2YA/a2c3.jpeg",
+        "source": "https://www.firmy.cz/detail/14023088-automaticke-zavlahy-filip-kulhanek-ricany-radosovice.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "b67df768acc335b4b0c10681f220df50ce5a3951f270f7afec38f27dadfd8649",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/nO2CysqjGrDPliFJIbG3LWhc/c39d.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/14023088-automaticke-zavlahy-filip-kulhanek-ricany-radosovice.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 799,
+        "sha256": "a26e56e87af057f63abbcf15ce45f6d9be31852fcf0a59a1a17ceb2591701fbe",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/14023088-automaticke-zavlahy-filip-kulhanek-ricany-radosovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-047",
+    "slug": "jaromir-krejcik-zakazkovy-nabytek-a-montaze-047",
+    "name": "Jaromír Krejčík – zakázkový nábytek a montáže",
+    "urls": [
+      "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QO_6/0VzF4z.jpeg",
+        "source": "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1500,
+        "sha256": "021c8dbc157e61a0b3a3ce20fdda07532310307b554dfa2b3ab0ddb47bf81220",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_p7_A/nDJ4VEZEqCs9CyXc3Fixhj6/691a.jpeg",
+        "source": "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html",
+        "kind": "matching image alt",
+        "width": 1815,
+        "height": 1021,
+        "sha256": "ec4b9216326576837805e031e62011a4aa8860ae0a4905cb2d27769e61336995",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QI_0/dEVOGx.jpeg",
+        "source": "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "ab639762daebd671e09423ee1229451955df8a237443267a979243092343a0bd",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qC_A/nO2CysqjGrCP7qOGFxG0DW6u/2d0e.jpeg",
+        "source": "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html",
+        "kind": "matching image alt",
+        "width": 2048,
+        "height": 1536,
+        "sha256": "c796f2935df74ac2ad6a3da69627476656c4c9c90707710c63ff755ca11ccbcc",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12889368-jaromir-krejcik-radlo.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-048",
+    "slug": "wall-masters-jakub-stefek-048",
+    "name": "Wall Masters – Jakub Štefek",
+    "urls": [
+      "https://www.firmy.cz/detail/13197270-wall-masters-praha.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gU_z/eUnBYp.jpeg",
+        "source": "https://www.firmy.cz/detail/13197270-wall-masters-praha.html",
+        "kind": "matching image alt",
+        "width": 1440,
+        "height": 958,
+        "sha256": "0862d4de3c3756f64d2dd753878740b871dd984ecbd035b7a5bd3ee5784da388",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gW_0/StMBbO.jpeg",
+        "source": "https://www.firmy.cz/detail/13197270-wall-masters-praha.html",
+        "kind": "matching image alt",
+        "width": 1148,
+        "height": 1530,
+        "sha256": "6909de0bcc3e252a2da8d9edbe176fb619a76345a3027e53882e66d633528768",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_og_A/kOzkBkwYBTDPt7SH40FR57sz/6fda.jpeg",
+        "source": "https://www.firmy.cz/detail/13197270-wall-masters-praha.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "8de15b1d2d7eabbfed9d7f19b249cd867d571a69948db27da7b7a2afe21fa2b0",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gT_0/CStBZS.jpeg",
+        "source": "https://www.firmy.cz/detail/13197270-wall-masters-praha.html",
+        "kind": "matching image alt",
+        "width": 1148,
+        "height": 1530,
+        "sha256": "cca53c1a7b5235572bda6c9d3297c4c3a36780ae47a1930ecb0f31be11e0916c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13197270-wall-masters-praha.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-049",
+    "slug": "nykl-strechy-filip-nyklicek-049",
+    "name": "Nykl Střechy – Filip Nyklíček",
+    "urls": [
+      "https://www.firmy.cz/detail/13459907-tesarske-a-pokryvacske-prace-filip-nyklicek-male-svatonovice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oY_A/nPw2pRkMOeC4jvZyqC1SntU/5e1f.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13459907-tesarske-a-pokryvacske-prace-filip-nyklicek-male-svatonovice.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "c1f785b3f5c180b6bf9dfb4f6ed2d1c268fb2e63b9c9bcd34e2cafe470e1f4b9",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13459907-tesarske-a-pokryvacske-prace-filip-nyklicek-male-svatonovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-050",
+    "slug": "zahradnicke-sluzby-martin-havelka-050",
+    "name": "Zahradnické služby Martin Havelka",
+    "urls": [
+      "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/RCLKgY.jpeg",
+        "source": "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1280,
+        "sha256": "6aec5fd9f9cdf7ca0a808b8ed7bfe359c857b3bb5602049049ae2644588bc777",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojIBzXhfMQqDUM65w/fca5.jpeg",
+        "source": "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html",
+        "kind": "matching image alt",
+        "width": 1254,
+        "height": 1672,
+        "sha256": "77f71796522e561b20d4be91bfc370557539c4a545a76d4d3571f3541474db3c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/kBkJRwehYBM7PHBl4DUM7Jw/1ff3.jpeg",
+        "source": "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "e8982cf5dfcc6b1e20a2179ce7196c890dd71901a9b43a9e1487c84d2948a4d5",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojIDjvKWMPiDUhGfp/4266.jpeg",
+        "source": "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "8aa45351e524cc3ed85fc6047d7a9b571287fa77ace075bf63e28b194e79a245",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12801224-zahradnicke-sluzby-martin-havelka-veseli-nad-luznici-i.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 8
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-051",
+    "slug": "petr-kocian-zednicke-a-obkladacske-prace-051",
+    "name": "Petr Kocián – zednické a obkladačské práce",
+    "urls": [
+      "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_od_A/kOy0N9usHcEELFJBBQEV2Mdq/0003.jpeg",
+        "source": "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html",
+        "kind": "matching image alt",
+        "width": 3000,
+        "height": 1996,
+        "sha256": "b5cdb304faa7c235e512c854f8094120061c5800059737ca11a14cc3d7b29d75",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_6/cU5Oz0.jpeg",
+        "source": "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html",
+        "kind": "matching image alt",
+        "width": 1000,
+        "height": 666,
+        "sha256": "5efc8d05d56a13d67863ceeb8d6e74d70754442422b4cc5db984047ee43c1548",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/0TUCELm.jpeg",
+        "source": "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html",
+        "kind": "matching image alt",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "638a64af63453e174edd9418ef8f15ebf9bcbd0742855e58e6cbbb489e15d7cc",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_F_C/XW9GVO.jpeg",
+        "source": "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html",
+        "kind": "matching image alt",
+        "width": 874,
+        "height": 620,
+        "sha256": "455b1832b91d8d9308fda9f9b24436d18135083f97173661fa9eb8dd8a429a2d",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/1893089-kocian-petr-strazkovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 10
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-052",
+    "slug": "jakub-chrastek-rekonstrukce-a-zednictvi-052",
+    "name": "Jakub Chrástek – rekonstrukce a zednictví",
+    "urls": [
+      "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qC_B/nO2CysqjGrud5ySHYHEaJkk/be75.jpeg",
+        "source": "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html",
+        "kind": "matching image alt",
+        "width": 1848,
+        "height": 4000,
+        "sha256": "c7bda648397eabc76f270dfcf3b8e724bcfec7ad3d215935889d9a9908e92acd",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qC_B/nO2CysqjGrCP7qOSsnHEaJjN/a835.jpeg",
+        "source": "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html",
+        "kind": "matching image alt",
+        "width": 1848,
+        "height": 4000,
+        "sha256": "ad8a95145c927fbb904a081ff17ef227cec15afa419cb4f39dbea707bd0018f8",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qC_B/nO2CysqjGrCP7qOSkHHEaJlD/473d.jpeg",
+        "source": "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html",
+        "kind": "matching image alt",
+        "width": 1848,
+        "height": 4000,
+        "sha256": "546d226839e10342ed17c07fd8078f4c1dd4249aa451e94e337d59e8da26a61b",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oc_A/kcukOQcMmBKdMECWvEDCYW7/895a.jpeg",
+        "source": "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html",
+        "kind": "matching image alt",
+        "width": 1069,
+        "height": 1426,
+        "sha256": "7557c022526bdbebbe47a39f75363ceb8600dca01d3e8d4eb65b122f1591de0e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12780157-jakub-chrastek-lomnice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-053",
+    "slug": "jakub-vesely-strechy-vesely-053",
+    "name": "Jakub Veselý – Střechy Veselý",
+    "urls": [
+      "https://strechyvesely.webnode.cz/",
+      "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qB_A/kcHp2YdDtzYqGBBT1Gfkjur/e5d1.jpeg",
+        "source": "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html",
+        "kind": "matching image alt",
+        "width": 2048,
+        "height": 1536,
+        "sha256": "11fb6b236d5fca81ec1a40561be11783504f48e06e22db2de6d3a5a10ce8537e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qH_A/kb4JgeTdk3whEBOK7IXfBYB/de36.jpeg",
+        "source": "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html",
+        "kind": "matching image alt",
+        "width": 3060,
+        "height": 4080,
+        "sha256": "4b431fb14c9a1cefcfaa1c509d7216e702be46d127a29b327ce804d7eab8e44a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qB_A/kcHp2YdDtzYqGBBT1GfkjvL/cd61.jpeg",
+        "source": "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html",
+        "kind": "matching image alt",
+        "width": 2048,
+        "height": 1536,
+        "sha256": "597c119051561610d76cf5a1f4ee79ab1fde6dfc85528a69db7840abca2a8e88",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QI_0/mAFWeb.jpeg",
+        "source": "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "9a38b7b60f76449a52697671b0695993a2d2e1a75c5be6fb2bb7f39f45f2df2a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://strechyvesely.webnode.cz/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      },
+      {
+        "url": "https://www.firmy.cz/detail/13349022-jakub-vesely-rozdalovice-zamosti.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-054",
+    "slug": "lubos-jirasek-vyroba-nabytku-054",
+    "name": "Luboš Jirásek – Výroba nábytku",
+    "urls": [
+      "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+      "https://www.zivefirmy.cz/lubos-jirasek---vyroba-nabytku_f1917543?cz=383&loc=cr%7C35"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/nDJ4VEZEqb3AyQDiFYQLyj/b517.jpeg",
+        "source": "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "b8e82e601d700b627685abe5b3df74ad8c0087e11610dcbb864a0e9bd2b14789",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/nDJ4VEZEqx7ONRkaFZupig/3e6d.jpeg",
+        "source": "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "90b05c5f11e0aa2659c95528c275f6ef8fa198f4671c41e25856f11bbe6ca012",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kOzkBkwYBTDPt7SKoWFYQLwP/e5a1.jpeg",
+        "source": "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "d449b4fdbde9ca7796ad8080c0aafa60ee73e13715ec21b776f9fa4531563c60",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/nDJ4VEZEqxQDMQD2FYQMF6/dc08.jpeg",
+        "source": "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2250,
+        "sha256": "ea820e9c76746b80e55d7d84750f9d73b801111f07f1522f64da4018bd206422",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13936257-lubos-jirasek-vyroba-nabytku-mestecko.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-055",
+    "slug": "michal-levay-ploty-a-zamkova-dlazba-055",
+    "name": "Michal Levay – ploty a zámková dlažba",
+    "urls": [
+      "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+      "https://www.zivefirmy.cz/stavebni-firma-michal-levay_f1821429?cz=830&loc=20003806"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qA_A/kcHp2YdDtBwNES6l7GVQ9Fe/30f3.jpeg",
+        "source": "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1500,
+        "sha256": "56cafb418dfd294492948b4c8d619c17903d46c9a88c13a662c89b9d4432d275",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qA_A/nCTUX1iX5CDciVBAaEGVRBAt/8d52.jpeg",
+        "source": "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+        "kind": "matching image alt",
+        "width": 1080,
+        "height": 1920,
+        "sha256": "0b376c4277d5bfe83d89d51923b90c16551f6dbab3bf25a9921a7d43dd1f422a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_od_A/kBlLbSfl8BFAxJ5JEZ5JA6/6b89.jpeg",
+        "source": "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "365c6f7056159d81e47723a43ccce8d1b4b3bae47e260488ad0dffe23257728c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kcHp2YdDtCJexHE5nGGA9el/26e8.jpeg",
+        "source": "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "41c3f609fa69fc5990033f7b0182b3773cd1ff21103cbd5f6b374f2e5081aa64",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13660379-michal-levay-opava-predmesti.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-056",
+    "slug": "jd-stav-sery-jiri-sery-056",
+    "name": "JD.stav Šerý – Jiří Šerý",
+    "urls": [
+      "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+      "https://www.zivefirmy.cz/jd-stav-sery_f1917602"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/nCTUX1iX5CDciVDHqGEQwW3/1119.jpeg",
+        "source": "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+        "kind": "matching image alt",
+        "width": 1352,
+        "height": 3000,
+        "sha256": "d3025c60ae5f2b2fc97f1bd6c87463f9a2e8537684cb03b3862e592438993c7f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/nCTUX1iX5DwDWzDGMGEQ5gB/6f75.jpeg",
+        "source": "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+        "kind": "matching image alt",
+        "width": 2427,
+        "height": 3000,
+        "sha256": "8415dd1c39fdf2d1cab9a3038670f4e211d388828eeb697dc208fde85b647f56",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kcHp2YdDtEBMvIDi6GEQvlL/0c10.jpeg",
+        "source": "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+        "kind": "matching image alt",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "3c274b52e56eee73ef30d25554997809d32be7ee82d018ded2d9e6dd7df01ead",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d34-a.sdn.cz/d_34/c_img_qB_A/nCTUX1iX5BWZuTBXIWGsn5q3/0403.jpeg",
+        "source": "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+        "kind": "matching image alt",
+        "width": 3000,
+        "height": 4000,
+        "sha256": "db47c2ea3e6174baa95be3ef4fec37bf37c753e2a23e59e18fda82ddd5718327",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13854590-jd-stav-sery-valasske-klobouky.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-057",
+    "slug": "pal-a-mar-kovovyroba-s-r-o-057",
+    "name": "Pal a Mar Kovovýroba s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+      "https://www.zivefirmy.cz/palmar-kovovyroba_f1906253?cz=65&loc=20003406&order=abc_desc"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qG_A/nQO0xPd86TBgJSgDwXIMVn3k/a807.jpeg",
+        "source": "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1504,
+        "sha256": "fc1f4d7818d0c2bddfdc132149a1ffba0de21a3079e6d3eadd10b29b2d5f5cda",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qC_A/nO2CysqjGrRICCQDaG60jNu/4423.jpeg",
+        "source": "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "d2782a799d9921a9bec95e947cd8ca21d453556e29c98e4c4a6e27aae6a8645d",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_of_A/nDJ4VEZEqb3AyCFqFB7oeE/2207.jpeg",
+        "source": "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "d7fa6d1a3771f437b0c88f9a531de22d9cd804aedba84de25675eee21d6d6aeb",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_of_A/kOzkBkwYBTBLrRlhvFB7oLO/1aa4.jpeg",
+        "source": "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "b36d45376b852b2cfea9613fdb0aaf70d930e2f8a922e1ceb340e4c5f966aa86",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13879108-pal-a-mar-kovovyroba-prestice-zerovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-058",
+    "slug": "filip-satke-instalaterstvi-a-topenarstvi-058",
+    "name": "Filip Satke – instalatérství a topenářství",
+    "urls": [
+      "https://www.firmy.cz/detail/12789502-filip-satke-opava-male-hostice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_J/8zhDL8.jpeg",
+        "source": "https://www.firmy.cz/detail/12789502-filip-satke-opava-male-hostice.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "6a928bb5c7c5451947abd0a326b24d1f9bab33f72189a8a664186665f2667dd0",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpCBT5UUfCEfedz/9034.jpeg",
+        "source": "https://www.firmy.cz/detail/12789502-filip-satke-opava-male-hostice.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "0870171b0f3bc287e964c07fed5dd93424155cb9e843682d7b94d970d20f3fc8",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_J/8zhDL8.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/12789502-filip-satke-opava-male-hostice.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "ed64b5986d02dd9f8653af49f5fec3c9e7a91d6743920671a72896d148f44c73",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12789502-filip-satke-opava-male-hostice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-060",
+    "slug": "studny-martin-kosmak-060",
+    "name": "Studny Martin Kosmák",
+    "urls": [
+      "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+      "https://www.zivefirmy.cz/vrtane-studny_f1922530?cz=622&loc=ce%7C3606"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/kBfrbpoeNBbFKjBJwFugZvb/b367.jpeg",
+        "source": "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+        "kind": "matching image alt",
+        "width": 1599,
+        "height": 1066,
+        "sha256": "3be61e7de5ac3cb2e1551d2a1c3ffefa9ed1ab7e4613afccdbcf33ed68c46530",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_F/4WaRKs.jpeg",
+        "source": "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+        "kind": "matching image alt",
+        "width": 1676,
+        "height": 3000,
+        "sha256": "8ec43face8f7b840c9b347dc15785b3452cf8e5e362e456fb34a53a5556722c8",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/peXB9lY.jpeg",
+        "source": "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+        "kind": "matching image alt",
+        "width": 1676,
+        "height": 3000,
+        "sha256": "91bd2d0cb7899e25038a84b24c08ce55da1ed6ba1da717339e0c2783fd0059d4",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_E/RvLRJN.jpeg",
+        "source": "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+        "kind": "matching image alt",
+        "width": 1676,
+        "height": 3000,
+        "sha256": "87b4ee628a867e4e60d27caf9868ecba9658b1e6de691b065307e284368c7024",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2547512-studny-martin-kosmak-vladislav.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-062",
+    "slug": "lekr-stolarstvi-s-r-o-062",
+    "name": "LEKR – stolařství s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+      "https://www.ekatalog.cz/firma/386366-lekr-stolarstvi-sro/"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/oFPBmqs.jpeg",
+        "source": "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+        "kind": "matching image alt",
+        "width": 3264,
+        "height": 2448,
+        "sha256": "09c2b8d00f5fe0a0d2cf7b6287cea2c77478d87aca3fd4538d275d3e56247862",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/MHVBnCh.jpeg",
+        "source": "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+        "kind": "matching image alt",
+        "width": 3264,
+        "height": 2448,
+        "sha256": "25f5d6bad6fe96e80d2cee93fc36f073e93deb2cdf5f1952a376e54f1bb1d30d",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/AB7BnCm.jpeg",
+        "source": "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+        "kind": "matching image alt",
+        "width": 3264,
+        "height": 2448,
+        "sha256": "98971c4077f73b6cba9cda3152d0fff4a7150a60596ffa65948e4f8344078758",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/15tBnCk.jpeg",
+        "source": "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 3000,
+        "sha256": "fb7cd3290dc8483062e2793a4618253e3d9badfd3d74cf1d58d8fa1702865b3b",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/12809966-lekr-stolarstvi-s-r-o-havirov-podlesi.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-063",
+    "slug": "josef-drbal-umelecke-kovarstvi-063",
+    "name": "Josef Drbal – umělecké kovářství",
+    "urls": [
+      "https://www.firmy.cz/detail/405024-josef-drbal-umelecke-kovarstvi-vyskytna-nad-jihlavou-rounek.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QK_5/EHrQSa.jpeg",
+        "source": "https://www.firmy.cz/detail/405024-josef-drbal-umelecke-kovarstvi-vyskytna-nad-jihlavou-rounek.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "25b1e02811aae26f14fd0c3327e993bdb756d534072e656ca0eca9659e09006f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/405024-josef-drbal-umelecke-kovarstvi-vyskytna-nad-jihlavou-rounek.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-064",
+    "slug": "pokryvacstvi-rauser-miroslav-rauser-064",
+    "name": "Pokrývačství Raušer – Miroslav Raušer",
+    "urls": [
+      "https://www.pokryvaci-rauser.cz/",
+      "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_H/TzQBj8C.jpeg",
+        "source": "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2664,
+        "sha256": "445b089fd3e54dde93c79b0e665470fbf6d080e8266aa58332083f461146b62a",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QL_0/Xf4Dc3.jpeg",
+        "source": "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2246,
+        "sha256": "41ad75044f48239d051bb6bb8e785dea5b7b489d3460bad7bf3a0536b43356fa",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/1ZjCBvH.jpeg",
+        "source": "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html",
+        "kind": "matching image alt",
+        "width": 2560,
+        "height": 1920,
+        "sha256": "48f51df00b02167a4664b91b8c1d50ab2962ffc069e985c9a1119fb02f4489fc",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QN_3/eUTR5.jpeg",
+        "source": "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "99247dd56e49209e8e197016ec17ccd4c80bba3491984f9d5c72257d14280009",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.pokryvaci-rauser.cz/",
+        "error": "HTTPSConnectionPool(host='www.pokryvaci-rauser.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICA"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/12715196-pokryvacstvi-rauser-vitejovice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-066",
+    "slug": "jaroslav-plichta-tesarske-klempirske-a-pokryvacske-prace-066",
+    "name": "Jaroslav Plichta – tesařské, klempířské a pokrývačské práce",
+    "urls": [
+      "https://sluzby.bazos.cz/inzerat/227494842/tesarske-klempirske-a-pokryvacske-prace.php",
+      "https://en.firmy.cz/company/14112169-tesarske-klempirske-a-pokryvacske-prace-jaroslav-plichta-praha-slivenec.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qI_A/oO2vAwAnTpBgR54GWMIlscb3/c78a.jpeg",
+        "source": "https://en.firmy.cz/company/14112169-tesarske-klempirske-a-pokryvacske-prace-jaroslav-plichta-praha-slivenec.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 802,
+        "sha256": "2312821e07b928d56f11091e7d6df243044e68d23e112b11680f6d0c9cec9682",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kQOIvbF2D1VYLJwZCBCPf6/e00f.jpeg",
+        "source": "https://en.firmy.cz/company/14112169-tesarske-klempirske-a-pokryvacske-prace-jaroslav-plichta-praha-slivenec.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "8334eca2a39f798236078d9c8045d442d33789069bd5b130b58da2cbaf27a838",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_qI_A/oO2vAwAnTpBgR54GWMIlscb3/c78a.jpeg?fl=res,1200,900,1",
+        "source": "https://en.firmy.cz/company/14112169-tesarske-klempirske-a-pokryvacske-prace-jaroslav-plichta-praha-slivenec.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 802,
+        "sha256": "a1aa277dba13ca4234ac8f1a79b31d86a18f6f60dc99267c789ee94fbf65f294",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://sluzby.bazos.cz/inzerat/227494842/tesarske-klempirske-a-pokryvacske-prace.php",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      },
+      {
+        "url": "https://en.firmy.cz/company/14112169-tesarske-klempirske-a-pokryvacske-prace-jaroslav-plichta-praha-slivenec.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-067",
+    "slug": "nabytek-knap-jaroslav-knap-067",
+    "name": "Nábytek Knap – Jaroslav Knap",
+    "urls": [
+      "https://www.firmy.cz/detail/13208158-nabytek-knap-kromeriz.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_H/FptaAP.jpeg",
+        "source": "https://www.firmy.cz/detail/13208158-nabytek-knap-kromeriz.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2664,
+        "sha256": "74d5879a7be6f00b40da1521578db95fdaac886e538c610d58d36147f7212d50",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m1_A/kO1SI6eo54DQRrJTUxgpB/72dc.jpeg",
+        "source": "https://www.firmy.cz/detail/13208158-nabytek-knap-kromeriz.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "2486f39b704c836da22cf251bb33ecc0dffbc74523cd8c7228c892f7d1ab909e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_H/FptaAP.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13208158-nabytek-knap-kromeriz.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 799,
+        "sha256": "7c80b0ad60aa0928a6b7219c2c01419629f3ca1654f85c7cb2fad6d3724b8bb1",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13208158-nabytek-knap-kromeriz.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-068",
+    "slug": "kuchyne-vaculik-s-r-o-068",
+    "name": "KUCHYNĚ VACULÍK s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+      "https://www.ekatalog.cz/firma/747941-m-r-interier-sro/",
+      "https://www.zivefirmy.cz/kuchyne-vaculik_f1957635?cz=168&loc=cu%7C459674"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/kY1K2LlXQJGqrClzFzjBLM/2121.jpeg",
+        "source": "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1497,
+        "sha256": "6ec150f371d94a33596fd724af5b4757796bdbcb0a79aa4ff6ff57bb76ec7e46",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/kY1K2LlXQBsPCGCYdFzjWHG/496d.jpeg",
+        "source": "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+        "kind": "matching image alt",
+        "width": 867,
+        "height": 643,
+        "sha256": "22fe5c906130641b829d7abeb91328c8f5b530a5b8d02271bbafbc3a16ec7551",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/kY1K2LlXQJGqrClzFzjWHL/cfdb.jpeg",
+        "source": "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+        "kind": "matching image alt",
+        "width": 874,
+        "height": 711,
+        "sha256": "acb013349822a4035cbcc6f72effc9f147d4a2608d3e6a0ebf7c444303248e5f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p8_A/kY1K2LlXQBiCrTDcCFzjWHI/3ba5.jpeg",
+        "source": "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+        "kind": "matching image alt",
+        "width": 875,
+        "height": 809,
+        "sha256": "bc93a969aa3e04b2f0f86a56be3c957ca9653e7ac01865a92c951c0239433668",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13962105-kuchyne-vaculik-s-r-o-zlobice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-070",
+    "slug": "silvie-stoupalova-realitni-maklerka-070",
+    "name": "Silvie Stoupalová – realitní makléřka",
+    "urls": [
+      "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/kBkJRwehYVnG3BQbDKGxlf/9490.jpeg",
+        "source": "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html",
+        "kind": "matching image alt",
+        "width": 1060,
+        "height": 793,
+        "sha256": "0b31835fb88b0c1849a4da8268051d1f07013eb829ae906ded69b144179c1beb",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojIDjvKWFPlDKGr5n/cb56.jpeg",
+        "source": "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html",
+        "kind": "matching image alt",
+        "width": 1056,
+        "height": 770,
+        "sha256": "f38346c8ca0fe604d24524455cb4361cdc4b21ae18a588e23c7c1b20c0d812ff",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oc_A/kcukOQcMmDmihgDaPEGpVc6/193b.jpeg",
+        "source": "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "4a6e10d4f209a0de5c591c88069f5af2e30429a2df704c99240255af9a900d66",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oc_A/kcukOQcMmCfTdKDbQEGpVgi/b292.jpeg",
+        "source": "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 3000,
+        "sha256": "4f3dd05015948486905df4b4caeb1a9c7fcbe42018edafc0102a5aa5a6353567",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13402687-silvie-stoupalova-realitni-makler-slapy.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-071",
+    "slug": "ploty-schwarz-david-schwarz-071",
+    "name": "Ploty Schwarz – David Schwarz",
+    "urls": [
+      "https://www.firmy.cz/detail/13832111-ploty-schwarz-dobrany.html"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13832111-ploty-schwarz-dobrany.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-073",
+    "slug": "otakar-marcin-mladsi-kamenosocharstvi-a-restaurovani-073",
+    "name": "Otakar Marcin mladší – kamenosochařství a restaurování",
+    "urls": [
+      "https://www.regionvysocina.cz/zpravodajstvi/kasny-s-neptunem-a-amfitrite-v-jihlave-p-307715/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.regionvysocina.cz/zpravodajstvi/kasny-s-neptunem-a-amfitrite-v-jihlave-p-307715/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-074",
+    "slug": "simek-catering-s-r-o-074",
+    "name": "Šimek catering s.r.o.",
+    "urls": [
+      "https://www.simek-catering.cz/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.simek-catering.cz/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-075",
+    "slug": "s-atelier-ka-s-r-o-ing-jitka-schneiderova-075",
+    "name": "s-atelier KA, s.r.o. – Ing. Jitka Schneiderová",
+    "urls": [
+      "https://www.s-atelier.cz/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.s-atelier.cz/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-076",
+    "slug": "koupelny-bodlak-martin-bodlak-076",
+    "name": "Koupelny Bodlák – Martin Bodlák",
+    "urls": [
+      "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gY_t/RpjN2m.jpeg",
+        "source": "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html",
+        "kind": "matching image alt",
+        "width": 2250,
+        "height": 1497,
+        "sha256": "61bb68f29bb88f84480b4631e34c806f58075821f0269d5cc0fb99f957594a98",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gW_t/QzDN55.jpeg",
+        "source": "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html",
+        "kind": "matching image alt",
+        "width": 1536,
+        "height": 2048,
+        "sha256": "32c4d797c5d0222af9ba4dd132b9bd9d3d9ecaea691eaa2c1630353d4595a237",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QR_p/GvcPSv.jpeg",
+        "source": "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html",
+        "kind": "matching image alt",
+        "width": 1600,
+        "height": 1068,
+        "sha256": "13854d857bcfdba8cf9628e6cd74ef1b2c166afb5798c7af90f374126be65d81",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gZ_u/B9uOU5.jpeg",
+        "source": "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html",
+        "kind": "matching image alt",
+        "width": 800,
+        "height": 800,
+        "sha256": "1461f46807f55725e8a3cdead37ca0be7886b6cd9a490a805e4d50432be233ce",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13424804-koupelny-bodlak-hlinsko.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 9
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-077",
+    "slug": "truhlarstvi-petr-bratrsovsky-077",
+    "name": "Truhlářství – Petr Bratršovský",
+    "urls": [
+      "https://www.firmy.cz/detail/2474656-petr-bratrsovsky-ostrov-vykmanov.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QM_6/NqDVxd.jpeg",
+        "source": "https://www.firmy.cz/detail/2474656-petr-bratrsovsky-ostrov-vykmanov.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "e55403824a8a47d5a9212ef637a49a17952907180a93baf7dbecdc7ceaa4ded3",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/2474656-petr-bratrsovsky-ostrov-vykmanov.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-078",
+    "slug": "sound-factory-s-r-o-078",
+    "name": "SOUND FACTORY s.r.o.",
+    "urls": [
+      "https://www.sound-factory.cz/",
+      "https://www.firmy.cz/detail/2253493-sound-factory-s-r-o-pardubice-zelene-predmesti.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gZ_W/yBDCIy.jpeg",
+        "source": "https://www.firmy.cz/detail/2253493-sound-factory-s-r-o-pardubice-zelene-predmesti.html",
+        "kind": "matching image alt",
+        "width": 4000,
+        "height": 2667,
+        "sha256": "74aaaf0cd32be1e62c5666a509346d9d82134aa1baa50fb4e8863126176c2059",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_gZ_W/yBDCIy.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/2253493-sound-factory-s-r-o-pardubice-zelene-predmesti.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "47e597f57c1df26d51a798d1bc3ef6e11777d2eee2ce09e9e3912b450b25e69f",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.sound-factory.cz/",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      },
+      {
+        "url": "https://www.firmy.cz/detail/2253493-sound-factory-s-r-o-pardubice-zelene-predmesti.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 4
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-079",
+    "slug": "miroslav-frolik-elektrosluzby-a-revize-079",
+    "name": "Miroslav Frolík – Elektroslužby a revize",
+    "urls": [
+      "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/qV3BOYo.jpeg",
+        "source": "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1280,
+        "sha256": "a45383430d7690b00f9ade4887aa6b6463b582b3430906415defe9bec9ef9bd5",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_F_E/BANJAE.jpeg",
+        "source": "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html",
+        "kind": "matching image alt",
+        "width": 720,
+        "height": 960,
+        "sha256": "dce82a6b3939b515d1c58576b35ef0a54c5b2e97ce696a1e34ee7be3db2fd34c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_m1_A/nOyK4m0UavCseKFaGxm8P/1b04.jpeg",
+        "source": "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "4275fdf1143c1ea0cb2f643a402747c5232adac6fe8fcd66e3c406dd669e9175",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_G_C/qV3BOYo.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "44a791efce3f338156f4caf9f70289162163d48ff60bd72b484c71ac903d5a93",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/1993729-miroslav-frolik-elektrosluzby-a-revize-trebiz.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 6
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-080",
+    "slug": "interier-tabor-milan-strouhal-080",
+    "name": "Interiér Tábor – Milan Strouhal",
+    "urls": [
+      "https://www.firmy.cz/detail/626950-milan-strouhal-tabor.html"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/626950-milan-strouhal-tabor.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-081",
+    "slug": "calounictvi-libor-lanka-081",
+    "name": "Čalounictví Libor Laňka",
+    "urls": [
+      "https://calounictvi-libor-lanka.webnode.cz/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://calounictvi-libor-lanka.webnode.cz/",
+        "error": "404 Client Error: Not Found for url: https://calounictvi-libor-lanka.webnode.cz/"
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-082",
+    "slug": "frantisek-moravec-calounictvi-082",
+    "name": "František Moravec – čalounictví",
+    "urls": [
+      "https://www.firmy.cz/detail/711810-frantisek-moravec-calounictvi-humpolec.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QJ_x/Mv4Q71.jpeg",
+        "source": "https://www.firmy.cz/detail/711810-frantisek-moravec-calounictvi-humpolec.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "3296f43af0c0073e817c8cbb3aa56bfcbb026313ae15ccbf2c14a6d8eebb0590",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/711810-frantisek-moravec-calounictvi-humpolec.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-084",
+    "slug": "varhanarsky-atelier-tomase-jerabka-084",
+    "name": "Varhanářský ateliér Tomáše Jeřábka",
+    "urls": [
+      "https://jerabek-orgelbau-cz.webnode.cz/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://jerabek-orgelbau-cz.webnode.cz/",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-086",
+    "slug": "pbkov-petr-binar-086",
+    "name": "PBkov – Petr Binar",
+    "urls": [
+      "https://www.firmy.cz/detail/13939275-pbkov-velka-polom.html",
+      "https://www.firmy.cz/detail/13939407-pbkov-ostrava-radvanice.html",
+      "https://www.zivefirmy.cz/pbkov_f1918072"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_p7_A/kOzkBkwYBTxrzzMTkFcLVhd/7238.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/13939275-pbkov-velka-polom.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 801,
+        "sha256": "b613ac6dc4c940e2115691f463d73e33a7a45e8a07714240900e1c173b64c431",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13939275-pbkov-velka-polom.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 3
+      },
+      {
+        "url": "https://www.firmy.cz/detail/13939407-pbkov-ostrava-radvanice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      },
+      {
+        "url": "https://www.zivefirmy.cz/pbkov_f1918072",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-087",
+    "slug": "radomir-surma-restaurovani-umeleckych-del-087",
+    "name": "Radomír Surma – restaurování uměleckých děl",
+    "urls": [
+      "https://www.galerie-mesta-olomouce.cz/detail/cz/180",
+      "https://olomouc.rozhlas.cz/zachranit-vzacne-barokni-fresky-se-snazi-v-kostele-svate-anny-a-svateho-jakuba-9515176"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.galerie-mesta-olomouce.cz/detail/cz/180",
+        "error": "404 Client Error: Not Found for url: https://www.galerie-mesta-olomouce.cz/detail/cz/180"
+      },
+      {
+        "url": "https://olomouc.rozhlas.cz/zachranit-vzacne-barokni-fresky-se-snazi-v-kostele-svate-anny-a-svateho-jakuba-9515176",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-088",
+    "slug": "radka-kalabisova-restaurovani-historickeho-textilu-088",
+    "name": "Radka Kalabisová – restaurování historického textilu",
+    "urls": [
+      "https://www.upm.cz/restaurovani-a-konzervovani-textilu-ze-sbirky-upm/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.upm.cz/restaurovani-a-konzervovani-textilu-ze-sbirky-upm/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-089",
+    "slug": "agentura-jan-zrzavy-spol-s-r-o-089",
+    "name": "Agentura \"Jan Zrzavý\", spol. s r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/450316-agentura-jan-zrzavy-praha-vinohrady.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/0uRIXK.jpeg",
+        "source": "https://www.firmy.cz/detail/450316-agentura-jan-zrzavy-praha-vinohrady.html",
+        "kind": "matching image alt",
+        "width": 1920,
+        "height": 1280,
+        "sha256": "62764e9d9d553694731628604a23010591829eb72943664fed332f72019edf7e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kQOIvbF2D103URwSCBTgtT/6de2.jpeg",
+        "source": "https://www.firmy.cz/detail/450316-agentura-jan-zrzavy-praha-vinohrady.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "2d328319473a68a59f1223d82aa9a329d4142da2ed52db21a3386f7733ca7ff3",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      },
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_H_D/0uRIXK.jpeg?fl=res,1200,900,1",
+        "source": "https://www.firmy.cz/detail/450316-agentura-jan-zrzavy-praha-vinohrady.html",
+        "kind": "profile cover candidate",
+        "width": 1200,
+        "height": 800,
+        "sha256": "a29b1446546dd2e11bca68ae94141be2c91428f07b762f604e97c8fb2e42faa2",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/450316-agentura-jan-zrzavy-praha-vinohrady.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 5
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-090",
+    "slug": "ing-bohumil-stastny-projekce-bazenovych-technologii-090",
+    "name": "Ing. Bohumil Šťastný – projekce bazénových technologií",
+    "urls": [
+      "https://www.stavbaroku.cz/soutezici/modernizace-plovarny-ve-slanem/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.stavbaroku.cz/soutezici/modernizace-plovarny-ve-slanem/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-091",
+    "slug": "pchd-transport-s-r-o-091",
+    "name": "PCHD Transport s.r.o.",
+    "urls": [
+      "https://www.firmy.cz/detail/13592326-pchd-transport-praha-veleslavin.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/nPt0vAiT3tClidNVqCBWLk5/c457.jpeg",
+        "source": "https://www.firmy.cz/detail/13592326-pchd-transport-praha-veleslavin.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "8a836b84998aba0074c9edd208112b976797d055e45f26a9b625e24cbd01a63c",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/13592326-pchd-transport-praha-veleslavin.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-092",
+    "slug": "ge-pa-spol-s-r-o-092",
+    "name": "GE-PA, spol. s r.o.",
+    "urls": [
+      "http://www.ge-pa.cz/",
+      "https://www.firmy.cz/detail/168979-ge-pa-prosec-pod-jestedem-javornik.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QJ_x/0WfXUL.jpeg",
+        "source": "https://www.firmy.cz/detail/168979-ge-pa-prosec-pod-jestedem-javornik.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "6175f403ea7b971d1c478ef9cd2abb528972414a8003b10652c1d6576d6a17ee",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "http://www.ge-pa.cz/",
+        "error": "HTTPConnectionPool(host='www.ge-pa.cz', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.ge-pa.cz', port=80):"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/168979-ge-pa-prosec-pod-jestedem-javornik.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-093",
+    "slug": "hort-dekorace-stepan-hort-093",
+    "name": "Hort Dekorace – Štěpán Hort",
+    "urls": [
+      "https://www.hortdekorace.cz/",
+      "https://www.firmy.cz/detail/12970232-hort-dekorace-cerveny-ujezd.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/nPt0vAiT3tCObjyVdCBTgz9/d4d4.jpeg",
+        "source": "https://www.firmy.cz/detail/12970232-hort-dekorace-cerveny-ujezd.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "42fe1267ae16abd5930661eeff789ef8c848a1ac08250d9e86b384ddf807838e",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.hortdekorace.cz/",
+        "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      },
+      {
+        "url": "https://www.firmy.cz/detail/12970232-hort-dekorace-cerveny-ujezd.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-094",
+    "slug": "petr-szyroki-vystavni-modely-a-exponaty-094",
+    "name": "Petr Szyroki – výstavní modely a exponáty",
+    "urls": [
+      "https://szyroki.webnode.cz/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://szyroki.webnode.cz/",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-095",
+    "slug": "calounictvi-kotasek-miroslav-kotasek-095",
+    "name": "Čalounictví Kotásek – Miroslav Kotásek",
+    "urls": [
+      "https://www.firmy.cz/detail/1994096-calounictvi-kotasek-ostrava-polanka-nad-odrou.html"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kO7h3dRn21CAb2NUNCEfqSE/f2c2.jpeg",
+        "source": "https://www.firmy.cz/detail/1994096-calounictvi-kotasek-ostrava-polanka-nad-odrou.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "0d04f8e7367e98b5843f7fbf9a4ff00f9e6eac73f6e785dbec41277957498aa6",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/detail/1994096-calounictvi-kotasek-ostrava-polanka-nad-odrou.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  },
+  {
+    "id": "A7-096",
+    "slug": "dekorace-vip-s-r-o-096",
+    "name": "Dekorace-VIP s.r.o.",
+    "urls": [
+      "https://www.dekorace-vip.cz/",
+      "https://www.ekatalog.cz/firma/778017-dekorace-vip-sro/"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.dekorace-vip.cz/",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      },
+      {
+        "url": "https://www.ekatalog.cz/firma/778017-dekorace-vip-sro/",
+        "error": "403 Client Error: Forbidden for url: https://www.ekatalog.cz/firma/778017-dekorace-vip-sro/"
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-098",
+    "slug": "martin-roub-098",
+    "name": "Martin Roub",
+    "urls": [
+      "https://www.firmy.cz/neoverena-firma/102354331-martin-roub-sezemice.html"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.firmy.cz/neoverena-firma/102354331-martin-roub-sezemice.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-099",
+    "slug": "truhlarstvi-grohman-s-r-o-099",
+    "name": "Truhlářství Grohman s.r.o.",
+    "urls": [],
+    "candidates": [],
+    "sources_checked": [],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-100",
+    "slug": "jitka-musilova-100",
+    "name": "Jitka Musilová",
+    "urls": [
+      "https://www.hradek.speaker.cz/?q=node%2F76"
+    ],
+    "candidates": [],
+    "sources_checked": [
+      {
+        "url": "https://www.hradek.speaker.cz/?q=node%2F76",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "NO_VERIFIED_CANDIDATE"
+  },
+  {
+    "id": "A7-101",
+    "slug": "pavel-sedlacek-azan-101",
+    "name": "Pavel Sedláček – AZAN",
+    "urls": [
+      "https://www.azan.cz/",
+      "https://www.firmy.cz/detail/12984155-pavel-sedlacek-servis-mikroskopu-sepekov.html",
+      "https://www.zivefirmy.cz/sedlacek-pavel-mikroskopy_f1165050"
+    ],
+    "candidates": [
+      {
+        "image": "https://d48-a.sdn.cz/d_48/c_img_QQ_5/l79ICj.jpeg",
+        "source": "https://www.firmy.cz/detail/12984155-pavel-sedlacek-servis-mikroskopu-sepekov.html",
+        "kind": "matching image alt",
+        "width": 1200,
+        "height": 800,
+        "sha256": "9ce5e060f6cf7672a32c1891da7d7dfd52546157fd4b5524e504f9d2c478e7ab",
+        "license_claim": "",
+        "decision": "REVIEW_REQUIRED"
+      }
+    ],
+    "sources_checked": [
+      {
+        "url": "https://www.azan.cz/",
+        "status": 200,
+        "identity_match": false,
+        "found": 0
+      },
+      {
+        "url": "https://www.firmy.cz/detail/12984155-pavel-sedlacek-servis-mikroskopu-sepekov.html",
+        "status": 200,
+        "identity_match": true,
+        "found": 1
+      },
+      {
+        "url": "https://www.zivefirmy.cz/sedlacek-pavel-mikroskopy_f1165050",
+        "status": 200,
+        "identity_match": true,
+        "found": 2
+      }
+    ],
+    "rights_status": "NOT_CONFIRMED",
+    "publication": "BLOCKED_ORIGINAL_PHOTO",
+    "candidate_status": "FOUND_NEEDS_VISUAL_AND_RIGHTS_REVIEW"
+  }
+]
