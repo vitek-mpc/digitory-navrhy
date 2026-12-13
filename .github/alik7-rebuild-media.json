@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "tesarstvi-jelinek-002",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Pergola_na_zahrad%C4%9B.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pergola_na_zahrad%C4%9B.jpg",
+    "author": "Jan Polák",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_name": "CC BY-SA 3.0",
+    "description": "Dřevěná pergola u domu",
+    "width": 1600,
+    "height": 1067,
+    "sha256": "a9f9c0c7d3559884e26a7578006f5b5ad6c7dd1a87503d4da98bafa36e393493"
+  },
+  {
+    "slug": "ondrej-husarek-tesarstvi-pokryvacstvi-003",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Wooden_roof_structure.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wooden_roof_structure.jpg",
+    "author": "Riisipuuro",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_name": "CC BY-SA 3.0",
+    "description": "Dřevěné střešní vazníky",
+    "width": 1600,
+    "height": 1200,
+    "sha256": "a5ed24b41f166130c2004cd47da707c01e580244eb8f6e03ad3dc0353a3989e0"
+  },
+  {
+    "slug": "truhlarstvi-fejgl-004",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kitchen_area_with_modern_appliances_and_wooden_cabinets.jpg",
+    "author": "Shixart1985 / Nenad Stojković",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "license_name": "CC BY 2.0",
+    "description": "Kuchyň s dřevěnými skříňkami",
+    "width": 1600,
+    "height": 1068,
+    "sha256": "c82a11dd0a1579c256f2c26dc33232f2c624c7c9fee66c3b1d80f79f271ac5eb"
+  },
+  {
+    "slug": "finecut-s-r-o-005",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Bathroom_vanity_cabinet_including_sink_and_drawers.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bathroom_vanity_cabinet_including_sink_and_drawers.jpg",
+    "author": "Tomwsulcer",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_name": "CC0 1.0",
+    "description": "Koupelnová skříňka s úložnými zásuvkami",
+    "width": 1104,
+    "height": 794,
+    "sha256": "9e95c2c2371b918cc3507b4e9574fcccb03598a3072ab6f9a700bf689a26329e"
+  }
+]
