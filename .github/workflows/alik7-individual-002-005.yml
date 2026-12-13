@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/alik7-rebuild-002-005.zip'
+      - '.github/workflows/alik7-individual-002-005.yml'
 permissions:
   contents: write
 concurrency:
@@ -49,6 +50,8 @@ jobs:
           git config user.email "digitory-automation@users.noreply.github.com"
           rm .github/alik7-rebuild-002-005.zip
           git add 2026-12-13-alik-7/tesarstvi-jelinek-002 2026-12-13-alik-7/ondrej-husarek-tesarstvi-pokryvacstvi-003 2026-12-13-alik-7/truhlarstvi-fejgl-004 2026-12-13-alik-7/finecut-s-r-o-005 .github/alik7-rebuild-media.json .github/scripts/qa-alik7-individual.py .github/alik7-rebuild-002-005.zip
+          sed -i 's/[[:blank:]]*$//' .github/scripts/qa-alik7-individual.py
+          git add .github/scripts/qa-alik7-individual.py
           git diff --cached --check
           git commit -m "Rebuild four Alik 7 sites with distinct editorial designs and credited media"
           git push origin HEAD:main
