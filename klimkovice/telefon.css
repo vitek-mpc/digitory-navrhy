@@ -1,0 +1,95 @@
+/* Načítá se pouze pro telefony, do 760 px. */
+.utility,.frequent,.views,body:has(.hero) .round{display:none}
+.wrap{width:90%}
+.bar{min-height:68px;gap:.45rem}
+.brand{font-size:1.4rem;gap:.45rem}
+.brand img{width:33px}
+.planlink,.round,.mobile summary{height:44px;min-width:44px;justify-content:center;display:flex;align-items:center}
+.planlink,.round{background:transparent;color:var(--deep)}
+.planlink b{top:0;right:-.15rem}
+.mobile summary{background:#edf4f6;color:var(--deep);border-radius:12px;padding:0 .7rem;gap:.45rem;font-size:.95rem}
+.mobile summary .icon{width:22px;height:22px}
+.mobile nav{max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain;border-radius:0 0 16px 16px;padding:.3rem 1rem .85rem}
+.mobile nav a{padding:.68rem .25rem}
+.more-phone{display:block}
+.more-phone small{display:block;margin:.8rem .25rem 0}
+.hero .wrap{text-align:center;padding:2.6rem 0 .4rem}
+.hero:after{background:linear-gradient(180deg,#0c283f4d,#082a4394 53%,#061e36b8)}
+.panorama{object-position:55% 48%}
+.pre{justify-content:center;font-size:.69rem;letter-spacing:.23em;gap:.7rem;margin-bottom:.6rem}
+.pre:before,.pre:after{content:"";height:2px;width:1.6rem;background:var(--gold)}
+.hero h1{font-size:clamp(2.85rem,12.6vw,4rem);margin-bottom:1.55rem;letter-spacing:-.05em}
+.hero .search{margin-inline:auto;padding:5px 5px 5px 1rem;border-radius:13px;text-align:left;gap:.55rem}
+.hero .search input{padding:0}
+.hero .search button{min-height:44px;padding:.55rem 1.15rem}
+.dots{display:flex;justify-content:center;margin:.15rem auto 0}
+.dots button{width:32px;min-height:40px;padding:0;background:transparent;border-radius:8px}
+.dots button:before{content:"";width:7px;height:7px;border-radius:8px;background:#ffffffa8}
+.dots button[aria-pressed=true]:before{background:white;width:19px}
+.quick{border:0;box-shadow:none;margin:0 auto;padding:1.45rem 0 1.6rem;gap:1.4rem .1rem;border-radius:0;border-bottom:1px solid var(--rule)}
+.quick a{padding:0;gap:.55rem;font-size:.865rem;font-weight:600;line-height:1.35}
+.quick a span{width:48px;height:48px;border-radius:16px}
+.quick .icon{width:26px;height:26px}
+.columns{margin:1.8rem auto 2.4rem;gap:2.5rem}
+.section-title{border:0;padding:0 0 .4rem;gap:.5rem}
+.section-title h2{font-size:1.55rem}
+.section-title a{min-height:44px;font-size:.86rem}
+.story,.event{padding:1.08rem 0;gap:1rem}
+.story p,.byline .tag,.story>.icon{display:none}
+.story h3,.event h3{margin:.35rem 0 0;font-size:1.1rem;line-height:1.42}
+.story time,.event .time{font-size:.87rem}
+.event time{width:54px;min-height:62px}
+.event b{font-size:1.55rem}
+.time{margin-top:.3rem;line-height:1.45}
+.getaway,.notice{padding:2rem 0}
+.spots{gap:1rem}
+.spot>div{padding:1.2rem}
+.spot h3{font-size:1.18rem}
+.spot p{line-height:1.5}
+.areas{gap:.4rem;margin:1.35rem 0;display:grid;grid-template-columns:repeat(4,auto)}
+.areas a{display:grid;place-items:center;padding:.5rem .3rem;min-height:44px;font-size:.9rem}
+.crumb{margin-bottom:1.2rem;font-size:.85rem}
+.crumb{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+article h1,.outings h1{font-size:2rem;line-height:1.17;margin:0 0 1.2rem}
+article h2,.outings h2{font-size:1.52rem}
+.lead{font-size:1.06rem}
+.inner{padding:1.25rem 0 2.6rem}
+.reading article>.save{margin:0 0 .4rem}
+.reading article>.save + .note{margin-top:.7rem}
+.note{font-size:.95rem;line-height:1.5;padding:.8rem 1rem;margin:1rem 0;border-radius:0 10px 10px 0}
+.links{gap:.5rem;margin:1.2rem 0}
+.links a{font-size:1rem;padding:.8rem 1rem}
+.filter{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.25rem 0;padding:.85rem}
+.filter label:first-child,.filter:not(:has(select)) button{grid-column:1/-1}
+.filter input,.filter select,.filter button{height:46px;min-width:0;padding:.55rem .65rem}
+.filter label{min-width:0;font-size:.93rem}
+.item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem .75rem;padding:1rem 0}
+.item>.icon{align-self:start;margin-top:.18rem}
+.item>small{grid-column:2;justify-self:start;margin:0}
+.item span{line-height:1.45}
+.guide{gap:1rem}
+.guide nav,.help{padding:1rem}
+.guide a{gap:.4rem;font-size:.92rem}
+.guide h2,.help h2{font-size:1.1rem;margin:.2rem 0 .5rem}
+.actions>*{width:100%}
+.foot{gap:1.4rem}
+.foot p{margin:.55rem 0}
+.foot h2{margin-bottom:.55rem}
+.foot a:not(.brand){padding:.4rem 0}
+@media(max-width:390px){
+body:not(:has(.hero)) .mobile summary{font-size:0;gap:0}
+.quick a{font-size:.8rem}
+}
+@media(max-width:360px){
+.bar{gap:.1rem}
+.brand{font-size:1.22rem}
+.brand img{width:29px}
+.mobile summary{font-size:0;gap:0}
+.quick a{font-size:.76rem}
+.guide nav{display:block}
+.section-title h2{font-size:1.4rem}
+}
+@media(min-width:520px){
+.hero .wrap{padding-top:3rem}
+.quick{max-width:520px}
+}
