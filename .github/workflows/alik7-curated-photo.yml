@@ -1,0 +1,78 @@
+name: Curated licensed photo repair for Alik proposals
+on:
+  push:
+    paths:
+      - '.github/alik7-curated-photos.json'
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pillow beautifulsoup4 playwright
+      - run: python .github/scripts/alik7-curated-photo.py
+      - name: Validate photograph rendering for every repaired hero
+        run: |
+          python -m http.server 8123 --bind 127.0.0.1 >/tmp/alik-http.log 2>&1 &
+          python - <<'PY'
+          import json,shutil,time
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          rows=json.load(open('.github/alik7-curated-photos-report.json'))
+          ds=[x['slug'] for x in rows if x['status']=='CURATED_ILLUSTRATION']
+          out=Path('/tmp/alik7-curated-screens');out.mkdir(exist_ok=True)
+          time.sleep(2)
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch(executable_path=shutil.which('google-chrome'),args=['--no-sandbox'])
+              for d in ds:
+                  for w,h in [(1440,900),(390,844)]:
+                      page=browser.new_page(viewport={'width':w,'height':h})
+                      res=page.goto('http://127.0.0.1:8123/2026-12-13-alik-7/'+d+'/',wait_until='load')
+                      assert res and res.ok,d
+                      v=page.locator('.hero.has-photo img').evaluate("""e=>({loaded:e.complete&&e.naturalWidth>0,width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height,scroll:document.documentElement.scrollWidth})""")
+                      assert v['loaded'] and v['width']>=w-4 and v['height']>=400 and v['scroll']<=w+3,(d,w,v)
+                      page.screenshot(path=str(out/(d[-3:]+'_'+str(w)+'.png')))
+                      page.close()
+              browser.close()
+          print('CURATED_PHOTO_QA',len(ds)*2,flush=True)
+          PY
+      - name: Publish corrected images
+        run: |
+          git config user.name "Digitory automation"
+          git config user.email "digitory-automation@users.noreply.github.com"
+          git add 2026-12-13-alik-7 .github/alik7-curated-photos-report.json
+          git diff --cached --check
+          git diff --cached --quiet || git commit -m "Add curated relevant licensed photographs in proposal heroes"
+          git push origin HEAD:main
+      - name: Verify the new photos on both live domains
+        run: |
+          python - <<'PY'
+          import requests,json,time,concurrent.futures
+          rows=json.load(open('.github/alik7-curated-photos-report.json'))
+          ds=[x['slug'] for x in rows if x['status']=='CURATED_ILLUSTRATION']
+          hosts=['https://navrhy.digitory.cz','https://digitory-navrhy.pages.dev']
+          def check(item):
+              h,d=item
+              u=h+'/2026-12-13-alik-7/'+d+'/'
+              for i in range(12):
+                  try:
+                      r=requests.get(u,headers={'User-Agent':'Mozilla/5.0 Digitory QA','Cache-Control':'no-cache'},timeout=12)
+                      m=requests.get(u+'media/hero-curated.webp',headers={'User-Agent':'Mozilla/5.0 Digitory QA'},timeout=12)
+                      if r.status_code==200 and 'v6-curated-photo' in r.text and m.status_code==200 and m.content[:4]==b'RIFF':return (h,d,'OK')
+                  except Exception:pass
+                  time.sleep(5)
+              return h,d,'FAIL'
+          with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:res=list(ex.map(check,[(h,d) for h in hosts for d in ds]))
+          for h in hosts:print('LIVE_CURATED_PHOTOS',h,sum(x[0]==h and x[2]=='OK' for x in res),'/',len(ds),flush=True)
+          for x in res:
+              if x[2]!='OK':print(x,flush=True)
+          assert all(x[2]=='OK' for x in res)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alik7-curated-photo-screens
+          path: /tmp/alik7-curated-screens/
+          retention-days: 7
