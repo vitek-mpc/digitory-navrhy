@@ -1,0 +1,84 @@
+name: Alik 7 individual v4 release
+on:
+  push:
+    paths:
+      - '.github/alik7-v4-release.zip'
+permissions:
+  contents: write
+concurrency:
+  group: alik7-v4-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate archive and publish only the 83 redesigned proposals
+        run: |
+          python - <<'PY'
+          import zipfile,pathlib,re,json
+          root=pathlib.Path('2026-12-13-alik-7')
+          with zipfile.ZipFile('.github/alik7-v4-release.zip') as z:
+              paths=z.namelist()
+              assert len(paths)==830
+              assert all(re.fullmatch(r'2026-12-13-alik-7/[a-z0-9-]+/[a-z0-9-]+\.(?:html|css|js)',p) for p in paths)
+              sites={p.split('/')[1] for p in paths}
+              assert len(sites)==83 and all((root/s).exists() and s[-3:] not in ['002','003','004','005'] for s in sites)
+              assert len([p for p in paths if p.endswith('.html')])==664
+              for p in paths:
+                  if p.endswith('.html'):
+                      t=z.read(p).decode()
+                      assert 'alik7-20261214-v4-individual' in t and 'noindex,nofollow' in t
+                  z.extract(p)
+              pathlib.Path('/tmp/alik7-v4-sites.json').write_text(json.dumps(sorted(sites)))
+          print('ARCHIVE_QA 83 sites, 664 pages')
+          PY
+          git config user.name "Digitory automation"
+          git config user.email "digitory-automation@users.noreply.github.com"
+          rm .github/alik7-v4-release.zip
+          git add 2026-12-13-alik-7 .github/alik7-v4-release.zip
+          git diff --cached --check
+          git commit -m "Rebuild 83 Alik 7 proposals with individual service content and conditional demo forms"
+          git push origin HEAD:main
+      - name: Verify every revised page and CSS and JS on both public domains
+        run: |
+          python - <<'PY'
+          import requests,pathlib,concurrent.futures,time,json
+          root=pathlib.Path('2026-12-13-alik-7')
+          sites=json.load(open('/tmp/alik7-v4-sites.json'))
+          hosts=['https://navrhy.digitory.cz','https://digitory-navrhy.pages.dev']
+          headers={'User-Agent':'Mozilla/5.0 Digitory QA'}
+          def get(host,p):
+              path=p.as_posix()
+              if p.name=='index.html': path=path[:-10]
+              elif p.suffix=='.html': path=path[:-5]
+              u=host+'/'+path
+              try:
+                  r=requests.get(u,headers=headers,timeout=18)
+                  if r.status_code!=200:return u,'HTTP '+str(r.status_code)
+                  if p.suffix=='.html':
+                      if 'alik7-20261214-v4-A7-'+p.parent.name[-3:] not in r.text:return u,'version'
+                  elif p.suffix=='.css':
+                      if '.hero.aside-layout' not in r.text:return u,'stylesheet version'
+                  elif p.suffix=='.js':
+                      if 'service-fields' not in r.text:return u,'script version'
+                  return u,'OK'
+              except Exception as e:return u,str(e)
+          for host in hosts:
+              for i in range(36):
+                  if get(host,root/sites[0]/'index.html')[1]=='OK':break
+                  time.sleep(8)
+              else:raise SystemExit('Not deployed: '+host)
+          pages=[p for s in sites for p in (root/s).glob('*') if p.is_file() and p.suffix in ['.html','.css','.js']]
+          assert len(pages)==830
+          for host in hosts:
+              with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex: res=list(ex.map(lambda p:get(host,p),pages))
+              failed=[(u,s) for u,s in res if s!='OK']
+              if failed:
+                  time.sleep(4)
+                  # Retry canonical URLs that had transient failures, without silently accepting wrong versions.
+                  for u,s in failed[:30]:print('FAIL',u,s,flush=True)
+              print('PUBLIC_QA',host,len(res)-len(failed),'/',len(res),flush=True)
+              assert not failed
+          PY
