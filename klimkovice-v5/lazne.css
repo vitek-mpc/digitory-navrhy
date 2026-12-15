@@ -160,8 +160,8 @@ th{background:#ebefdf}
 
 .section-title .icon+.icon{display:none}.links .icon{margin-left:.5rem}
 
-.panorama.outgoing{pointer-events:none}
-.hero .playback{position:absolute;top:24px;right:24px;background:#0b182aa8;border:1px solid #ffffffac;color:white;font:700 17px/1 Arial,sans-serif;width:44px;height:44px;border-radius:50%;padding:0}
-.hero .playback:hover{background:#102334}
-@media print{.hero .playback{display:none}}
-@media(max-width:760px){.hero .playback{top:auto;bottom:calc(16px - clamp(180px,49vw,268px));right:0}}
+
+.gallery-frame{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.gallery-strip{display:flex;width:100%;height:100%}
+.gallery-strip img{display:block;position:static;flex:0 0 100%;width:100%;height:100%;object-fit:cover;z-index:auto}
+@media print{.gallery-frame{display:none}}

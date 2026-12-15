@@ -241,7 +241,7 @@ const hero=photo.closest('.hero')
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 const control=new AbortController()
 const {signal}=control
-let index=0, target=0, timer, generation=0, paused=reduced.matches
+let index=0, target=0, timer, busy=false
 const dots=document.createElement('div')
 dots.className='dots'
 dots.setAttribute('role','group')
@@ -249,55 +249,76 @@ dots.setAttribute('aria-label','Fotografie města')
 bar.after(dots)
 bar.hidden=false
 const caption=document.getElementById('caption')
-const toggle=document.createElement('button')
-toggle.type='button'
-toggle.className='playback'
-bar.after(toggle)
+const frame=document.createElement('div')
+frame.className='gallery-frame'
+const strip=document.createElement('div')
+strip.className='gallery-strip'
+photo.replaceWith(frame)
+frame.append(strip)
+strip.append(photo)
+let current=photo
+const cache=new Map()
+function loadSlide(i){
+  if(!cache.has(i)){
+    const img=new Image()
+    img.alt=''
+    img.src=slides[i][0]
+    cache.set(i,img)
+  }
+  return cache.get(i)
+}
 function schedule(){
   clearTimeout(timer)
-  if(paused||document.hidden||!hero.isConnected)return
+  if(reduced.matches||document.hidden||!hero.isConnected)return
+  loadSlide((index+1)%slides.length)
   timer=setTimeout(()=>show(target+1),10000)
 }
 function update(){
-  const label=paused?'Spustit střídání fotografií':'Pozastavit střídání fotografií'
-  toggle.setAttribute('aria-label',label)
-  toggle.title=label
-  toggle.textContent=paused?'▶':'Ⅱ'
-  caption.setAttribute('aria-live',paused?'polite':'off')
+  caption.setAttribute('aria-live',reduced.matches?'polite':'off')
   caption.textContent=slides[index][1]
   const count=document.getElementById('position')
   if(count)count.textContent=(index+1)+' / '+slides.length
   Array.from(dots.children).forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===index)))
   schedule()
 }
-async function show(n){
-  const serial=++generation
-  clearTimeout(timer)
+function show(n){
   target=(n+slides.length)%slides.length
+  clearTimeout(timer)
+  if(!busy)advance()
+}
+async function advance(){
+  if(!hero.isConnected||signal.aborted)return
   if(target===index){schedule();return}
-  const preload=new Image()
-  preload.src=slides[target][0]
-  try{await preload.decode()}catch{
-    if(serial===generation){target=index;schedule()}
+  busy=true
+  const next=target
+  const incoming=loadSlide(next)
+  try{await incoming.decode()}catch{
+    cache.delete(next)
+    busy=false
+    if(target===next)target=index
+    advance()
     return
   }
-  if(serial!==generation||!hero.isConnected)return
-  const old=photo.cloneNode(false)
-  old.classList.add('outgoing')
-  old.removeAttribute('fetchpriority')
-  photo.after(old)
-  index=target
-  photo.src=preload.src
-  if(reduced.matches)old.remove()
-  else old.animate([{opacity:1},{opacity:0}],{duration:950,easing:'ease-in-out',fill:'forwards'}).finished.then(()=>old.remove(),()=>old.remove())
+  if(signal.aborted||!hero.isConnected)return
+  if(next!==target){busy=false;advance();return}
+  const outgoing=current
+  outgoing.className='outgoing'
+  incoming.className='panorama'
+  strip.append(incoming)
+  current=incoming
+  index=next
   update()
+  if(!reduced.matches){
+    const motion=strip.animate(
+      [{transform:'translate3d(0,0,0)'},{transform:'translate3d(-100%,0,0)'}],
+      {duration:1050,easing:'cubic-bezier(.45,0,.2,1)',fill:'forwards'})
+    await motion.finished
+    outgoing.remove()
+    motion.cancel()
+  }else outgoing.remove()
+  busy=false
+  if(target!==index)advance()
 }
-function pause(value){
-  paused=value
-  if(paused){generation++;target=index}
-  update()
-}
-toggle.onclick=()=>pause(!paused)
 bar.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(target+(i?1:-1)))
 slides.forEach(([,title],i)=>{
   const button=document.createElement('button')
@@ -320,9 +341,9 @@ hero.addEventListener('touchend',e=>{
 photo.addEventListener('error',()=>{if(index!==slides.length-1)show(slides.length-1)})
 if(photo.complete&&!photo.naturalWidth)show(slides.length-1)
 document.addEventListener('visibilitychange',schedule,{signal})
-reduced.addEventListener('change',()=>pause(true),{signal})
+reduced.addEventListener('change',update,{signal})
 update()
-window.stopGallery=()=>{generation++;clearTimeout(timer);control.abort()}
+window.stopGallery=()=>{clearTimeout(timer);control.abort()}
 
 
 }
